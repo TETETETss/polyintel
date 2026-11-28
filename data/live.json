@@ -1,24 +1,24 @@
 [
  {
-  "a": "0x5a218c7ad04135830a45c41aaed7294df7809318",
-  "n": "balthazar",
-  "avatar": "https://polymarket-upload.s3.us-east-2.amazonaws.com/profile-image-1873784-90701920-ed3d-4d2c-bfee-9129b7f735a0.gif",
-  "t": "Will Carlos Cuerpo be the next Prime Minister of Spain?",
-  "url": "https://polymarket.com/event/next-prime-minister-of-spain-20260625005215443/will-carlos-cuerpo-be-the-next-prime-minister-of-spain-20260713193458523",
-  "img": "https://polymarket-upload.s3.us-east-2.amazonaws.com/spain-pm-fade3-carlos-cuerpo-a63ee60dfa.jpg",
-  "cid": "0xc574bd2c370e346f31f9138a6466ea9ca9398dfc7c14f9ff14e4bae1b5ad36b0",
-  "slug": "will-carlos-cuerpo-be-the-next-prime-minister-of-spain-20260713193458523",
-  "side": "SELL",
-  "out": "Yes",
-  "price": 0.002,
-  "usd": 1.0,
-  "shares": 500.0,
-  "ts": 1795881640,
-  "held": 5573.67,
-  "heldUsd": 8.36,
-  "peak": 8073.67,
+  "a": "0x60a92c8620846d81f5ea17b0564e0d4b7c545a71",
+  "n": "paddaa",
+  "avatar": "https://polymarket-upload.s3.us-east-2.amazonaws.com/profile-image-3154451-d1120fcc-6e76-4148-b6a3-3622eebeee2e.jpeg",
+  "t": "Will PSOE win the most seats in Santa Cruz de Tenerife in the 2026 Spanish general election?",
+  "url": "https://polymarket.com/event/spain-general-election-santa-cruz-de-tenerife-winner/will-psoe-win-the-most-seats-in-santa-cruz-de-tenerife-in-the-2026-spanish-general-election",
+  "img": "https://polymarket-upload.s3.us-east-2.amazonaws.com/es26-psoe-99bb5820c4.jpg",
+  "cid": "0xcad30fcc10966c30da49f3a5187da03a020464627f78da1c14646f1b869354e3",
+  "slug": "will-psoe-win-the-most-seats-in-santa-cruz-de-tenerife-in-the-2026-spanish-general-election",
+  "side": "BUY",
+  "out": "No",
+  "price": 0.2865,
+  "usd": 192.73,
+  "shares": 672.63,
+  "ts": 1795882197,
+  "held": 2480.42,
+  "heldUsd": 731.72,
+  "peak": 2480.42,
   "chip": "Against",
-  "split": "1/1",
+  "split": "1/2",
   "arrow": "",
   "fills": [],
   "id": 0
@@ -35,17 +35,734 @@
   "side": "SELL",
   "out": "Yes",
   "price": 0.018,
-  "usd": 2.0,
-  "shares": 111.11,
-  "ts": 1795881511,
-  "held": 44629.97,
-  "heldUsd": 781.02,
+  "usd": 38.34,
+  "shares": 2129.93,
+  "ts": 1795882162,
+  "held": 40000.04,
+  "heldUsd": 700.0,
+  "peak": 55967.73,
+  "chip": "Against",
+  "split": "5/7",
+  "arrow": "\u2193",
+  "fills": [
+   {
+    "ts": 1795882086,
+    "usd": 2.0,
+    "shares": 111.11,
+    "price": 0.018
+   },
+   {
+    "ts": 1795882162,
+    "usd": 36.34,
+    "shares": 2018.82,
+    "price": 0.018
+   }
+  ],
+  "id": 1
+ },
+ {
+  "a": "0x5a218c7ad04135830a45c41aaed7294df7809318",
+  "n": "balthazar",
+  "avatar": "https://polymarket-upload.s3.us-east-2.amazonaws.com/profile-image-1873784-90701920-ed3d-4d2c-bfee-9129b7f735a0.gif",
+  "t": "Will the average Ornn B200 rental price in December 2026 be above $9.40?",
+  "url": "https://polymarket.com/event/b200-average-rental-price-in-december-2026/b200-average-rental-price-in-december-2026-above-9pt40",
+  "img": "https://polymarket-upload.s3.us-east-2.amazonaws.com/B200-d60f23acf1.jpg",
+  "cid": "0xcc1a0771e0ed6f11efef458d427d7716c95a5ab86103437c458af9c8e2719e71",
+  "slug": "b200-average-rental-price-in-december-2026-above-9pt40",
+  "side": "SELL",
+  "out": "Yes",
+  "price": 0.52,
+  "usd": 5.2,
+  "shares": 10.0,
+  "ts": 1795882051,
+  "held": 82.53,
+  "heldUsd": 42.5,
+  "peak": 102.14,
+  "chip": "Against",
+  "split": "1/1",
+  "arrow": "",
+  "fills": [],
+  "id": 2
+ },
+ {
+  "a": "0x5a218c7ad04135830a45c41aaed7294df7809318",
+  "n": "balthazar",
+  "avatar": "https://polymarket-upload.s3.us-east-2.amazonaws.com/profile-image-1873784-90701920-ed3d-4d2c-bfee-9129b7f735a0.gif",
+  "t": "Will Benjamin Netanyahu receive the second mandate to form a government after the 2026 Israeli election?",
+  "url": "https://polymarket.com/event/who-will-receive-the-second-mandate-to-form-israels-next-government-20261105190000000/will-benjamin-netanyahu-receive-the-second-mandate-to-form-a-government-after-the-2026-israeli-election-20261105190000000",
+  "img": "https://polymarket-upload.s3.us-east-2.amazonaws.com/israel-benjamin-netanyahu-9221e795d7.jpg",
+  "cid": "0x73bcd86f674768bd4a2a2ba0a6042ee4bf328301eb51cfbd7407305629ebdf73",
+  "slug": "will-benjamin-netanyahu-receive-the-second-mandate-to-form-a-government-after-the-2026-israeli-election-20261105190000000",
+  "side": "BUY",
+  "out": "No",
+  "price": 0.62,
+  "usd": 24.8,
+  "shares": 40.0,
+  "ts": 1795882006,
+  "held": 43.39,
+  "heldUsd": 30.15,
+  "peak": 43.39,
+  "chip": "First",
+  "split": "",
+  "arrow": "",
+  "fills": [],
+  "id": 3
+ },
+ {
+  "a": "0x5a218c7ad04135830a45c41aaed7294df7809318",
+  "n": "balthazar",
+  "avatar": "https://polymarket-upload.s3.us-east-2.amazonaws.com/profile-image-1873784-90701920-ed3d-4d2c-bfee-9129b7f735a0.gif",
+  "t": "Will no second mandate to form a government be given after the 2026 Israeli election?",
+  "url": "https://polymarket.com/event/who-will-receive-the-second-mandate-to-form-israels-next-government-20261105190000000/will-no-second-mandate-to-form-a-government-be-given-after-the-2026-israeli-election-20261105190000000",
+  "img": "https://polymarket-upload.s3.us-east-2.amazonaws.com/who-will-be-the-next-prime-minister-of-israel-after-the-2026-election-lWDmU0z7U_Vj.png",
+  "cid": "0xf1337181acbb843bae91b7782d6c5d528a92ac0b722fd1f25cb81ef871298e49",
+  "slug": "will-no-second-mandate-to-form-a-government-be-given-after-the-2026-israeli-election-20261105190000000",
+  "side": "BUY",
+  "out": "No",
+  "price": 0.3623,
+  "usd": 14.48,
+  "shares": 39.97,
+  "ts": 1795882006,
+  "held": 39.97,
+  "heldUsd": 17.79,
+  "peak": 39.97,
+  "chip": "First",
+  "split": "",
+  "arrow": "\u2191",
+  "fills": [],
+  "id": 4
+ },
+ {
+  "a": "0xe639e41094bbeae18f3e6d1790c17299183f082a",
+  "n": "0xe639e4",
+  "avatar": "",
+  "t": "Will the Fed increase interest rates by 25 bps after the December 2026 meeting?",
+  "url": "https://polymarket.com/event/fed-decision-in-december-20260729232808632/will-the-fed-increase-interest-rates-by-25-bps-after-the-december-2026-meeting-20260729232808636",
+  "img": "https://polymarket-upload.s3.us-east-2.amazonaws.com/fed-decision-in-september-762-c4RyWuxRPo1L.jpg",
+  "cid": "0x8a4196617dcb703e49d9bb36d3847bf6a75fd364dbd19f8d408ac944bf1a03d8",
+  "slug": "will-the-fed-increase-interest-rates-by-25-bps-after-the-december-2026-meeting-20260729232808636",
+  "side": "BUY",
+  "out": "Yes",
+  "price": 0.94,
+  "usd": 148.13,
+  "shares": 157.59,
+  "ts": 1795881955,
+  "held": 291831.89,
+  "heldUsd": 275781.14,
+  "peak": 291831.89,
+  "chip": "With",
+  "split": "6/7",
+  "arrow": "\u2193",
+  "fills": [],
+  "id": 5
+ },
+ {
+  "a": "0x5a218c7ad04135830a45c41aaed7294df7809318",
+  "n": "balthazar",
+  "avatar": "https://polymarket-upload.s3.us-east-2.amazonaws.com/profile-image-1873784-90701920-ed3d-4d2c-bfee-9129b7f735a0.gif",
+  "t": "Will \"Hershey\" 5-Day Opening Weekend Box Office be between 9m and 10m?",
+  "url": "https://polymarket.com/event/hershey-5-day-opening-weekend-box-office-20261116/will-hershey-5-day-opening-weekend-box-office-be-between-9m-and-10m-20261116",
+  "img": "https://polymarket-upload.s3.us-east-2.amazonaws.com/bo-poster-hershey-f944741836.jpg",
+  "cid": "0x04cd12264decf823db9d4a093decb67806a3bc302165c4af42e51d9b154aa69e",
+  "slug": "will-hershey-5-day-opening-weekend-box-office-be-between-9m-and-10m-20261116",
+  "side": "BUY",
+  "out": "No",
+  "price": 0.997,
+  "usd": 69.78,
+  "shares": 69.99,
+  "ts": 1795881909,
+  "held": 70.01,
+  "heldUsd": 69.59,
+  "peak": 89.99,
+  "chip": "First",
+  "split": "",
+  "arrow": "\u2191",
+  "fills": [],
+  "id": 6
+ },
+ {
+  "a": "0x5a218c7ad04135830a45c41aaed7294df7809318",
+  "n": "balthazar",
+  "avatar": "https://polymarket-upload.s3.us-east-2.amazonaws.com/profile-image-1873784-90701920-ed3d-4d2c-bfee-9129b7f735a0.gif",
+  "t": "Will \"Hershey\" 5-Day Opening Weekend Box Office be between 8m and 9m?",
+  "url": "https://polymarket.com/event/hershey-5-day-opening-weekend-box-office-20261116/will-hershey-5-day-opening-weekend-box-office-be-between-8m-and-9m-20261116",
+  "img": "https://polymarket-upload.s3.us-east-2.amazonaws.com/bo-poster-hershey-f944741836.jpg",
+  "cid": "0x730371bbf1c90928d05179f3fe40ef43f85a97a5fbc881b138da685334f3d186",
+  "slug": "will-hershey-5-day-opening-weekend-box-office-be-between-8m-and-9m-20261116",
+  "side": "BUY",
+  "out": "No",
+  "price": 0.9897,
+  "usd": 69.27,
+  "shares": 69.99,
+  "ts": 1795881909,
+  "held": 69.99,
+  "heldUsd": 68.91,
+  "peak": 89.97,
+  "chip": "First",
+  "split": "",
+  "arrow": "\u2191",
+  "fills": [],
+  "id": 7
+ },
+ {
+  "a": "0x5a218c7ad04135830a45c41aaed7294df7809318",
+  "n": "balthazar",
+  "avatar": "https://polymarket-upload.s3.us-east-2.amazonaws.com/profile-image-1873784-90701920-ed3d-4d2c-bfee-9129b7f735a0.gif",
+  "t": "Will \"Hershey\" 5-Day Opening Weekend Box Office be between 6m and 7m?",
+  "url": "https://polymarket.com/event/hershey-5-day-opening-weekend-box-office-20261116/will-hershey-5-day-opening-weekend-box-office-be-between-6m-and-7m-20261116",
+  "img": "https://polymarket-upload.s3.us-east-2.amazonaws.com/bo-poster-hershey-f944741836.jpg",
+  "cid": "0x7e00c2ae352738f813e8323ed0f96490adb9298cb4fdfbc63324d9ddee52074b",
+  "slug": "will-hershey-5-day-opening-weekend-box-office-be-between-6m-and-7m-20261116",
+  "side": "BUY",
+  "out": "No",
+  "price": 0.4486,
+  "usd": 30.97,
+  "shares": 69.03,
+  "ts": 1795881909,
+  "held": 69.05,
+  "heldUsd": 29.69,
+  "peak": 89.03,
+  "chip": "First",
+  "split": "",
+  "arrow": "\u2191",
+  "fills": [],
+  "id": 8
+ },
+ {
+  "a": "0x5a218c7ad04135830a45c41aaed7294df7809318",
+  "n": "balthazar",
+  "avatar": "https://polymarket-upload.s3.us-east-2.amazonaws.com/profile-image-1873784-90701920-ed3d-4d2c-bfee-9129b7f735a0.gif",
+  "t": "Will \"Hershey\" 5-Day Opening Weekend Box Office be less than 5m?",
+  "url": "https://polymarket.com/event/hershey-5-day-opening-weekend-box-office-20261116/will-hershey-5-day-opening-weekend-box-office-be-less-than-5m-20261116",
+  "img": "https://polymarket-upload.s3.us-east-2.amazonaws.com/bo-poster-hershey-f944741836.jpg",
+  "cid": "0x9cd9f88d01fcbc614b51c2fa12bed71f4e0a8c46e9f4adffb5f95fcaeeff857a",
+  "slug": "will-hershey-5-day-opening-weekend-box-office-be-less-than-5m-20261116",
+  "side": "BUY",
+  "out": "No",
+  "price": 0.994,
+  "usd": 69.57,
+  "shares": 69.99,
+  "ts": 1795881909,
+  "held": 70.01,
+  "heldUsd": 69.35,
+  "peak": 89.99,
+  "chip": "First",
+  "split": "",
+  "arrow": "\u2191",
+  "fills": [],
+  "id": 9
+ },
+ {
+  "a": "0x5a218c7ad04135830a45c41aaed7294df7809318",
+  "n": "balthazar",
+  "avatar": "https://polymarket-upload.s3.us-east-2.amazonaws.com/profile-image-1873784-90701920-ed3d-4d2c-bfee-9129b7f735a0.gif",
+  "t": "Will \"Hershey\" 5-Day Opening Weekend Box Office be between 11m and 12m?",
+  "url": "https://polymarket.com/event/hershey-5-day-opening-weekend-box-office-20261116/will-hershey-5-day-opening-weekend-box-office-be-between-11m-and-12m-20261116",
+  "img": "https://polymarket-upload.s3.us-east-2.amazonaws.com/bo-poster-hershey-f944741836.jpg",
+  "cid": "0xffd28abcfb6781b3ce970d8d19e38c7cf389d23615e4e779c6185e2b6d5b9c85",
+  "slug": "will-hershey-5-day-opening-weekend-box-office-be-between-11m-and-12m-20261116",
+  "side": "BUY",
+  "out": "No",
+  "price": 0.9964,
+  "usd": 69.72,
+  "shares": 69.98,
+  "ts": 1795881909,
+  "held": 70.02,
+  "heldUsd": 69.56,
+  "peak": 90.0,
+  "chip": "First",
+  "split": "",
+  "arrow": "\u2191",
+  "fills": [],
+  "id": 10
+ },
+ {
+  "a": "0x5a218c7ad04135830a45c41aaed7294df7809318",
+  "n": "balthazar",
+  "avatar": "https://polymarket-upload.s3.us-east-2.amazonaws.com/profile-image-1873784-90701920-ed3d-4d2c-bfee-9129b7f735a0.gif",
+  "t": "Will \"Hershey\" 5-Day Opening Weekend Box Office be between 7m and 8m?",
+  "url": "https://polymarket.com/event/hershey-5-day-opening-weekend-box-office-20261116/will-hershey-5-day-opening-weekend-box-office-be-between-7m-and-8m-20261116",
+  "img": "https://polymarket-upload.s3.us-east-2.amazonaws.com/bo-poster-hershey-f944741836.jpg",
+  "cid": "0xe0e56c14733e48d3f55db3f5ad6314a22ab4646b25b86ff82f8c7c391732dba5",
+  "slug": "will-hershey-5-day-opening-weekend-box-office-be-between-7m-and-8m-20261116",
+  "side": "BUY",
+  "out": "No",
+  "price": 0.5746,
+  "usd": 40.22,
+  "shares": 70.0,
+  "ts": 1795881907,
+  "held": 70.0,
+  "heldUsd": 42.0,
+  "peak": 88.18,
+  "chip": "Exited",
+  "split": "",
+  "arrow": "\u2193",
+  "fills": [
+   {
+    "ts": 1795881907,
+    "usd": 16.38,
+    "shares": 30.0,
+    "price": 0.546
+   },
+   {
+    "ts": 1795881907,
+    "usd": 23.84,
+    "shares": 40.0,
+    "price": 0.596
+   }
+  ],
+  "id": 11
+ },
+ {
+  "a": "0x6d9fc316c3b8377060a44b852ba664adbfd59790",
+  "n": "MEPP",
+  "avatar": "https://polymarket-upload.s3.us-east-2.amazonaws.com/profile-image-956250-b9c8ba35-0191-43d8-a2a7-97ca0e697166.png",
+  "t": "US x Iran Effective Ceasefire by November 30?",
+  "url": "https://polymarket.com/event/us-x-iran-effective-ceasefire-begins-by-2-week-pause-20261108/us-x-iran-effective-ceasefire-by-november-30-20261108",
+  "img": "https://polymarket-upload.s3.us-east-2.amazonaws.com/us-strikes-iran-by-october-3-2sVnIHq3sjqF.jpg",
+  "cid": "0xf56a109b9e4db6e1394a1479ee6a4aca989eff2a3ca7f4125cfd84ec7b622696",
+  "slug": "us-x-iran-effective-ceasefire-by-november-30-20261108",
+  "side": "SELL",
+  "out": "Yes",
+  "price": 0.81,
+  "usd": 12.23,
+  "shares": 15.1,
+  "ts": 1795881877,
+  "held": 8298.53,
+  "heldUsd": 6680.32,
+  "peak": 11829.47,
+  "chip": "With",
+  "split": "3/3",
+  "arrow": "\u2193",
+  "fills": [],
+  "id": 12
+ },
+ {
+  "a": "0x5a218c7ad04135830a45c41aaed7294df7809318",
+  "n": "balthazar",
+  "avatar": "https://polymarket-upload.s3.us-east-2.amazonaws.com/profile-image-1873784-90701920-ed3d-4d2c-bfee-9129b7f735a0.gif",
+  "t": "Will the price of Solana be between $60 and $70 on November 28?",
+  "url": "https://polymarket.com/event/solana-price-on-november-28-2026/will-the-price-of-solana-be-between-60-70-on-november-28-2026",
+  "img": "https://polymarket-upload.s3.us-east-2.amazonaws.com/SOL-logo.png",
+  "cid": "0x7f0c84990ce5ccf49edb658ab094664a8bcaabb4fa31bdb00f7bcf17560ba2d0",
+  "slug": "will-the-price-of-solana-be-between-60-70-on-november-28-2026",
+  "side": "BUY",
+  "out": "No",
+  "price": 0.9703,
+  "usd": 19.41,
+  "shares": 20.0,
+  "ts": 1795881867,
+  "held": 35.0,
+  "heldUsd": 33.42,
+  "peak": 35.0,
+  "chip": "Exited",
+  "split": "",
+  "arrow": "\u2193",
+  "fills": [],
+  "id": 13
+ },
+ {
+  "a": "0x5a218c7ad04135830a45c41aaed7294df7809318",
+  "n": "balthazar",
+  "avatar": "https://polymarket-upload.s3.us-east-2.amazonaws.com/profile-image-1873784-90701920-ed3d-4d2c-bfee-9129b7f735a0.gif",
+  "t": "Will there be exactly 2 North Korea tests in November 2026?",
+  "url": "https://polymarket.com/event/number-of-north-korea-missile-tests-in-november-2026/will-there-be-exactly-2-north-korea-tests-in-november-2026",
+  "img": "https://polymarket-upload.s3.us-east-2.amazonaws.com/north-korea-missile-launch-by-november-15-zwBNKi5pUPJh.jpg",
+  "cid": "0x29f8bf43f299cf65f4491c889d23ce73b01367231e2a7fc2dee196852eaace57",
+  "slug": "will-there-be-exactly-2-north-korea-tests-in-november-2026",
+  "side": "BUY",
+  "out": "No",
+  "price": 0.14,
+  "usd": 1.26,
+  "shares": 9.0,
+  "ts": 1795881817,
+  "held": 29.0,
+  "heldUsd": 14.82,
+  "peak": 29.0,
+  "chip": "Exited",
+  "split": "",
+  "arrow": "\u2193",
+  "fills": [],
+  "id": 14
+ },
+ {
+  "a": "0x5a218c7ad04135830a45c41aaed7294df7809318",
+  "n": "balthazar",
+  "avatar": "https://polymarket-upload.s3.us-east-2.amazonaws.com/profile-image-1873784-90701920-ed3d-4d2c-bfee-9129b7f735a0.gif",
+  "t": "Will there be 4 or more North Korea tests in November 2026?",
+  "url": "https://polymarket.com/event/number-of-north-korea-missile-tests-in-november-2026/will-there-be-4-or-more-north-korea-tests-in-november-2026",
+  "img": "https://polymarket-upload.s3.us-east-2.amazonaws.com/north-korea-missile-launch-by-november-15-zwBNKi5pUPJh.jpg",
+  "cid": "0x6a662d7082224b3e9b2736a679909c369396ac4f96d59600825d78c78a3c0486",
+  "slug": "will-there-be-4-or-more-north-korea-tests-in-november-2026",
+  "side": "BUY",
+  "out": "No",
+  "price": 0.9919,
+  "usd": 28.58,
+  "shares": 28.81,
+  "ts": 1795881817,
+  "held": 48.81,
+  "heldUsd": 47.51,
+  "peak": 48.81,
+  "chip": "First",
+  "split": "",
+  "arrow": "",
+  "fills": [],
+  "id": 15
+ },
+ {
+  "a": "0x5a218c7ad04135830a45c41aaed7294df7809318",
+  "n": "balthazar",
+  "avatar": "https://polymarket-upload.s3.us-east-2.amazonaws.com/profile-image-1873784-90701920-ed3d-4d2c-bfee-9129b7f735a0.gif",
+  "t": "Will there be exactly 3 North Korea tests in November 2026?",
+  "url": "https://polymarket.com/event/number-of-north-korea-missile-tests-in-november-2026/will-there-be-exactly-3-north-korea-tests-in-november-2026",
+  "img": "https://polymarket-upload.s3.us-east-2.amazonaws.com/north-korea-missile-launch-by-november-15-zwBNKi5pUPJh.jpg",
+  "cid": "0x807b282c9a43f641d7aaae2b3da54f01f6ea88245f60ed5db2d16491f4de94fe",
+  "slug": "will-there-be-exactly-3-north-korea-tests-in-november-2026",
+  "side": "BUY",
+  "out": "No",
+  "price": 0.89,
+  "usd": 17.8,
+  "shares": 20.0,
+  "ts": 1795881817,
+  "held": 50.0,
+  "heldUsd": 24.75,
+  "peak": 50.0,
+  "chip": "First",
+  "split": "",
+  "arrow": "",
+  "fills": [],
+  "id": 16
+ },
+ {
+  "a": "0xf1f9a438f2697381b4ac8eb283d6f4dd772d1245",
+  "n": "tunatyler",
+  "avatar": "https://polymarket-upload.s3.us-east-2.amazonaws.com/profile-image-566685-689e8606-e3cf-4fb0-b4b1-d55fa3c39874.jpg",
+  "t": "Will PSOE win the most seats in the 2026 Spanish general election?",
+  "url": "https://polymarket.com/event/spain-general-election-winner/will-psoe-win-the-most-seats-in-the-2026-spanish-general-election",
+  "img": "https://polymarket-upload.s3.us-east-2.amazonaws.com/es26-psoe-99bb5820c4.jpg",
+  "cid": "0x989e60030a12b3b8c3014ca744df34fce5bc014a803f5a0c717557e11a0a04b8",
+  "slug": "will-psoe-win-the-most-seats-in-the-2026-spanish-general-election",
+  "side": "BUY",
+  "out": "Yes",
+  "price": 0.28,
+  "usd": 75.17,
+  "shares": 268.45,
+  "ts": 1795881730,
+  "held": 13955.78,
+  "heldUsd": 3977.4,
+  "peak": 13955.78,
+  "chip": "With",
+  "split": "4/6",
+  "arrow": "\u2193",
+  "fills": [
+   {
+    "ts": 1795881666,
+    "usd": 18.8,
+    "shares": 67.14,
+    "price": 0.28
+   },
+   {
+    "ts": 1795881669,
+    "usd": 2.69,
+    "shares": 9.61,
+    "price": 0.28
+   },
+   {
+    "ts": 1795881672,
+    "usd": 10.33,
+    "shares": 36.91,
+    "price": 0.28
+   },
+   {
+    "ts": 1795881673,
+    "usd": 2.62,
+    "shares": 9.36,
+    "price": 0.28
+   },
+   {
+    "ts": 1795881684,
+    "usd": 1.4,
+    "shares": 5.0,
+    "price": 0.28
+   },
+   {
+    "ts": 1795881684,
+    "usd": 1.4,
+    "shares": 5.0,
+    "price": 0.28
+   },
+   {
+    "ts": 1795881685,
+    "usd": 1.4,
+    "shares": 5.0,
+    "price": 0.28
+   },
+   {
+    "ts": 1795881687,
+    "usd": 1.54,
+    "shares": 5.5,
+    "price": 0.28
+   },
+   {
+    "ts": 1795881687,
+    "usd": 1.4,
+    "shares": 5.0,
+    "price": 0.28
+   },
+   {
+    "ts": 1795881688,
+    "usd": 1.4,
+    "shares": 5.0,
+    "price": 0.28
+   },
+   {
+    "ts": 1795881690,
+    "usd": 1.4,
+    "shares": 5.0,
+    "price": 0.28
+   },
+   {
+    "ts": 1795881691,
+    "usd": 1.4,
+    "shares": 5.0,
+    "price": 0.28
+   },
+   {
+    "ts": 1795881691,
+    "usd": 1.4,
+    "shares": 5.0,
+    "price": 0.28
+   },
+   {
+    "ts": 1795881693,
+    "usd": 1.4,
+    "shares": 5.0,
+    "price": 0.28
+   },
+   {
+    "ts": 1795881694,
+    "usd": 1.4,
+    "shares": 5.0,
+    "price": 0.28
+   },
+   {
+    "ts": 1795881696,
+    "usd": 1.4,
+    "shares": 5.0,
+    "price": 0.28
+   },
+   {
+    "ts": 1795881696,
+    "usd": 1.4,
+    "shares": 5.0,
+    "price": 0.28
+   },
+   {
+    "ts": 1795881697,
+    "usd": 1.4,
+    "shares": 5.0,
+    "price": 0.28
+   },
+   {
+    "ts": 1795881699,
+    "usd": 1.4,
+    "shares": 5.0,
+    "price": 0.28
+   },
+   {
+    "ts": 1795881699,
+    "usd": 2.67,
+    "shares": 9.52,
+    "price": 0.28
+   },
+   {
+    "ts": 1795881700,
+    "usd": 1.4,
+    "shares": 5.0,
+    "price": 0.28
+   },
+   {
+    "ts": 1795881703,
+    "usd": 1.4,
+    "shares": 5.0,
+    "price": 0.28
+   },
+   {
+    "ts": 1795881703,
+    "usd": 1.4,
+    "shares": 5.0,
+    "price": 0.28
+   },
+   {
+    "ts": 1795881705,
+    "usd": 1.4,
+    "shares": 5.0,
+    "price": 0.28
+   },
+   {
+    "ts": 1795881708,
+    "usd": 1.57,
+    "shares": 5.6,
+    "price": 0.28
+   },
+   {
+    "ts": 1795881708,
+    "usd": 1.4,
+    "shares": 5.0,
+    "price": 0.28
+   },
+   {
+    "ts": 1795881709,
+    "usd": 1.4,
+    "shares": 5.0,
+    "price": 0.28
+   },
+   {
+    "ts": 1795881712,
+    "usd": 1.4,
+    "shares": 5.0,
+    "price": 0.28
+   },
+   {
+    "ts": 1795881714,
+    "usd": 2.75,
+    "shares": 9.81,
+    "price": 0.28
+   },
+   {
+    "ts": 1795881714,
+    "usd": 1.4,
+    "shares": 5.0,
+    "price": 0.28
+   },
+   {
+    "ts": 1795881730,
+    "usd": 1.4,
+    "shares": 5.0,
+    "price": 0.28
+   }
+  ],
+  "id": 17
+ },
+ {
+  "a": "0x12d6cccfc7470a3f4bafc53599a4779cbf2cf2a8",
+  "n": "classified",
+  "avatar": "https://polymarket-upload.s3.us-east-2.amazonaws.com/profile-image-2637613-f573f7f0-53b7-4a8d-b884-fec7b37d1b7d.png",
+  "t": "Will the Fed increase interest rates by 50+ bps after the December 2026 meeting?",
+  "url": "https://polymarket.com/event/fed-decision-in-december-20260729232808632/will-the-fed-increase-interest-rates-by-50-bps-after-the-december-2026-meeting-20260729232808637",
+  "img": "https://polymarket-upload.s3.us-east-2.amazonaws.com/fed-decision-in-september-762-c4RyWuxRPo1L.jpg",
+  "cid": "0xa5f8a44504de30fa36fff2406b2b27b3d15476ed50448e4fc3ead4861d8a5e3e",
+  "slug": "will-the-fed-increase-interest-rates-by-50-bps-after-the-december-2026-meeting-20260729232808637",
+  "side": "SELL",
+  "out": "Yes",
+  "price": 0.018,
+  "usd": 45.0,
+  "shares": 2500.0,
+  "ts": 1795881720,
+  "held": 40000.04,
+  "heldUsd": 700.0,
   "peak": 55967.73,
   "chip": "Against",
   "split": "5/7",
   "arrow": "\u2193",
   "fills": [],
-  "id": 1
+  "id": 18
+ },
+ {
+  "a": "0x5a218c7ad04135830a45c41aaed7294df7809318",
+  "n": "balthazar",
+  "avatar": "https://polymarket-upload.s3.us-east-2.amazonaws.com/profile-image-1873784-90701920-ed3d-4d2c-bfee-9129b7f735a0.gif",
+  "t": "Will the price of Solana be between $60 and $70 on November 28?",
+  "url": "https://polymarket.com/event/solana-price-on-november-28-2026/will-the-price-of-solana-be-between-60-70-on-november-28-2026",
+  "img": "https://polymarket-upload.s3.us-east-2.amazonaws.com/SOL-logo.png",
+  "cid": "0x7f0c84990ce5ccf49edb658ab094664a8bcaabb4fa31bdb00f7bcf17560ba2d0",
+  "slug": "will-the-price-of-solana-be-between-60-70-on-november-28-2026",
+  "side": "BUY",
+  "out": "No",
+  "price": 0.9637,
+  "usd": 14.46,
+  "shares": 15.0,
+  "ts": 1795881700,
+  "held": 35.0,
+  "heldUsd": 33.42,
+  "peak": 35.0,
+  "chip": "Exited",
+  "split": "",
+  "arrow": "\u2193",
+  "fills": [],
+  "id": 19
+ },
+ {
+  "a": "0x3dca854f147d9b9ecc56d37800f36b347ce23c13",
+  "n": "Ryxon21",
+  "avatar": "https://polymarket-upload.s3.us-east-2.amazonaws.com/profile-image-3741982-fa6ae504-06b2-4a07-82e9-9d1726c7bd34.webp",
+  "t": "Will PSOE win the most seats in the 2026 Spanish general election?",
+  "url": "https://polymarket.com/event/spain-general-election-winner/will-psoe-win-the-most-seats-in-the-2026-spanish-general-election",
+  "img": "https://polymarket-upload.s3.us-east-2.amazonaws.com/es26-psoe-99bb5820c4.jpg",
+  "cid": "0x989e60030a12b3b8c3014ca744df34fce5bc014a803f5a0c717557e11a0a04b8",
+  "slug": "will-psoe-win-the-most-seats-in-the-2026-spanish-general-election",
+  "side": "SELL",
+  "out": "Yes",
+  "price": 0.29,
+  "usd": 126.7,
+  "shares": 436.9,
+  "ts": 1795881663,
+  "held": 0.13,
+  "heldUsd": 0.04,
+  "peak": 6000.43,
+  "chip": "Against",
+  "split": "4/6",
+  "arrow": "\u2193",
+  "fills": [],
+  "id": 20
+ },
+ {
+  "a": "0x5a218c7ad04135830a45c41aaed7294df7809318",
+  "n": "balthazar",
+  "avatar": "https://polymarket-upload.s3.us-east-2.amazonaws.com/profile-image-1873784-90701920-ed3d-4d2c-bfee-9129b7f735a0.gif",
+  "t": "Will Carlos Cuerpo be the next Prime Minister of Spain?",
+  "url": "https://polymarket.com/event/next-prime-minister-of-spain-20260625005215443/will-carlos-cuerpo-be-the-next-prime-minister-of-spain-20260713193458523",
+  "img": "https://polymarket-upload.s3.us-east-2.amazonaws.com/spain-pm-fade3-carlos-cuerpo-a63ee60dfa.jpg",
+  "cid": "0xc574bd2c370e346f31f9138a6466ea9ca9398dfc7c14f9ff14e4bae1b5ad36b0",
+  "slug": "will-carlos-cuerpo-be-the-next-prime-minister-of-spain-20260713193458523",
+  "side": "SELL",
+  "out": "Yes",
+  "price": 0.002,
+  "usd": 1.0,
+  "shares": 500.0,
+  "ts": 1795881640,
+  "held": 5073.67,
+  "heldUsd": 7.61,
+  "peak": 7573.67,
+  "chip": "Against",
+  "split": "1/1",
+  "arrow": "",
+  "fills": [],
+  "id": 21
+ },
+ {
+  "a": "0x12d6cccfc7470a3f4bafc53599a4779cbf2cf2a8",
+  "n": "classified",
+  "avatar": "https://polymarket-upload.s3.us-east-2.amazonaws.com/profile-image-2637613-f573f7f0-53b7-4a8d-b884-fec7b37d1b7d.png",
+  "t": "Will the Fed increase interest rates by 50+ bps after the December 2026 meeting?",
+  "url": "https://polymarket.com/event/fed-decision-in-december-20260729232808632/will-the-fed-increase-interest-rates-by-50-bps-after-the-december-2026-meeting-20260729232808637",
+  "img": "https://polymarket-upload.s3.us-east-2.amazonaws.com/fed-decision-in-september-762-c4RyWuxRPo1L.jpg",
+  "cid": "0xa5f8a44504de30fa36fff2406b2b27b3d15476ed50448e4fc3ead4861d8a5e3e",
+  "slug": "will-the-fed-increase-interest-rates-by-50-bps-after-the-december-2026-meeting-20260729232808637",
+  "side": "SELL",
+  "out": "Yes",
+  "price": 0.018,
+  "usd": 2.0,
+  "shares": 111.11,
+  "ts": 1795881511,
+  "held": 40000.04,
+  "heldUsd": 700.0,
+  "peak": 55967.73,
+  "chip": "Against",
+  "split": "5/7",
+  "arrow": "\u2193",
+  "fills": [],
+  "id": 22
  },
  {
   "a": "0x6d9fc316c3b8377060a44b852ba664adbfd59790",
@@ -62,14 +779,14 @@
   "usd": 2.27,
   "shares": 2.8,
   "ts": 1795881511,
-  "held": 8313.63,
-  "heldUsd": 6692.47,
+  "held": 8298.53,
+  "heldUsd": 6680.32,
   "peak": 11829.47,
   "chip": "With",
   "split": "3/3",
   "arrow": "\u2193",
   "fills": [],
-  "id": 2
+  "id": 23
  },
  {
   "a": "0x1f0a343513aa6060488fabe96960e6d1e177f7aa",
@@ -87,13 +804,13 @@
   "shares": 799.79,
   "ts": 1795881490,
   "held": 3999.4,
-  "heldUsd": 2993.55,
+  "heldUsd": 2997.55,
   "peak": 4799.19,
   "chip": "Against",
   "split": "4/4",
   "arrow": "\u2193",
   "fills": [],
-  "id": 3
+  "id": 24
  },
  {
   "a": "0x5a218c7ad04135830a45c41aaed7294df7809318",
@@ -110,14 +827,14 @@
   "usd": 5.0,
   "shares": 9.61,
   "ts": 1795881453,
-  "held": 92.53,
-  "heldUsd": 47.65,
+  "held": 82.53,
+  "heldUsd": 42.5,
   "peak": 102.14,
   "chip": "Against",
   "split": "1/1",
   "arrow": "",
   "fills": [],
-  "id": 4
+  "id": 25
  },
  {
   "a": "0xe639e41094bbeae18f3e6d1790c17299183f082a",
@@ -134,14 +851,14 @@
   "usd": 51.07,
   "shares": 54.33,
   "ts": 1795881433,
-  "held": 291674.3,
-  "heldUsd": 275632.21,
-  "peak": 291674.3,
+  "held": 291831.89,
+  "heldUsd": 275781.14,
+  "peak": 291831.89,
   "chip": "With",
   "split": "6/7",
   "arrow": "\u2193",
   "fills": [],
-  "id": 5
+  "id": 26
  },
  {
   "a": "0x1f0a343513aa6060488fabe96960e6d1e177f7aa",
@@ -165,7 +882,7 @@
   "split": "10/12",
   "arrow": "",
   "fills": [],
-  "id": 6
+  "id": 27
  },
  {
   "a": "0x5a218c7ad04135830a45c41aaed7294df7809318",
@@ -182,14 +899,14 @@
   "usd": 3.78,
   "shares": 20.0,
   "ts": 1795881285,
-  "held": 20.0,
-  "heldUsd": 5.32,
-  "peak": 20.0,
+  "held": 29.0,
+  "heldUsd": 14.82,
+  "peak": 29.0,
   "chip": "Exited",
   "split": "",
   "arrow": "\u2193",
   "fills": [],
-  "id": 7
+  "id": 28
  },
  {
   "a": "0x5a218c7ad04135830a45c41aaed7294df7809318",
@@ -206,14 +923,14 @@
   "usd": 16.4,
   "shares": 20.0,
   "ts": 1795881285,
-  "held": 20.0,
-  "heldUsd": 16.9,
-  "peak": 20.0,
+  "held": 50.0,
+  "heldUsd": 24.75,
+  "peak": 50.0,
   "chip": "First",
   "split": "",
-  "arrow": "\u2191",
+  "arrow": "",
   "fills": [],
-  "id": 8
+  "id": 29
  },
  {
   "a": "0x5a218c7ad04135830a45c41aaed7294df7809318",
@@ -237,7 +954,7 @@
   "split": "1/1",
   "arrow": "\u2191",
   "fills": [],
-  "id": 9
+  "id": 30
  },
  {
   "a": "0x5a218c7ad04135830a45c41aaed7294df7809318",
@@ -280,7 +997,7 @@
     "price": 0.25
    }
   ],
-  "id": 10
+  "id": 31
  },
  {
   "a": "0x12d6cccfc7470a3f4bafc53599a4779cbf2cf2a8",
@@ -317,7 +1034,7 @@
     "price": 0.984
    }
   ],
-  "id": 11
+  "id": 32
  },
  {
   "a": "0x1f0a343513aa6060488fabe96960e6d1e177f7aa",
@@ -341,7 +1058,7 @@
   "split": "4/4",
   "arrow": "",
   "fills": [],
-  "id": 12
+  "id": 33
  },
  {
   "a": "0xed107a85a4585a381e48c7f7ca4144909e7dd2e5",
@@ -365,7 +1082,7 @@
   "split": "4/4",
   "arrow": "",
   "fills": [],
-  "id": 13
+  "id": 34
  },
  {
   "a": "0x6d9fc316c3b8377060a44b852ba664adbfd59790",
@@ -382,14 +1099,14 @@
   "usd": 7.39,
   "shares": 9.12,
   "ts": 1795881133,
-  "held": 8313.63,
-  "heldUsd": 6692.47,
+  "held": 8298.53,
+  "heldUsd": 6680.32,
   "peak": 11829.47,
   "chip": "With",
   "split": "3/3",
   "arrow": "\u2193",
   "fills": [],
-  "id": 14
+  "id": 35
  },
  {
   "a": "0x5a218c7ad04135830a45c41aaed7294df7809318",
@@ -407,13 +1124,13 @@
   "shares": 50.0,
   "ts": 1795881054,
   "held": 50.0,
-  "heldUsd": 1.2,
+  "heldUsd": 1.05,
   "peak": 50.0,
   "chip": "Exited",
   "split": "",
   "arrow": "\u2193",
   "fills": [],
-  "id": 15
+  "id": 36
  },
  {
   "a": "0x5a218c7ad04135830a45c41aaed7294df7809318",
@@ -431,13 +1148,13 @@
   "shares": 50.0,
   "ts": 1795881054,
   "held": 547.28,
-  "heldUsd": 530.04,
+  "heldUsd": 533.05,
   "peak": 547.28,
   "chip": "First",
   "split": "",
   "arrow": "",
   "fills": [],
-  "id": 16
+  "id": 37
  },
  {
   "a": "0x5a218c7ad04135830a45c41aaed7294df7809318",
@@ -461,7 +1178,7 @@
   "split": "1/1",
   "arrow": "",
   "fills": [],
-  "id": 17
+  "id": 38
  },
  {
   "a": "0x12d6cccfc7470a3f4bafc53599a4779cbf2cf2a8",
@@ -478,14 +1195,14 @@
   "usd": 1.0,
   "shares": 55.56,
   "ts": 1795881030,
-  "held": 44629.97,
-  "heldUsd": 781.02,
+  "held": 40000.04,
+  "heldUsd": 700.0,
   "peak": 55967.73,
   "chip": "Against",
   "split": "5/7",
   "arrow": "\u2193",
   "fills": [],
-  "id": 18
+  "id": 39
  },
  {
   "a": "0xa8c63f775ddbbe66b56614191747def3021444e8",
@@ -509,7 +1226,7 @@
   "split": "3/4",
   "arrow": "\u2191",
   "fills": [],
-  "id": 19
+  "id": 40
  },
  {
   "a": "0x1f0a343513aa6060488fabe96960e6d1e177f7aa",
@@ -527,13 +1244,13 @@
   "shares": 242.0,
   "ts": 1795880932,
   "held": 242.0,
-  "heldUsd": 221.91,
+  "heldUsd": 221.43,
   "peak": 242.0,
   "chip": "First",
   "split": "",
   "arrow": "\u2191",
   "fills": [],
-  "id": 20
+  "id": 41
  },
  {
   "a": "0x1f0a343513aa6060488fabe96960e6d1e177f7aa",
@@ -557,7 +1274,7 @@
   "split": "1/1",
   "arrow": "",
   "fills": [],
-  "id": 21
+  "id": 42
  },
  {
   "a": "0x5a218c7ad04135830a45c41aaed7294df7809318",
@@ -575,13 +1292,13 @@
   "shares": 40.0,
   "ts": 1795880874,
   "held": 919.49,
-  "heldUsd": 25.29,
+  "heldUsd": 14.25,
   "peak": 919.49,
   "chip": "First",
   "split": "",
   "arrow": "",
   "fills": [],
-  "id": 22
+  "id": 43
  },
  {
   "a": "0x5a218c7ad04135830a45c41aaed7294df7809318",
@@ -599,13 +1316,13 @@
   "shares": 40.0,
   "ts": 1795880874,
   "held": 422.32,
-  "heldUsd": 412.82,
+  "heldUsd": 413.24,
   "peak": 422.32,
   "chip": "Exited",
   "split": "",
   "arrow": "\u2193",
   "fills": [],
-  "id": 23
+  "id": 44
  },
  {
   "a": "0x5a218c7ad04135830a45c41aaed7294df7809318",
@@ -622,9 +1339,9 @@
   "usd": 2.0,
   "shares": 1000.0,
   "ts": 1795880871,
-  "held": 5573.67,
-  "heldUsd": 8.36,
-  "peak": 8073.67,
+  "held": 5073.67,
+  "heldUsd": 7.61,
+  "peak": 7573.67,
   "chip": "Against",
   "split": "1/1",
   "arrow": "",
@@ -642,7 +1359,7 @@
     "price": 0.002
    }
   ],
-  "id": 24
+  "id": 45
  },
  {
   "a": "0x5a218c7ad04135830a45c41aaed7294df7809318",
@@ -660,7 +1377,7 @@
   "shares": 249.99,
   "ts": 1795880853,
   "held": 187.85,
-  "heldUsd": 174.04,
+  "heldUsd": 177.24,
   "peak": 479.99,
   "chip": "Exited",
   "split": "",
@@ -679,7 +1396,7 @@
     "price": 0.9197
    }
   ],
-  "id": 25
+  "id": 46
  },
  {
   "a": "0x5a218c7ad04135830a45c41aaed7294df7809318",
@@ -697,7 +1414,7 @@
   "shares": 250.0,
   "ts": 1795880853,
   "held": 194.45,
-  "heldUsd": 13.61,
+  "heldUsd": 10.69,
   "peak": 480.0,
   "chip": "Exited",
   "split": "",
@@ -734,7 +1451,7 @@
     "price": 0.07
    }
   ],
-  "id": 26
+  "id": 47
  },
  {
   "a": "0x6d9fc316c3b8377060a44b852ba664adbfd59790",
@@ -751,8 +1468,8 @@
   "usd": 112.2,
   "shares": 138.52,
   "ts": 1795880844,
-  "held": 8313.63,
-  "heldUsd": 6692.47,
+  "held": 8298.53,
+  "heldUsd": 6680.32,
   "peak": 11829.47,
   "chip": "With",
   "split": "3/3",
@@ -771,7 +1488,7 @@
     "price": 0.81
    }
   ],
-  "id": 27
+  "id": 48
  },
  {
   "a": "0x3dca854f147d9b9ecc56d37800f36b347ce23c13",
@@ -788,8 +1505,8 @@
   "usd": 101.9,
   "shares": 351.38,
   "ts": 1795880784,
-  "held": 437.03,
-  "heldUsd": 124.55,
+  "held": 0.13,
+  "heldUsd": 0.04,
   "peak": 6000.43,
   "chip": "Against",
   "split": "4/6",
@@ -808,7 +1525,7 @@
     "price": 0.29
    }
   ],
-  "id": 28
+  "id": 49
  },
  {
   "a": "0xf1f9a438f2697381b4ac8eb283d6f4dd772d1245",
@@ -825,9 +1542,9 @@
   "usd": 12.16,
   "shares": 43.44,
   "ts": 1795880784,
-  "held": 13683.13,
-  "heldUsd": 3899.69,
-  "peak": 13683.13,
+  "held": 13955.78,
+  "heldUsd": 3977.4,
+  "peak": 13955.78,
   "chip": "With",
   "split": "4/6",
   "arrow": "\u2193",
@@ -851,7 +1568,7 @@
     "price": 0.28
    }
   ],
-  "id": 29
+  "id": 50
  },
  {
   "a": "0x5a218c7ad04135830a45c41aaed7294df7809318",
@@ -869,7 +1586,7 @@
   "shares": 199.0,
   "ts": 1795880713,
   "held": 604.55,
-  "heldUsd": 383.89,
+  "heldUsd": 386.91,
   "peak": 803.55,
   "chip": "Against",
   "split": "1/1",
@@ -888,7 +1605,7 @@
     "price": 0.61
    }
   ],
-  "id": 30
+  "id": 51
  },
  {
   "a": "0x5a218c7ad04135830a45c41aaed7294df7809318",
@@ -912,7 +1629,7 @@
   "split": "",
   "arrow": "\u2193",
   "fills": [],
-  "id": 31
+  "id": 52
  },
  {
   "a": "0x5a218c7ad04135830a45c41aaed7294df7809318",
@@ -930,13 +1647,13 @@
   "shares": 20.0,
   "ts": 1795880688,
   "held": 3.16,
-  "heldUsd": 3.15,
+  "heldUsd": 3.12,
   "peak": 20.0,
   "chip": "First",
   "split": "",
   "arrow": "\u2191",
   "fills": [],
-  "id": 32
+  "id": 53
  },
  {
   "a": "0x5a218c7ad04135830a45c41aaed7294df7809318",
@@ -960,7 +1677,7 @@
   "split": "",
   "arrow": "\u2191",
   "fills": [],
-  "id": 33
+  "id": 54
  },
  {
   "a": "0x5a218c7ad04135830a45c41aaed7294df7809318",
@@ -978,7 +1695,7 @@
   "shares": 274.0,
   "ts": 1795880673,
   "held": 310.36,
-  "heldUsd": 201.73,
+  "heldUsd": 198.63,
   "peak": 584.36,
   "chip": "Against",
   "split": "1/1",
@@ -997,7 +1714,7 @@
     "price": 0.6
    }
   ],
-  "id": 34
+  "id": 55
  },
  {
   "a": "0x5a218c7ad04135830a45c41aaed7294df7809318",
@@ -1021,7 +1738,7 @@
   "split": "",
   "arrow": "",
   "fills": [],
-  "id": 35
+  "id": 56
  },
  {
   "a": "0x5a218c7ad04135830a45c41aaed7294df7809318",
@@ -1045,7 +1762,7 @@
   "split": "",
   "arrow": "",
   "fills": [],
-  "id": 36
+  "id": 57
  },
  {
   "a": "0x7c3db723f1d4d8cb9c550095203b686cb11e5c6b",
@@ -1063,13 +1780,13 @@
   "shares": 77.35,
   "ts": 1795880592,
   "held": 2000.0,
-  "heldUsd": 1821.0,
+  "heldUsd": 1825.0,
   "peak": 2000.0,
   "chip": "With",
   "split": "2/3",
   "arrow": "\u2193",
   "fills": [],
-  "id": 37
+  "id": 58
  },
  {
   "a": "0x5a218c7ad04135830a45c41aaed7294df7809318",
@@ -1087,13 +1804,13 @@
   "shares": 5.99,
   "ts": 1795880590,
   "held": 5.99,
-  "heldUsd": 5.97,
+  "heldUsd": 5.98,
   "peak": 5.99,
   "chip": "Exited",
   "split": "",
   "arrow": "\u2193",
   "fills": [],
-  "id": 38
+  "id": 59
  },
  {
   "a": "0x5a218c7ad04135830a45c41aaed7294df7809318",
@@ -1117,7 +1834,7 @@
   "split": "",
   "arrow": "",
   "fills": [],
-  "id": 39
+  "id": 60
  },
  {
   "a": "0x7c3db723f1d4d8cb9c550095203b686cb11e5c6b",
@@ -1141,7 +1858,7 @@
   "split": "2/4",
   "arrow": "\u2191",
   "fills": [],
-  "id": 40
+  "id": 61
  },
  {
   "a": "0x12d6cccfc7470a3f4bafc53599a4779cbf2cf2a8",
@@ -1165,7 +1882,7 @@
   "split": "2/2",
   "arrow": "",
   "fills": [],
-  "id": 41
+  "id": 62
  },
  {
   "a": "0x5a218c7ad04135830a45c41aaed7294df7809318",
@@ -1202,7 +1919,7 @@
     "price": 0.23
    }
   ],
-  "id": 42
+  "id": 63
  },
  {
   "a": "0x5a218c7ad04135830a45c41aaed7294df7809318",
@@ -1239,7 +1956,7 @@
     "price": 0.8913
    }
   ],
-  "id": 43
+  "id": 64
  },
  {
   "a": "0x5a218c7ad04135830a45c41aaed7294df7809318",
@@ -1257,7 +1974,7 @@
   "shares": 137.85,
   "ts": 1795880343,
   "held": 187.85,
-  "heldUsd": 13.81,
+  "heldUsd": 10.61,
   "peak": 187.85,
   "chip": "Exited",
   "split": "",
@@ -1282,7 +1999,7 @@
     "price": 0.087
    }
   ],
-  "id": 44
+  "id": 65
  },
  {
   "a": "0x5a218c7ad04135830a45c41aaed7294df7809318",
@@ -1300,7 +2017,7 @@
   "shares": 137.84,
   "ts": 1795880343,
   "held": 187.84,
-  "heldUsd": 174.69,
+  "heldUsd": 177.5,
   "peak": 187.84,
   "chip": "Exited",
   "split": "",
@@ -1325,7 +2042,7 @@
     "price": 0.8835
    }
   ],
-  "id": 45
+  "id": 66
  },
  {
   "a": "0x12d6cccfc7470a3f4bafc53599a4779cbf2cf2a8",
@@ -1342,14 +2059,14 @@
   "usd": 1.08,
   "shares": 59.98,
   "ts": 1795880290,
-  "held": 44629.97,
-  "heldUsd": 781.02,
+  "held": 40000.04,
+  "heldUsd": 700.0,
   "peak": 55967.73,
   "chip": "Against",
   "split": "5/7",
   "arrow": "\u2193",
   "fills": [],
-  "id": 46
+  "id": 67
  },
  {
   "a": "0x6d9fc316c3b8377060a44b852ba664adbfd59790",
@@ -1366,8 +2083,8 @@
   "usd": 10.54,
   "shares": 13.01,
   "ts": 1795880227,
-  "held": 8313.63,
-  "heldUsd": 6692.47,
+  "held": 8298.53,
+  "heldUsd": 6680.32,
   "peak": 11829.47,
   "chip": "With",
   "split": "3/3",
@@ -1386,7 +2103,7 @@
     "price": 0.81
    }
   ],
-  "id": 47
+  "id": 68
  },
  {
   "a": "0xf1f9a438f2697381b4ac8eb283d6f4dd772d1245",
@@ -1403,14 +2120,14 @@
   "usd": 2.96,
   "shares": 10.57,
   "ts": 1795880115,
-  "held": 13683.13,
-  "heldUsd": 3899.69,
-  "peak": 13683.13,
+  "held": 13955.78,
+  "heldUsd": 3977.4,
+  "peak": 13955.78,
   "chip": "With",
   "split": "4/6",
   "arrow": "\u2193",
   "fills": [],
-  "id": 48
+  "id": 69
  },
  {
   "a": "0x3dca854f147d9b9ecc56d37800f36b347ce23c13",
@@ -1427,14 +2144,14 @@
   "usd": 30.51,
   "shares": 105.21,
   "ts": 1795880106,
-  "held": 437.03,
-  "heldUsd": 124.55,
+  "held": 0.13,
+  "heldUsd": 0.04,
   "peak": 6000.43,
   "chip": "Against",
   "split": "4/6",
   "arrow": "\u2193",
   "fills": [],
-  "id": 49
+  "id": 70
  },
  {
   "a": "0xe639e41094bbeae18f3e6d1790c17299183f082a",
@@ -1451,14 +2168,14 @@
   "usd": 36.66,
   "shares": 39.0,
   "ts": 1795880038,
-  "held": 291674.3,
-  "heldUsd": 275632.21,
-  "peak": 291674.3,
+  "held": 291831.89,
+  "heldUsd": 275781.14,
+  "peak": 291831.89,
   "chip": "With",
   "split": "6/7",
   "arrow": "\u2193",
   "fills": [],
-  "id": 50
+  "id": 71
  },
  {
   "a": "0x5a218c7ad04135830a45c41aaed7294df7809318",
@@ -1482,7 +2199,7 @@
   "split": "",
   "arrow": "",
   "fills": [],
-  "id": 51
+  "id": 72
  },
  {
   "a": "0x5a218c7ad04135830a45c41aaed7294df7809318",
@@ -1506,7 +2223,7 @@
   "split": "",
   "arrow": "",
   "fills": [],
-  "id": 52
+  "id": 73
  },
  {
   "a": "0x5a218c7ad04135830a45c41aaed7294df7809318",
@@ -1530,7 +2247,7 @@
   "split": "",
   "arrow": "",
   "fills": [],
-  "id": 53
+  "id": 74
  },
  {
   "a": "0x5a218c7ad04135830a45c41aaed7294df7809318",
@@ -1554,7 +2271,7 @@
   "split": "",
   "arrow": "\u2191",
   "fills": [],
-  "id": 54
+  "id": 75
  },
  {
   "a": "0x5a218c7ad04135830a45c41aaed7294df7809318",
@@ -1572,13 +2289,13 @@
   "shares": 30.0,
   "ts": 1795879726,
   "held": 187.85,
-  "heldUsd": 174.04,
+  "heldUsd": 177.24,
   "peak": 479.99,
   "chip": "Exited",
   "split": "",
   "arrow": "",
   "fills": [],
-  "id": 55
+  "id": 76
  },
  {
   "a": "0x5a218c7ad04135830a45c41aaed7294df7809318",
@@ -1596,13 +2313,13 @@
   "shares": 30.0,
   "ts": 1795879726,
   "held": 194.45,
-  "heldUsd": 13.61,
+  "heldUsd": 10.69,
   "peak": 480.0,
   "chip": "Exited",
   "split": "",
   "arrow": "",
   "fills": [],
-  "id": 56
+  "id": 77
  },
  {
   "a": "0x401ee31e9ebf9ab9f6315cd95faca5f950436fc9",
@@ -1626,7 +2343,7 @@
   "split": "1/1",
   "arrow": "\u2191",
   "fills": [],
-  "id": 57
+  "id": 78
  },
  {
   "a": "0x7c3db723f1d4d8cb9c550095203b686cb11e5c6b",
@@ -1644,7 +2361,7 @@
   "shares": 1922.65,
   "ts": 1795879660,
   "held": 2000.0,
-  "heldUsd": 1821.0,
+  "heldUsd": 1825.0,
   "peak": 2000.0,
   "chip": "With",
   "split": "2/3",
@@ -1669,7 +2386,7 @@
     "price": 0.913
    }
   ],
-  "id": 58
+  "id": 79
  },
  {
   "a": "0x5a218c7ad04135830a45c41aaed7294df7809318",
@@ -1693,7 +2410,7 @@
   "split": "",
   "arrow": "",
   "fills": [],
-  "id": 59
+  "id": 80
  },
  {
   "a": "0x5a218c7ad04135830a45c41aaed7294df7809318",
@@ -1717,7 +2434,7 @@
   "split": "1/2",
   "arrow": "",
   "fills": [],
-  "id": 60
+  "id": 81
  },
  {
   "a": "0x5a218c7ad04135830a45c41aaed7294df7809318",
@@ -1741,7 +2458,7 @@
   "split": "",
   "arrow": "",
   "fills": [],
-  "id": 61
+  "id": 82
  },
  {
   "a": "0x5a218c7ad04135830a45c41aaed7294df7809318",
@@ -1765,7 +2482,7 @@
   "split": "1/1",
   "arrow": "",
   "fills": [],
-  "id": 62
+  "id": 83
  },
  {
   "a": "0xe639e41094bbeae18f3e6d1790c17299183f082a",
@@ -1782,14 +2499,14 @@
   "usd": 470.0,
   "shares": 500.0,
   "ts": 1795879644,
-  "held": 291674.3,
-  "heldUsd": 275632.21,
-  "peak": 291674.3,
+  "held": 291831.89,
+  "heldUsd": 275781.14,
+  "peak": 291831.89,
   "chip": "With",
   "split": "6/7",
   "arrow": "\u2193",
   "fills": [],
-  "id": 63
+  "id": 84
  },
  {
   "a": "0x3dca854f147d9b9ecc56d37800f36b347ce23c13",
@@ -1813,7 +2530,7 @@
   "split": "4/7",
   "arrow": "\u2193",
   "fills": [],
-  "id": 64
+  "id": 85
  },
  {
   "a": "0x401ee31e9ebf9ab9f6315cd95faca5f950436fc9",
@@ -1837,7 +2554,7 @@
   "split": "1/1",
   "arrow": "\u2191",
   "fills": [],
-  "id": 65
+  "id": 86
  },
  {
   "a": "0x1f0a343513aa6060488fabe96960e6d1e177f7aa",
@@ -1874,7 +2591,7 @@
     "price": 0.94
    }
   ],
-  "id": 66
+  "id": 87
  },
  {
   "a": "0xe639e41094bbeae18f3e6d1790c17299183f082a",
@@ -1891,9 +2608,9 @@
   "usd": 840.42,
   "shares": 894.06,
   "ts": 1795879459,
-  "held": 291674.3,
-  "heldUsd": 275632.21,
-  "peak": 291674.3,
+  "held": 291831.89,
+  "heldUsd": 275781.14,
+  "peak": 291831.89,
   "chip": "With",
   "split": "6/7",
   "arrow": "\u2193",
@@ -1917,7 +2634,7 @@
     "price": 0.94
    }
   ],
-  "id": 67
+  "id": 88
  },
  {
   "a": "0x1f0a343513aa6060488fabe96960e6d1e177f7aa",
@@ -1941,7 +2658,7 @@
   "split": "10/12",
   "arrow": "",
   "fills": [],
-  "id": 68
+  "id": 89
  },
  {
   "a": "0x6d9fc316c3b8377060a44b852ba664adbfd59790",
@@ -1958,14 +2675,14 @@
   "usd": 4.82,
   "shares": 5.95,
   "ts": 1795879344,
-  "held": 8313.63,
-  "heldUsd": 6692.47,
+  "held": 8298.53,
+  "heldUsd": 6680.32,
   "peak": 11829.47,
   "chip": "With",
   "split": "3/3",
   "arrow": "\u2193",
   "fills": [],
-  "id": 69
+  "id": 90
  },
  {
   "a": "0x401ee31e9ebf9ab9f6315cd95faca5f950436fc9",
@@ -1989,7 +2706,7 @@
   "split": "3/3",
   "arrow": "\u2191",
   "fills": [],
-  "id": 70
+  "id": 91
  },
  {
   "a": "0x3dca854f147d9b9ecc56d37800f36b347ce23c13",
@@ -2006,8 +2723,8 @@
   "usd": 25.7,
   "shares": 88.62,
   "ts": 1795879200,
-  "held": 437.03,
-  "heldUsd": 124.55,
+  "held": 0.13,
+  "heldUsd": 0.04,
   "peak": 6000.43,
   "chip": "Against",
   "split": "4/6",
@@ -2038,7 +2755,7 @@
     "price": 0.29
    }
   ],
-  "id": 71
+  "id": 92
  },
  {
   "a": "0xf1f9a438f2697381b4ac8eb283d6f4dd772d1245",
@@ -2055,9 +2772,9 @@
   "usd": 158.9,
   "shares": 567.51,
   "ts": 1795879198,
-  "held": 13683.13,
-  "heldUsd": 3899.69,
-  "peak": 13683.13,
+  "held": 13955.78,
+  "heldUsd": 3977.4,
+  "peak": 13955.78,
   "chip": "With",
   "split": "4/6",
   "arrow": "\u2193",
@@ -2081,7 +2798,7 @@
     "price": 0.28
    }
   ],
-  "id": 72
+  "id": 93
  },
  {
   "a": "0xa8c63f775ddbbe66b56614191747def3021444e8",
@@ -2099,13 +2816,13 @@
   "shares": 54.89,
   "ts": 1795879174,
   "held": 599.99,
-  "heldUsd": 524.09,
+  "heldUsd": 524.69,
   "peak": 600.05,
   "chip": "With",
   "split": "5/5",
   "arrow": "",
   "fills": [],
-  "id": 73
+  "id": 94
  },
  {
   "a": "0x401ee31e9ebf9ab9f6315cd95faca5f950436fc9",
@@ -2129,7 +2846,7 @@
   "split": "2/2",
   "arrow": "\u2191",
   "fills": [],
-  "id": 74
+  "id": 95
  },
  {
   "a": "0x401ee31e9ebf9ab9f6315cd95faca5f950436fc9",
@@ -2153,7 +2870,7 @@
   "split": "",
   "arrow": "\u2191",
   "fills": [],
-  "id": 75
+  "id": 96
  },
  {
   "a": "0x3dca854f147d9b9ecc56d37800f36b347ce23c13",
@@ -2170,14 +2887,14 @@
   "usd": 1.45,
   "shares": 5.0,
   "ts": 1795878940,
-  "held": 437.03,
-  "heldUsd": 124.55,
+  "held": 0.13,
+  "heldUsd": 0.04,
   "peak": 6000.43,
   "chip": "Against",
   "split": "4/6",
   "arrow": "\u2193",
   "fills": [],
-  "id": 76
+  "id": 97
  },
  {
   "a": "0x401ee31e9ebf9ab9f6315cd95faca5f950436fc9",
@@ -2201,7 +2918,7 @@
   "split": "1/2",
   "arrow": "",
   "fills": [],
-  "id": 77
+  "id": 98
  },
  {
   "a": "0x6d9fc316c3b8377060a44b852ba664adbfd59790",
@@ -2218,14 +2935,14 @@
   "usd": 10.41,
   "shares": 12.85,
   "ts": 1795878873,
-  "held": 8313.63,
-  "heldUsd": 6692.47,
+  "held": 8298.53,
+  "heldUsd": 6680.32,
   "peak": 11829.47,
   "chip": "With",
   "split": "3/3",
   "arrow": "\u2193",
   "fills": [],
-  "id": 78
+  "id": 99
  },
  {
   "a": "0x5a218c7ad04135830a45c41aaed7294df7809318",
@@ -2243,13 +2960,13 @@
   "shares": 49.79,
   "ts": 1795878867,
   "held": 12.52,
-  "heldUsd": 11.08,
+  "heldUsd": 11.39,
   "peak": 89.79,
   "chip": "Exited",
   "split": "",
   "arrow": "\u2193",
   "fills": [],
-  "id": 79
+  "id": 100
  },
  {
   "a": "0x5a218c7ad04135830a45c41aaed7294df7809318",
@@ -2267,13 +2984,13 @@
   "shares": 50.0,
   "ts": 1795878867,
   "held": 10.03,
-  "heldUsd": 1.05,
+  "heldUsd": 1.0,
   "peak": 120.0,
   "chip": "Exited",
   "split": "",
   "arrow": "\u2193",
   "fills": [],
-  "id": 80
+  "id": 101
  },
  {
   "a": "0x5a218c7ad04135830a45c41aaed7294df7809318",
@@ -2297,7 +3014,7 @@
   "split": "",
   "arrow": "\u2193",
   "fills": [],
-  "id": 81
+  "id": 102
  },
  {
   "a": "0x5a218c7ad04135830a45c41aaed7294df7809318",
@@ -2315,13 +3032,13 @@
   "shares": 20.0,
   "ts": 1795878798,
   "held": 1399.52,
-  "heldUsd": 125.26,
+  "heldUsd": 92.37,
   "peak": 1399.52,
   "chip": "With",
   "split": "2/2",
   "arrow": "",
   "fills": [],
-  "id": 82
+  "id": 103
  },
  {
   "a": "0x5a218c7ad04135830a45c41aaed7294df7809318",
@@ -2339,13 +3056,13 @@
   "shares": 50.0,
   "ts": 1795878765,
   "held": 187.85,
-  "heldUsd": 174.04,
+  "heldUsd": 177.24,
   "peak": 479.99,
   "chip": "Exited",
   "split": "",
   "arrow": "",
   "fills": [],
-  "id": 83
+  "id": 104
  },
  {
   "a": "0x5a218c7ad04135830a45c41aaed7294df7809318",
@@ -2363,13 +3080,13 @@
   "shares": 50.0,
   "ts": 1795878765,
   "held": 194.45,
-  "heldUsd": 13.61,
+  "heldUsd": 10.69,
   "peak": 480.0,
   "chip": "Exited",
   "split": "",
   "arrow": "",
   "fills": [],
-  "id": 84
+  "id": 105
  },
  {
   "a": "0x6d9fc316c3b8377060a44b852ba664adbfd59790",
@@ -2386,14 +3103,14 @@
   "usd": 11.59,
   "shares": 14.31,
   "ts": 1795878741,
-  "held": 8313.63,
-  "heldUsd": 6692.47,
+  "held": 8298.53,
+  "heldUsd": 6680.32,
   "peak": 11829.47,
   "chip": "With",
   "split": "3/3",
   "arrow": "\u2193",
   "fills": [],
-  "id": 85
+  "id": 106
  },
  {
   "a": "0x3dca854f147d9b9ecc56d37800f36b347ce23c13",
@@ -2417,7 +3134,7 @@
   "split": "4/7",
   "arrow": "\u2193",
   "fills": [],
-  "id": 86
+  "id": 107
  },
  {
   "a": "0x5a218c7ad04135830a45c41aaed7294df7809318",
@@ -2441,7 +3158,7 @@
   "split": "",
   "arrow": "\u2191",
   "fills": [],
-  "id": 87
+  "id": 108
  },
  {
   "a": "0x5a218c7ad04135830a45c41aaed7294df7809318",
@@ -2465,7 +3182,7 @@
   "split": "",
   "arrow": "\u2191",
   "fills": [],
-  "id": 88
+  "id": 109
  },
  {
   "a": "0xe639e41094bbeae18f3e6d1790c17299183f082a",
@@ -2482,14 +3199,14 @@
   "usd": 188.09,
   "shares": 200.1,
   "ts": 1795878631,
-  "held": 291674.3,
-  "heldUsd": 275632.21,
-  "peak": 291674.3,
+  "held": 291831.89,
+  "heldUsd": 275781.14,
+  "peak": 291831.89,
   "chip": "With",
   "split": "6/7",
   "arrow": "\u2193",
   "fills": [],
-  "id": 89
+  "id": 110
  },
  {
   "a": "0x5a218c7ad04135830a45c41aaed7294df7809318",
@@ -2513,7 +3230,7 @@
   "split": "",
   "arrow": "\u2191",
   "fills": [],
-  "id": 90
+  "id": 111
  },
  {
   "a": "0x5a218c7ad04135830a45c41aaed7294df7809318",
@@ -2537,7 +3254,7 @@
   "split": "",
   "arrow": "\u2191",
   "fills": [],
-  "id": 91
+  "id": 112
  },
  {
   "a": "0x12d6cccfc7470a3f4bafc53599a4779cbf2cf2a8",
@@ -2561,7 +3278,7 @@
   "split": "3/6",
   "arrow": "\u2193",
   "fills": [],
-  "id": 92
+  "id": 113
  },
  {
   "a": "0x12d6cccfc7470a3f4bafc53599a4779cbf2cf2a8",
@@ -2585,7 +3302,7 @@
   "split": "4/6",
   "arrow": "",
   "fills": [],
-  "id": 93
+  "id": 114
  },
  {
   "a": "0xe639e41094bbeae18f3e6d1790c17299183f082a",
@@ -2602,9 +3319,9 @@
   "usd": 89.77,
   "shares": 95.5,
   "ts": 1795878438,
-  "held": 291674.3,
-  "heldUsd": 275632.21,
-  "peak": 291674.3,
+  "held": 291831.89,
+  "heldUsd": 275781.14,
+  "peak": 291831.89,
   "chip": "With",
   "split": "6/7",
   "arrow": "\u2193",
@@ -2628,7 +3345,7 @@
     "price": 0.94
    }
   ],
-  "id": 94
+  "id": 115
  },
  {
   "a": "0x3dca854f147d9b9ecc56d37800f36b347ce23c13",
@@ -2645,14 +3362,14 @@
   "usd": 2.44,
   "shares": 8.41,
   "ts": 1795878375,
-  "held": 437.03,
-  "heldUsd": 124.55,
+  "held": 0.13,
+  "heldUsd": 0.04,
   "peak": 6000.43,
   "chip": "Against",
   "split": "4/6",
   "arrow": "\u2193",
   "fills": [],
-  "id": 95
+  "id": 116
  },
  {
   "a": "0xf1f9a438f2697381b4ac8eb283d6f4dd772d1245",
@@ -2669,14 +3386,14 @@
   "usd": 17.06,
   "shares": 60.93,
   "ts": 1795878375,
-  "held": 13683.13,
-  "heldUsd": 3899.69,
-  "peak": 13683.13,
+  "held": 13955.78,
+  "heldUsd": 3977.4,
+  "peak": 13955.78,
   "chip": "With",
   "split": "4/6",
   "arrow": "\u2193",
   "fills": [],
-  "id": 96
+  "id": 117
  },
  {
   "a": "0x5a218c7ad04135830a45c41aaed7294df7809318",
@@ -2700,7 +3417,7 @@
   "split": "",
   "arrow": "",
   "fills": [],
-  "id": 97
+  "id": 118
  },
  {
   "a": "0x5a218c7ad04135830a45c41aaed7294df7809318",
@@ -2724,709 +3441,6 @@
   "split": "",
   "arrow": "",
   "fills": [],
-  "id": 98
- },
- {
-  "a": "0x154794795d978c5890b3f69264311f0bd966d066",
-  "n": "PMTraderAdam",
-  "avatar": "https://polymarket-upload.s3.us-east-2.amazonaws.com/profile-image-518067-8aa46ee9-7915-478a-aaf6-d23efd3ac1e9.png",
-  "t": "Howard Lutnick out as Secretary of Commerce by March 31, 2027?",
-  "url": "https://polymarket.com/event/howard-lutnick-out-as-secretary-of-commerce-by-december-31/howard-lutnick-out-as-secretary-of-commerce-by-march-31-2027",
-  "img": "https://polymarket-upload.s3.us-east-2.amazonaws.com/howard-lutnick-out-as-secretary-of-commerce-by-march-31-cRpf0x7C77h-.jpg",
-  "cid": "0x5d0adcceef0930057e2c661ed75450cb44a2a2e165bb5979472d631ae4c91a30",
-  "slug": "howard-lutnick-out-as-secretary-of-commerce-by-march-31-2027",
-  "side": "BUY",
-  "out": "No",
-  "price": 0.75,
-  "usd": 75.0,
-  "shares": 100.0,
-  "ts": 1795878235,
-  "held": 250.0,
-  "heldUsd": 188.75,
-  "peak": 250.0,
-  "chip": "With",
-  "split": "3/4",
-  "arrow": "",
-  "fills": [],
-  "id": 99
- },
- {
-  "a": "0x5a218c7ad04135830a45c41aaed7294df7809318",
-  "n": "balthazar",
-  "avatar": "https://polymarket-upload.s3.us-east-2.amazonaws.com/profile-image-1873784-90701920-ed3d-4d2c-bfee-9129b7f735a0.gif",
-  "t": "Will the average Ornn H100 rental price in September 2027 be above $5.80?",
-  "url": "https://polymarket.com/event/h100-average-rental-price-in-september-2027/h100-average-rental-price-in-september-2027-above-5pt80",
-  "img": "https://polymarket-upload.s3.us-east-2.amazonaws.com/h100-e59121038c.jpg",
-  "cid": "0x55fb01567fccd352043db6c8ee9b5ec2d7918fe2ac7941a9ec6296c483702199",
-  "slug": "h100-average-rental-price-in-september-2027-above-5pt80",
-  "side": "BUY",
-  "out": "Yes",
-  "price": 0.146,
-  "usd": 67.08,
-  "shares": 459.36,
-  "ts": 1795878199,
-  "held": 459.36,
-  "heldUsd": 75.79,
-  "peak": 459.36,
-  "chip": "First",
-  "split": "",
-  "arrow": "\u2191",
-  "fills": [
-   {
-    "ts": 1795878199,
-    "usd": 38.44,
-    "shares": 239.36,
-    "price": 0.1606
-   },
-   {
-    "ts": 1795878199,
-    "usd": 28.64,
-    "shares": 220.0,
-    "price": 0.1302
-   }
-  ],
-  "id": 100
- },
- {
-  "a": "0x5a218c7ad04135830a45c41aaed7294df7809318",
-  "n": "balthazar",
-  "avatar": "https://polymarket-upload.s3.us-east-2.amazonaws.com/profile-image-1873784-90701920-ed3d-4d2c-bfee-9129b7f735a0.gif",
-  "t": "Will the average Ornn H100 rental price in September 2027 be above $6.20?",
-  "url": "https://polymarket.com/event/h100-average-rental-price-in-september-2027/h100-average-rental-price-in-september-2027-above-6pt20",
-  "img": "https://polymarket-upload.s3.us-east-2.amazonaws.com/h100-e59121038c.jpg",
-  "cid": "0x9abd42790da8378100061c6fa4fe2168cffc562f6cbd508d3ef9b23e1182d310",
-  "slug": "h100-average-rental-price-in-september-2027-above-6pt20",
-  "side": "BUY",
-  "out": "No",
-  "price": 0.8475,
-  "usd": 474.6,
-  "shares": 560.0,
-  "ts": 1795878199,
-  "held": 570.0,
-  "heldUsd": 470.25,
-  "peak": 570.0,
-  "chip": "First",
-  "split": "",
-  "arrow": "",
-  "fills": [
-   {
-    "ts": 1795878199,
-    "usd": 180.6,
-    "shares": 210.0,
-    "price": 0.86
-   },
-   {
-    "ts": 1795878199,
-    "usd": 294.0,
-    "shares": 350.0,
-    "price": 0.84
-   }
-  ],
-  "id": 101
- },
- {
-  "a": "0x5a218c7ad04135830a45c41aaed7294df7809318",
-  "n": "balthazar",
-  "avatar": "https://polymarket-upload.s3.us-east-2.amazonaws.com/profile-image-1873784-90701920-ed3d-4d2c-bfee-9129b7f735a0.gif",
-  "t": "Will the highest temperature in Seoul (Incheon) be 17\u00b0C on November 30?",
-  "url": "https://polymarket.com/event/highest-temperature-in-seoul-on-november-30-2026/highest-temperature-in-seoul-on-november-30-2026-17c",
-  "img": "https://polymarket-upload.s3.us-east-2.amazonaws.com/highest-temperature-in-seoul-on-december-6-WzqtMeHg43n4.jpg",
-  "cid": "0x8f9e3dba70c7b1f63c8863f4dd59896bd3ad4f67fa557b963476bc8e4f219fe9",
-  "slug": "highest-temperature-in-seoul-on-november-30-2026-17c",
-  "side": "BUY",
-  "out": "No",
-  "price": 0.9924,
-  "usd": 59.69,
-  "shares": 60.15,
-  "ts": 1795878157,
-  "held": 2.06,
-  "heldUsd": 2.04,
-  "peak": 60.15,
-  "chip": "First",
-  "split": "",
-  "arrow": "\u2191",
-  "fills": [],
-  "id": 102
- },
- {
-  "a": "0x5a218c7ad04135830a45c41aaed7294df7809318",
-  "n": "balthazar",
-  "avatar": "https://polymarket-upload.s3.us-east-2.amazonaws.com/profile-image-1873784-90701920-ed3d-4d2c-bfee-9129b7f735a0.gif",
-  "t": "Will the highest temperature in Seoul (Incheon) be 16\u00b0C on November 30?",
-  "url": "https://polymarket.com/event/highest-temperature-in-seoul-on-november-30-2026/highest-temperature-in-seoul-on-november-30-2026-16c",
-  "img": "https://polymarket-upload.s3.us-east-2.amazonaws.com/highest-temperature-in-seoul-on-december-6-WzqtMeHg43n4.jpg",
-  "cid": "0xfc056db4b6c43d34b3fde8deecf20172a69024506ba88e4f59be974b711af394",
-  "slug": "highest-temperature-in-seoul-on-november-30-2026-16c",
-  "side": "BUY",
-  "out": "No",
-  "price": 0.87,
-  "usd": 52.2,
-  "shares": 60.0,
-  "ts": 1795878157,
-  "held": 1.91,
-  "heldUsd": 1.68,
-  "peak": 60.0,
-  "chip": "First",
-  "split": "",
-  "arrow": "\u2191",
-  "fills": [],
-  "id": 103
- },
- {
-  "a": "0x5a218c7ad04135830a45c41aaed7294df7809318",
-  "n": "balthazar",
-  "avatar": "https://polymarket-upload.s3.us-east-2.amazonaws.com/profile-image-1873784-90701920-ed3d-4d2c-bfee-9129b7f735a0.gif",
-  "t": "Will the highest temperature in Seoul (Incheon) be 15\u00b0C on November 30?",
-  "url": "https://polymarket.com/event/highest-temperature-in-seoul-on-november-30-2026/highest-temperature-in-seoul-on-november-30-2026-15c",
-  "img": "https://polymarket-upload.s3.us-east-2.amazonaws.com/highest-temperature-in-seoul-on-december-6-WzqtMeHg43n4.jpg",
-  "cid": "0x7568dc4b685ebcc061c22650abf97662401b6de3bd3fcb7c36586117b393b9db",
-  "slug": "highest-temperature-in-seoul-on-november-30-2026-15c",
-  "side": "BUY",
-  "out": "No",
-  "price": 0.6389,
-  "usd": 37.94,
-  "shares": 59.38,
-  "ts": 1795878156,
-  "held": 1.29,
-  "heldUsd": 0.77,
-  "peak": 59.38,
-  "chip": "First",
-  "split": "",
-  "arrow": "\u2191",
-  "fills": [],
-  "id": 104
- },
- {
-  "a": "0x3dca854f147d9b9ecc56d37800f36b347ce23c13",
-  "n": "Ryxon21",
-  "avatar": "https://polymarket-upload.s3.us-east-2.amazonaws.com/profile-image-3741982-fa6ae504-06b2-4a07-82e9-9d1726c7bd34.webp",
-  "t": "Will PP win the most seats in the 2026 Spanish general election?",
-  "url": "https://polymarket.com/event/spain-general-election-winner/will-pp-win-the-most-seats-in-the-2026-spanish-general-election",
-  "img": "https://polymarket-upload.s3.us-east-2.amazonaws.com/es26-pp-d0f8023be4.jpg",
-  "cid": "0x162e356bfab7ad18fe4e3029d5811d9a95fce95d93858b42924a3b9ffbcf1a93",
-  "slug": "will-pp-win-the-most-seats-in-the-2026-spanish-general-election",
-  "side": "SELL",
-  "out": "No",
-  "price": 0.29,
-  "usd": 732.19,
-  "shares": 2524.8,
-  "ts": 1795878153,
-  "held": 29447.72,
-  "heldUsd": 8098.12,
-  "peak": 34190.26,
-  "chip": "Against",
-  "split": "4/7",
-  "arrow": "\u2193",
-  "fills": [],
-  "id": 105
- },
- {
-  "a": "0xe639e41094bbeae18f3e6d1790c17299183f082a",
-  "n": "0xe639e4",
-  "avatar": "",
-  "t": "Will the Fed increase interest rates by 25 bps after the December 2026 meeting?",
-  "url": "https://polymarket.com/event/fed-decision-in-december-20260729232808632/will-the-fed-increase-interest-rates-by-25-bps-after-the-december-2026-meeting-20260729232808636",
-  "img": "https://polymarket-upload.s3.us-east-2.amazonaws.com/fed-decision-in-september-762-c4RyWuxRPo1L.jpg",
-  "cid": "0x8a4196617dcb703e49d9bb36d3847bf6a75fd364dbd19f8d408ac944bf1a03d8",
-  "slug": "will-the-fed-increase-interest-rates-by-25-bps-after-the-december-2026-meeting-20260729232808636",
-  "side": "BUY",
-  "out": "Yes",
-  "price": 0.94,
-  "usd": 7287.92,
-  "shares": 7753.11,
-  "ts": 1795878142,
-  "held": 291674.3,
-  "heldUsd": 275632.21,
-  "peak": 291674.3,
-  "chip": "With",
-  "split": "6/7",
-  "arrow": "\u2193",
-  "fills": [
-   {
-    "ts": 1795877824,
-    "usd": 64.61,
-    "shares": 68.73,
-    "price": 0.94
-   },
-   {
-    "ts": 1795877883,
-    "usd": 37.6,
-    "shares": 40.0,
-    "price": 0.94
-   },
-   {
-    "ts": 1795877884,
-    "usd": 235.0,
-    "shares": 250.0,
-    "price": 0.94
-   },
-   {
-    "ts": 1795877901,
-    "usd": 197.4,
-    "shares": 210.0,
-    "price": 0.94
-   },
-   {
-    "ts": 1795877925,
-    "usd": 80.09,
-    "shares": 85.2,
-    "price": 0.94
-   },
-   {
-    "ts": 1795877938,
-    "usd": 9.4,
-    "shares": 10.0,
-    "price": 0.94
-   },
-   {
-    "ts": 1795877961,
-    "usd": 47.0,
-    "shares": 50.0,
-    "price": 0.94
-   },
-   {
-    "ts": 1795877985,
-    "usd": 28.33,
-    "shares": 30.14,
-    "price": 0.94
-   },
-   {
-    "ts": 1795877985,
-    "usd": 235.0,
-    "shares": 250.0,
-    "price": 0.94
-   },
-   {
-    "ts": 1795877985,
-    "usd": 28.2,
-    "shares": 30.0,
-    "price": 0.94
-   },
-   {
-    "ts": 1795877985,
-    "usd": 9.4,
-    "shares": 10.0,
-    "price": 0.94
-   },
-   {
-    "ts": 1795878003,
-    "usd": 188.0,
-    "shares": 200.0,
-    "price": 0.94
-   },
-   {
-    "ts": 1795878012,
-    "usd": 9.4,
-    "shares": 10.0,
-    "price": 0.94
-   },
-   {
-    "ts": 1795878013,
-    "usd": 940.0,
-    "shares": 1000.0,
-    "price": 0.94
-   },
-   {
-    "ts": 1795878027,
-    "usd": 448.64,
-    "shares": 477.28,
-    "price": 0.94
-   },
-   {
-    "ts": 1795878142,
-    "usd": 4729.85,
-    "shares": 5031.76,
-    "price": 0.94
-   }
-  ],
-  "id": 106
- },
- {
-  "a": "0xa8c63f775ddbbe66b56614191747def3021444e8",
-  "n": "Tenebrus7",
-  "avatar": "https://polymarket-upload.s3.us-east-2.amazonaws.com/profile-image-561226-af4d2e36-9a46-4216-8305-ab6d8c97d1ce.png",
-  "t": "Will Alberto N\u00fa\u00f1ez Feij\u00f3o be the next Prime Minister of Spain?",
-  "url": "https://polymarket.com/event/next-prime-minister-of-spain-20260625005215443/will-alberto-nunez-feijoo-be-the-next-prime-minister-of-spain-20260625005710103",
-  "img": "https://polymarket-upload.s3.us-east-2.amazonaws.com/spain-pm-fade3-alberto-nunez-feijoo-8444e4250e.jpg",
-  "cid": "0x97c0b1316b8d9ba677414e8a682948e7560c1af60fc239b085a68cc467c21f23",
-  "slug": "will-alberto-nunez-feijoo-be-the-next-prime-minister-of-spain-20260625005710103",
-  "side": "BUY",
-  "out": "Yes",
-  "price": 0.87,
-  "usd": 522.0,
-  "shares": 600.0,
-  "ts": 1795878133,
-  "held": 600.01,
-  "heldUsd": 525.01,
-  "peak": 600.01,
-  "chip": "With",
-  "split": "3/3",
-  "arrow": "\u2191",
-  "fills": [],
-  "id": 107
- },
- {
-  "a": "0x9ad091ca2e8f1bd69f27662edcb49dceeaa5bf3d",
-  "n": "PaddyAlpha",
-  "avatar": "https://polymarket-upload.s3.us-east-2.amazonaws.com/profile-image-1240150-021c4d43-6f52-420d-a457-6c631c9d922d.gif",
-  "t": "US announces end of Iranian blockade by November 30, 2026?",
-  "url": "https://polymarket.com/event/us-announces-end-of-iranian-blockade-byptptpt-20260713152715080/us-announces-end-of-iranian-blockade-by-november-30-2026",
-  "img": "https://polymarket-upload.s3.us-east-2.amazonaws.com/us-announces-blockade-on-iran-byptptpt-20260622191049039-hE3ZTZ51JJy3.jpg",
-  "cid": "0x7a70fc60ee280fa7b4312f5dd128d148d74ae5b3e4a2e8215ccf0030a08ebb04",
-  "slug": "us-announces-end-of-iranian-blockade-by-november-30-2026",
-  "side": "BUY",
-  "out": "Yes",
-  "price": 0.0149,
-  "usd": 14.17,
-  "shares": 948.03,
-  "ts": 1795878130,
-  "held": 11916.73,
-  "heldUsd": 148.96,
-  "peak": 12968.48,
-  "chip": "With",
-  "split": "4/7",
-  "arrow": "",
-  "fills": [
-   {
-    "ts": 1795878130,
-    "usd": 7.0,
-    "shares": 500.0,
-    "price": 0.014
-   },
-   {
-    "ts": 1795878130,
-    "usd": 7.17,
-    "shares": 448.03,
-    "price": 0.016
-   }
-  ],
-  "id": 108
- },
- {
-  "a": "0x5a218c7ad04135830a45c41aaed7294df7809318",
-  "n": "balthazar",
-  "avatar": "https://polymarket-upload.s3.us-east-2.amazonaws.com/profile-image-1873784-90701920-ed3d-4d2c-bfee-9129b7f735a0.gif",
-  "t": "Will the highest temperature in Tokyo be 15\u00b0C on November 29?",
-  "url": "https://polymarket.com/event/highest-temperature-in-tokyo-on-november-29-2026/highest-temperature-in-tokyo-on-november-29-2026-15c",
-  "img": "https://polymarket-upload.s3.us-east-2.amazonaws.com/tokyo-d6ed4bcfd5.jpg",
-  "cid": "0x2a0539354dc1da9059acfbb32c272f67c8967a06a58f904a5b1dea8820290752",
-  "slug": "highest-temperature-in-tokyo-on-november-29-2026-15c",
-  "side": "BUY",
-  "out": "No",
-  "price": 0.08,
-  "usd": 3.2,
-  "shares": 40.0,
-  "ts": 1795878115,
-  "held": 10.03,
-  "heldUsd": 1.05,
-  "peak": 120.0,
-  "chip": "Exited",
-  "split": "",
-  "arrow": "\u2193",
-  "fills": [],
-  "id": 109
- },
- {
-  "a": "0x5a218c7ad04135830a45c41aaed7294df7809318",
-  "n": "balthazar",
-  "avatar": "https://polymarket-upload.s3.us-east-2.amazonaws.com/profile-image-1873784-90701920-ed3d-4d2c-bfee-9129b7f735a0.gif",
-  "t": "Will the highest temperature in Tokyo be 17\u00b0C on November 29?",
-  "url": "https://polymarket.com/event/highest-temperature-in-tokyo-on-november-29-2026/highest-temperature-in-tokyo-on-november-29-2026-17c",
-  "img": "https://polymarket-upload.s3.us-east-2.amazonaws.com/tokyo-d6ed4bcfd5.jpg",
-  "cid": "0xa62e5f5fa8e8398d2bdb87263a039807254a9bf434f828e25c813e64be66b40a",
-  "slug": "highest-temperature-in-tokyo-on-november-29-2026-17c",
-  "side": "BUY",
-  "out": "No",
-  "price": 0.9871,
-  "usd": 39.47,
-  "shares": 39.98,
-  "ts": 1795878115,
-  "held": 10.01,
-  "heldUsd": 9.96,
-  "peak": 119.96,
-  "chip": "Exited",
-  "split": "",
-  "arrow": "\u2193",
-  "fills": [],
-  "id": 110
- },
- {
-  "a": "0x5a218c7ad04135830a45c41aaed7294df7809318",
-  "n": "balthazar",
-  "avatar": "https://polymarket-upload.s3.us-east-2.amazonaws.com/profile-image-1873784-90701920-ed3d-4d2c-bfee-9129b7f735a0.gif",
-  "t": "Will the highest temperature in Tokyo be 16\u00b0C on November 29?",
-  "url": "https://polymarket.com/event/highest-temperature-in-tokyo-on-november-29-2026/highest-temperature-in-tokyo-on-november-29-2026-16c",
-  "img": "https://polymarket-upload.s3.us-east-2.amazonaws.com/tokyo-d6ed4bcfd5.jpg",
-  "cid": "0x0503b4d4f66d4f6b0eaaaaedc8ea3765653d630238504c3ef0dad5927c0d9c4e",
-  "slug": "highest-temperature-in-tokyo-on-november-29-2026-16c",
-  "side": "BUY",
-  "out": "No",
-  "price": 0.9307,
-  "usd": 37.23,
-  "shares": 40.0,
-  "ts": 1795878114,
-  "held": 12.52,
-  "heldUsd": 11.08,
-  "peak": 89.79,
-  "chip": "Exited",
-  "split": "",
-  "arrow": "\u2193",
-  "fills": [],
-  "id": 111
- },
- {
-  "a": "0xa8c63f775ddbbe66b56614191747def3021444e8",
-  "n": "Tenebrus7",
-  "avatar": "https://polymarket-upload.s3.us-east-2.amazonaws.com/profile-image-561226-af4d2e36-9a46-4216-8305-ab6d8c97d1ce.png",
-  "t": "Will Pedro S\u00e1nchez be the next Prime Minister of Spain?",
-  "url": "https://polymarket.com/event/next-prime-minister-of-spain-20260625005215443/will-pedro-sanchez-be-the-next-prime-minister-of-spain-20260625005710096",
-  "img": "https://polymarket-upload.s3.us-east-2.amazonaws.com/spain-pm-fade3-pedro-sanchez-b30c281cfa.jpg",
-  "cid": "0x91e20860241f7c90fcff5ec348a68f953bd66a02d5662ac26cab32ac1f904be6",
-  "slug": "will-pedro-sanchez-be-the-next-prime-minister-of-spain-20260625005710096",
-  "side": "BUY",
-  "out": "No",
-  "price": 0.869,
-  "usd": 473.69,
-  "shares": 545.1,
-  "ts": 1795878114,
-  "held": 599.99,
-  "heldUsd": 524.09,
-  "peak": 600.05,
-  "chip": "With",
-  "split": "5/5",
-  "arrow": "",
-  "fills": [],
-  "id": 112
- },
- {
-  "a": "0x5a218c7ad04135830a45c41aaed7294df7809318",
-  "n": "balthazar",
-  "avatar": "https://polymarket-upload.s3.us-east-2.amazonaws.com/profile-image-1873784-90701920-ed3d-4d2c-bfee-9129b7f735a0.gif",
-  "t": "Will the average Ornn B300 rental price in September 2027 be above $16.00?",
-  "url": "https://polymarket.com/event/b300-average-rental-price-in-september-2027/b300-average-rental-price-in-september-2027-above-16pt00",
-  "img": "https://polymarket-upload.s3.us-east-2.amazonaws.com/b300-499ae9df4e.jpg",
-  "cid": "0x379b4185496f41a4b783c70a5c31d2f58ce785e65b352dde9b2d0a04c317e92f",
-  "slug": "b300-average-rental-price-in-september-2027-above-16pt00",
-  "side": "BUY",
-  "out": "Yes",
-  "price": 0.2068,
-  "usd": 260.77,
-  "shares": 1260.88,
-  "ts": 1795878102,
-  "held": 1260.88,
-  "heldUsd": 283.7,
-  "peak": 1260.88,
-  "chip": "First",
-  "split": "",
-  "arrow": "\u2191",
-  "fills": [
-   {
-    "ts": 1795878100,
-    "usd": 2.23,
-    "shares": 9.7,
-    "price": 0.23
-   },
-   {
-    "ts": 1795878100,
-    "usd": 65.09,
-    "shares": 288.19,
-    "price": 0.2259
-   },
-   {
-    "ts": 1795878102,
-    "usd": 193.45,
-    "shares": 963.0,
-    "price": 0.2009
-   }
-  ],
-  "id": 113
- },
- {
-  "a": "0x5a218c7ad04135830a45c41aaed7294df7809318",
-  "n": "balthazar",
-  "avatar": "https://polymarket-upload.s3.us-east-2.amazonaws.com/profile-image-1873784-90701920-ed3d-4d2c-bfee-9129b7f735a0.gif",
-  "t": "Will the average Ornn B300 rental price in September 2027 be above $17.00?",
-  "url": "https://polymarket.com/event/b300-average-rental-price-in-september-2027/b300-average-rental-price-in-september-2027-above-17pt00",
-  "img": "https://polymarket-upload.s3.us-east-2.amazonaws.com/b300-499ae9df4e.jpg",
-  "cid": "0x8ade1dedb5846c0abe35aad53c45eae8dc8cfeb46c3e71034fd4289121f67df4",
-  "slug": "b300-average-rental-price-in-september-2027-above-17pt00",
-  "side": "BUY",
-  "out": "No",
-  "price": 0.7822,
-  "usd": 1059.3,
-  "shares": 1354.35,
-  "ts": 1795878100,
-  "held": 1354.35,
-  "heldUsd": 1076.71,
-  "peak": 1354.35,
-  "chip": "First",
-  "split": "",
-  "arrow": "\u2191",
-  "fills": [
-   {
-    "ts": 1795878099,
-    "usd": 8.94,
-    "shares": 11.76,
-    "price": 0.76
-   },
-   {
-    "ts": 1795878100,
-    "usd": 260.37,
-    "shares": 342.59,
-    "price": 0.76
-   },
-   {
-    "ts": 1795878100,
-    "usd": 790.0,
-    "shares": 1000.0,
-    "price": 0.79
-   }
-  ],
-  "id": 114
- },
- {
-  "a": "0x5a218c7ad04135830a45c41aaed7294df7809318",
-  "n": "balthazar",
-  "avatar": "https://polymarket-upload.s3.us-east-2.amazonaws.com/profile-image-1873784-90701920-ed3d-4d2c-bfee-9129b7f735a0.gif",
-  "t": "Will Elon Musk post 90-114 tweets from November 26 to November 28, 2026?",
-  "url": "https://polymarket.com/event/elon-musk-of-tweets-november-26-november-28-2026/elon-musk-of-tweets-november-26-november-28-2026-90-114",
-  "img": "https://polymarket-upload.s3.us-east-2.amazonaws.com/elon-musk-of-tweets-nov-22-29-apMPG21-pzx_.jpg",
-  "cid": "0x960bb74951774f1fdd6e8e90a7e970cbdcd7bd38c153c75b584fb5ca158cb71a",
-  "slug": "elon-musk-of-tweets-november-26-november-28-2026-90-114",
-  "side": "BUY",
-  "out": "Yes",
-  "price": 0.243,
-  "usd": 12.15,
-  "shares": 50.0,
-  "ts": 1795878078,
-  "held": 187.85,
-  "heldUsd": 13.81,
-  "peak": 187.85,
-  "chip": "Exited",
-  "split": "",
-  "arrow": "",
-  "fills": [],
-  "id": 115
- },
- {
-  "a": "0x5a218c7ad04135830a45c41aaed7294df7809318",
-  "n": "balthazar",
-  "avatar": "https://polymarket-upload.s3.us-east-2.amazonaws.com/profile-image-1873784-90701920-ed3d-4d2c-bfee-9129b7f735a0.gif",
-  "t": "Will Elon Musk post 65-89 tweets from November 26 to November 28, 2026?",
-  "url": "https://polymarket.com/event/elon-musk-of-tweets-november-26-november-28-2026/elon-musk-of-tweets-november-26-november-28-2026-65-89",
-  "img": "https://polymarket-upload.s3.us-east-2.amazonaws.com/elon-musk-of-tweets-nov-22-29-apMPG21-pzx_.jpg",
-  "cid": "0xa4b0f5fab7682a546e1849fdd3c9e60efe9aaa91154425d2eca6bf1979c47c95",
-  "slug": "elon-musk-of-tweets-november-26-november-28-2026-65-89",
-  "side": "BUY",
-  "out": "Yes",
-  "price": 0.722,
-  "usd": 36.1,
-  "shares": 50.0,
-  "ts": 1795878078,
-  "held": 187.84,
-  "heldUsd": 174.69,
-  "peak": 187.84,
-  "chip": "Exited",
-  "split": "",
-  "arrow": "",
-  "fills": [],
-  "id": 116
- },
- {
-  "a": "0x5a218c7ad04135830a45c41aaed7294df7809318",
-  "n": "balthazar",
-  "avatar": "https://polymarket-upload.s3.us-east-2.amazonaws.com/profile-image-1873784-90701920-ed3d-4d2c-bfee-9129b7f735a0.gif",
-  "t": "Will Carlos Cuerpo be the next Prime Minister of Spain?",
-  "url": "https://polymarket.com/event/next-prime-minister-of-spain-20260625005215443/will-carlos-cuerpo-be-the-next-prime-minister-of-spain-20260713193458523",
-  "img": "https://polymarket-upload.s3.us-east-2.amazonaws.com/spain-pm-fade3-carlos-cuerpo-a63ee60dfa.jpg",
-  "cid": "0xc574bd2c370e346f31f9138a6466ea9ca9398dfc7c14f9ff14e4bae1b5ad36b0",
-  "slug": "will-carlos-cuerpo-be-the-next-prime-minister-of-spain-20260713193458523",
-  "side": "SELL",
-  "out": "Yes",
-  "price": 0.002,
-  "usd": 1.0,
-  "shares": 500.0,
-  "ts": 1795878058,
-  "held": 5573.67,
-  "heldUsd": 8.36,
-  "peak": 8073.67,
-  "chip": "Against",
-  "split": "1/1",
-  "arrow": "",
-  "fills": [],
-  "id": 117
- },
- {
-  "a": "0xf1f9a438f2697381b4ac8eb283d6f4dd772d1245",
-  "n": "tunatyler",
-  "avatar": "https://polymarket-upload.s3.us-east-2.amazonaws.com/profile-image-566685-689e8606-e3cf-4fb0-b4b1-d55fa3c39874.jpg",
-  "t": "Will PSOE win the most seats in the 2026 Spanish general election?",
-  "url": "https://polymarket.com/event/spain-general-election-winner/will-psoe-win-the-most-seats-in-the-2026-spanish-general-election",
-  "img": "https://polymarket-upload.s3.us-east-2.amazonaws.com/es26-psoe-99bb5820c4.jpg",
-  "cid": "0x989e60030a12b3b8c3014ca744df34fce5bc014a803f5a0c717557e11a0a04b8",
-  "slug": "will-psoe-win-the-most-seats-in-the-2026-spanish-general-election",
-  "side": "BUY",
-  "out": "Yes",
-  "price": 0.28,
-  "usd": 5.12,
-  "shares": 18.27,
-  "ts": 1795877986,
-  "held": 13683.13,
-  "heldUsd": 3899.69,
-  "peak": 13683.13,
-  "chip": "With",
-  "split": "4/6",
-  "arrow": "\u2193",
-  "fills": [],
-  "id": 118
- },
- {
-  "a": "0x1ee9a5fc09665909c0cce297c581703bfbb9197f",
-  "n": "vinii",
-  "avatar": "https://polymarket-upload.s3.us-east-2.amazonaws.com/profile-image-3182982-b6b5b95b-0f9e-4483-ac26-fd178a3bcfdf.jpeg",
-  "t": "Spain General Election: SALF wins a seat?",
-  "url": "https://polymarket.com/event/spain-general-election-salf-wins-a-seat",
-  "img": "https://polymarket-upload.s3.us-east-2.amazonaws.com/es26-salf-263697b3b6.jpg",
-  "cid": "0x089d3958920e8fb7c2a458a92e95d58b6d839c72c3da7e94d27dc63b72703ed4",
-  "slug": "spain-general-election-salf-wins-a-seat",
-  "side": "BUY",
-  "out": "No",
-  "price": 0.8153,
-  "usd": 416.57,
-  "shares": 510.94,
-  "ts": 1795877983,
-  "held": 4165.58,
-  "heldUsd": 3415.78,
-  "peak": 4165.58,
-  "chip": "First",
-  "split": "",
-  "arrow": "",
-  "fills": [
-   {
-    "ts": 1795877982,
-    "usd": 7.69,
-    "shares": 9.38,
-    "price": 0.82
-   },
-   {
-    "ts": 1795877982,
-    "usd": 6.18,
-    "shares": 7.54,
-    "price": 0.82
-   },
-   {
-    "ts": 1795877982,
-    "usd": 401.06,
-    "shares": 492.02,
-    "price": 0.8074
-   },
-   {
-    "ts": 1795877983,
-    "usd": 1.64,
-    "shares": 2.0,
-    "price": 0.82
-   }
-  ],
   "id": 119
  }
 ]
