@@ -1,5 +1,775 @@
 [
  {
+  "a": "0xc8b9a30184244d427169cf62485dde6041b2b836",
+  "n": "SnowLover7",
+  "avatar": "",
+  "t": "Will Luka Mesec win the 2026 Ljubljana mayoral election?",
+  "url": "https://polymarket.com/event/ljubljana-mayoral-election-winner-2026/will-luka-mesec-win-the-2026-ljubljana-mayoral-election",
+  "img": "https://polymarket-upload.s3.us-east-2.amazonaws.com/pf26r-luka-mesec-q215-ea1cd6c6ca.jpg",
+  "cid": "0xcf639892d7de2fbab86000fd2bbcaee181b6a9b611664512a415ac16d13dfb4a",
+  "slug": "will-luka-mesec-win-the-2026-ljubljana-mayoral-election",
+  "side": "BUY",
+  "out": "Yes",
+  "price": 0.9762,
+  "usd": 420.32,
+  "shares": 430.56,
+  "ts": 1795980736,
+  "held": 8105.92,
+  "heldUsd": 7895.17,
+  "peak": 8105.92,
+  "chip": "With",
+  "split": "3/4",
+  "arrow": "\u2193",
+  "fills": [],
+  "id": 0
+ },
+ {
+  "a": "0x5a218c7ad04135830a45c41aaed7294df7809318",
+  "n": "balthazar",
+  "avatar": "https://polymarket-upload.s3.us-east-2.amazonaws.com/profile-image-1873784-90701920-ed3d-4d2c-bfee-9129b7f735a0.gif",
+  "t": "Will Greens win the second-most seats in the next Victorian state election?",
+  "url": "https://polymarket.com/event/victoria-parliamentary-election-2nd-place/will-greens-win-the-second-most-seats-in-the-next-victorian-state-election",
+  "img": "https://polymarket-upload.s3.us-east-2.amazonaws.com/vicparty-greens-480ea0685d.jpg",
+  "cid": "0x6a040ddf490063f2e92424a7ab135b7ae57d44d32810aa8031522587c40a59c7",
+  "slug": "will-greens-win-the-second-most-seats-in-the-next-victorian-state-election",
+  "side": "BUY",
+  "out": "No",
+  "price": 0.224,
+  "usd": 4.48,
+  "shares": 20.0,
+  "ts": 1795980728,
+  "held": 50.2,
+  "heldUsd": 9.69,
+  "peak": 70.2,
+  "chip": "Exited",
+  "split": "",
+  "arrow": "\u2193",
+  "fills": [],
+  "id": 1
+ },
+ {
+  "a": "0xd5ccdf772f795547e299de57f47966e24de8dea4",
+  "n": "tsybka",
+  "avatar": "https://polymarket-upload.s3.us-east-2.amazonaws.com/profile-image-569365-b33c6387-88fd-415d-a8c6-5211cb11b04a.png",
+  "t": "Will Russia capture the Royal Caf\u00e9 Alex in Kostyantynivka by December 31, 2026?",
+  "url": "https://polymarket.com/event/will-russia-capture-the-royal-cafe-alex-in-kostyantynivka-byptptpt/will-russia-capture-the-royal-cafe-alex-in-kostyantynivka-by-december-31-2026",
+  "img": "https://polymarket-upload.s3.us-east-2.amazonaws.com/will-russia-enter-dovha-balka-by-march-31-aP9PYGHkiy3d.jpg",
+  "cid": "0x035a8294c84b2128ff6765a18d779295331d995ee18e84313589f48160782f61",
+  "slug": "will-russia-capture-the-royal-cafe-alex-in-kostyantynivka-by-december-31-2026",
+  "side": "SELL",
+  "out": "Yes",
+  "price": 0.999,
+  "usd": 3164.66,
+  "shares": 3167.83,
+  "ts": 1795980692,
+  "held": 2427.64,
+  "heldUsd": 2408.22,
+  "peak": 5595.47,
+  "chip": "Against",
+  "split": "1/2",
+  "arrow": "",
+  "fills": [
+   {
+    "ts": 1795980641,
+    "usd": 2349.42,
+    "shares": 2351.77,
+    "price": 0.999
+   },
+   {
+    "ts": 1795980692,
+    "usd": 815.24,
+    "shares": 816.06,
+    "price": 0.999
+   }
+  ],
+  "id": 2
+ },
+ {
+  "a": "0xd5ccdf772f795547e299de57f47966e24de8dea4",
+  "n": "tsybka",
+  "avatar": "https://polymarket-upload.s3.us-east-2.amazonaws.com/profile-image-569365-b33c6387-88fd-415d-a8c6-5211cb11b04a.png",
+  "t": "Will Russia capture the Royal Caf\u00e9 Alex in Kostyantynivka by March 31, 2027?",
+  "url": "https://polymarket.com/event/will-russia-capture-the-royal-cafe-alex-in-kostyantynivka-byptptpt/will-russia-capture-the-royal-cafe-alex-in-kostyantynivka-by-march-31-2027",
+  "img": "https://polymarket-upload.s3.us-east-2.amazonaws.com/will-russia-enter-dovha-balka-by-march-31-aP9PYGHkiy3d.jpg",
+  "cid": "0x1cd3f72c814065a8f7f03ddfce24f7ae3018c0778e00546f52423e41de2c531f",
+  "slug": "will-russia-capture-the-royal-cafe-alex-in-kostyantynivka-by-march-31-2027",
+  "side": "SELL",
+  "out": "Yes",
+  "price": 0.999,
+  "usd": 9489.11,
+  "shares": 9498.61,
+  "ts": 1795980686,
+  "held": 5480.39,
+  "heldUsd": 5422.84,
+  "peak": 14979.0,
+  "chip": "Against",
+  "split": "1/1",
+  "arrow": "",
+  "fills": [
+   {
+    "ts": 1795980635,
+    "usd": 9137.4,
+    "shares": 9146.55,
+    "price": 0.999
+   },
+   {
+    "ts": 1795980686,
+    "usd": 351.71,
+    "shares": 352.06,
+    "price": 0.999
+   }
+  ],
+  "id": 3
+ },
+ {
+  "a": "0x9ad091ca2e8f1bd69f27662edcb49dceeaa5bf3d",
+  "n": "PaddyAlpha",
+  "avatar": "https://polymarket-upload.s3.us-east-2.amazonaws.com/profile-image-1240150-021c4d43-6f52-420d-a457-6c631c9d922d.gif",
+  "t": "Will 5 Jensen Huang affairs be reported by December 31?",
+  "url": "https://polymarket.com/event/how-many-jensen-huang-affairs-will-be-reported-by-december-31/will-5-jensen-huang-affairs-be-reported-by-december-31",
+  "img": "https://polymarket-upload.s3.us-east-2.amazonaws.com/jensen-huang-divorce-in-2026-TwqKa0CMsYm6.jpg",
+  "cid": "0xb1e1dca4667dd319266cddcf3fa914e0fca7df8bec3db62e250d4e0917d2472e",
+  "slug": "will-5-jensen-huang-affairs-be-reported-by-december-31",
+  "side": "SELL",
+  "out": "Yes",
+  "price": 0.14,
+  "usd": 6.14,
+  "shares": 43.83,
+  "ts": 1795980674,
+  "held": 5.0,
+  "heldUsd": 0.68,
+  "peak": 98.83,
+  "chip": "With",
+  "split": "2/3",
+  "arrow": "",
+  "fills": [],
+  "id": 4
+ },
+ {
+  "a": "0x0787a58e205a70320db638113fe8da18c8800ca3",
+  "n": "melonmanm",
+  "avatar": "",
+  "t": "Will PP win 132-137 seats in the 2026 Spanish general election?",
+  "url": "https://polymarket.com/event/spain-general-election-pp-of-seats/will-pp-win-132-137-seats-in-the-2026-spanish-general-election",
+  "img": "https://polymarket-upload.s3.us-east-2.amazonaws.com/es26-pp-d0f8023be4.jpg",
+  "cid": "0x62a944971b7f5eb6e0eb702955e4ea154b3a1244cd98a6dfb995b1b150739e49",
+  "slug": "will-pp-win-132-137-seats-in-the-2026-spanish-general-election",
+  "side": "BUY",
+  "out": "No",
+  "price": 0.6,
+  "usd": 1.5,
+  "shares": 2.5,
+  "ts": 1795980659,
+  "held": 13.86,
+  "heldUsd": 9.5,
+  "peak": 13.86,
+  "chip": "First",
+  "split": "",
+  "arrow": "\u2191",
+  "fills": [],
+  "id": 5
+ },
+ {
+  "a": "0x5a218c7ad04135830a45c41aaed7294df7809318",
+  "n": "balthazar",
+  "avatar": "https://polymarket-upload.s3.us-east-2.amazonaws.com/profile-image-1873784-90701920-ed3d-4d2c-bfee-9129b7f735a0.gif",
+  "t": "Will the highest temperature in Busan be 21\u00b0C on December 1?",
+  "url": "https://polymarket.com/event/highest-temperature-in-busan-on-december-1-2026/highest-temperature-in-busan-on-december-1-2026-21c",
+  "img": "https://polymarket-upload.s3.us-east-2.amazonaws.com/busan-ac26e40e59.jpg",
+  "cid": "0x4953b268620c0537720f477f1d4a43220bb43e6a0af863a4ce881c6d44c86f4f",
+  "slug": "highest-temperature-in-busan-on-december-1-2026-21c",
+  "side": "BUY",
+  "out": "Yes",
+  "price": 0.19,
+  "usd": 3.8,
+  "shares": 20.0,
+  "ts": 1795980601,
+  "held": 21.09,
+  "heldUsd": 4.32,
+  "peak": 21.09,
+  "chip": "First",
+  "split": "",
+  "arrow": "",
+  "fills": [],
+  "id": 6
+ },
+ {
+  "a": "0x5a218c7ad04135830a45c41aaed7294df7809318",
+  "n": "balthazar",
+  "avatar": "https://polymarket-upload.s3.us-east-2.amazonaws.com/profile-image-1873784-90701920-ed3d-4d2c-bfee-9129b7f735a0.gif",
+  "t": "Will the highest temperature in Busan be 19\u00b0C on December 1?",
+  "url": "https://polymarket.com/event/highest-temperature-in-busan-on-december-1-2026/highest-temperature-in-busan-on-december-1-2026-19c",
+  "img": "https://polymarket-upload.s3.us-east-2.amazonaws.com/busan-ac26e40e59.jpg",
+  "cid": "0xf68e43b5cc522609665936eb54d2957da1b044b3e11d2564e23d42e8ed18bee7",
+  "slug": "highest-temperature-in-busan-on-december-1-2026-19c",
+  "side": "BUY",
+  "out": "Yes",
+  "price": 0.1913,
+  "usd": 3.82,
+  "shares": 19.97,
+  "ts": 1795980601,
+  "held": 19.97,
+  "heldUsd": 4.09,
+  "peak": 19.97,
+  "chip": "Exited",
+  "split": "",
+  "arrow": "\u2193",
+  "fills": [],
+  "id": 7
+ },
+ {
+  "a": "0xd44e974a3edb232aa4aedbdcc59792b76a5f67e2",
+  "n": "KrackenSruster",
+  "avatar": "",
+  "t": "Russia x Ukraine ceasefire by March 31, 2027?",
+  "url": "https://polymarket.com/event/russia-x-ukraine-ceasefire-by/russia-x-ukraine-ceasefire-by-march-31-2027",
+  "img": "https://polymarket-upload.s3.us-east-2.amazonaws.com/russia-x-ukraine-ceasefire-in-2025-w2voYOygx80B.jpg",
+  "cid": "0x3242b643a0452825cb80a26cf8b775a0fc4dc5b473a0923664f00fb88951ebc4",
+  "slug": "russia-x-ukraine-ceasefire-by-march-31-2027",
+  "side": "BUY",
+  "out": "No",
+  "price": 0.81,
+  "usd": 403.36,
+  "shares": 497.98,
+  "ts": 1795980506,
+  "held": 7588.13,
+  "heldUsd": 6260.21,
+  "peak": 7588.13,
+  "chip": "Against",
+  "split": "3/6",
+  "arrow": "",
+  "fills": [],
+  "id": 8
+ },
+ {
+  "a": "0x9d84ce0306f8551e02efef1680475fc0f1dc1344",
+  "n": "ImJustKen",
+  "avatar": "https://polymarket-upload.s3.us-east-2.amazonaws.com/profile-image-82662-8ddbc8e8-0500-44b7-bb13-c0b32a40a45d.jpg",
+  "t": "Will the Fed increase interest rates by 50+ bps after the December 2026 meeting?",
+  "url": "https://polymarket.com/event/fed-decision-in-december-20260729232808632/will-the-fed-increase-interest-rates-by-50-bps-after-the-december-2026-meeting-20260729232808637",
+  "img": "https://polymarket-upload.s3.us-east-2.amazonaws.com/fed-decision-in-september-762-c4RyWuxRPo1L.jpg",
+  "cid": "0xa5f8a44504de30fa36fff2406b2b27b3d15476ed50448e4fc3ead4861d8a5e3e",
+  "slug": "will-the-fed-increase-interest-rates-by-50-bps-after-the-december-2026-meeting-20260729232808637",
+  "side": "BUY",
+  "out": "Yes",
+  "price": 0.016,
+  "usd": 2.74,
+  "shares": 171.21,
+  "ts": 1795980494,
+  "held": 900116.26,
+  "heldUsd": 14851.92,
+  "peak": 900116.26,
+  "chip": "With",
+  "split": "6/8",
+  "arrow": "",
+  "fills": [],
+  "id": 9
+ },
+ {
+  "a": "0x60a92c8620846d81f5ea17b0564e0d4b7c545a71",
+  "n": "paddaa",
+  "avatar": "https://polymarket-upload.s3.us-east-2.amazonaws.com/profile-image-3154451-d1120fcc-6e76-4148-b6a3-3622eebeee2e.jpeg",
+  "t": "Will PP win the most seats in the 2026 Spanish general election?",
+  "url": "https://polymarket.com/event/spain-general-election-winner/will-pp-win-the-most-seats-in-the-2026-spanish-general-election",
+  "img": "https://polymarket-upload.s3.us-east-2.amazonaws.com/es26-pp-d0f8023be4.jpg",
+  "cid": "0x162e356bfab7ad18fe4e3029d5811d9a95fce95d93858b42924a3b9ffbcf1a93",
+  "slug": "will-pp-win-the-most-seats-in-the-2026-spanish-general-election",
+  "side": "BUY",
+  "out": "No",
+  "price": 0.2201,
+  "usd": 1587.61,
+  "shares": 7211.92,
+  "ts": 1795980485,
+  "held": 7968.11,
+  "heldUsd": 1872.51,
+  "peak": 8796.27,
+  "chip": "With",
+  "split": "6/8",
+  "arrow": "\u2191",
+  "fills": [
+   {
+    "ts": 1795980302,
+    "usd": 440.29,
+    "shares": 2016.94,
+    "price": 0.21
+   },
+   {
+    "ts": 1795980305,
+    "usd": 31.61,
+    "shares": 150.51,
+    "price": 0.21
+   },
+   {
+    "ts": 1795980311,
+    "usd": 258.3,
+    "shares": 1230.01,
+    "price": 0.21
+   },
+   {
+    "ts": 1795980356,
+    "usd": 11.63,
+    "shares": 58.16,
+    "price": 0.2
+   },
+   {
+    "ts": 1795980370,
+    "usd": 15.0,
+    "shares": 75.0,
+    "price": 0.2
+   },
+   {
+    "ts": 1795980484,
+    "usd": 154.88,
+    "shares": 704.0,
+    "price": 0.22
+   },
+   {
+    "ts": 1795980485,
+    "usd": 556.75,
+    "shares": 2435.69,
+    "price": 0.22
+   },
+   {
+    "ts": 1795980485,
+    "usd": 75.15,
+    "shares": 341.6,
+    "price": 0.22
+   },
+   {
+    "ts": 1795980485,
+    "usd": 44.0,
+    "shares": 200.0,
+    "price": 0.22
+   }
+  ],
+  "id": 10
+ },
+ {
+  "a": "0x60a92c8620846d81f5ea17b0564e0d4b7c545a71",
+  "n": "paddaa",
+  "avatar": "https://polymarket-upload.s3.us-east-2.amazonaws.com/profile-image-3154451-d1120fcc-6e76-4148-b6a3-3622eebeee2e.jpeg",
+  "t": "Will PSOE win the most seats in the 2026 Spanish general election?",
+  "url": "https://polymarket.com/event/spain-general-election-winner/will-psoe-win-the-most-seats-in-the-2026-spanish-general-election",
+  "img": "https://polymarket-upload.s3.us-east-2.amazonaws.com/es26-psoe-99bb5820c4.jpg",
+  "cid": "0x989e60030a12b3b8c3014ca744df34fce5bc014a803f5a0c717557e11a0a04b8",
+  "slug": "will-psoe-win-the-most-seats-in-the-2026-spanish-general-election",
+  "side": "BUY",
+  "out": "Yes",
+  "price": 0.2039,
+  "usd": 1655.25,
+  "shares": 8117.98,
+  "ts": 1795980464,
+  "held": 11721.91,
+  "heldUsd": 2754.65,
+  "peak": 11721.91,
+  "chip": "Against",
+  "split": "4/6",
+  "arrow": "\u2191",
+  "fills": [
+   {
+    "ts": 1795980317,
+    "usd": 3.45,
+    "shares": 17.24,
+    "price": 0.2
+   },
+   {
+    "ts": 1795980350,
+    "usd": 676.55,
+    "shares": 3382.76,
+    "price": 0.2
+   },
+   {
+    "ts": 1795980383,
+    "usd": 435.9,
+    "shares": 2095.68,
+    "price": 0.2
+   },
+   {
+    "ts": 1795980397,
+    "usd": 260.86,
+    "shares": 1304.32,
+    "price": 0.2
+   },
+   {
+    "ts": 1795980421,
+    "usd": 129.81,
+    "shares": 624.09,
+    "price": 0.2
+   },
+   {
+    "ts": 1795980436,
+    "usd": 77.89,
+    "shares": 356.82,
+    "price": 0.21
+   },
+   {
+    "ts": 1795980437,
+    "usd": 3.99,
+    "shares": 19.0,
+    "price": 0.21
+   },
+   {
+    "ts": 1795980439,
+    "usd": 6.3,
+    "shares": 30.0,
+    "price": 0.21
+   },
+   {
+    "ts": 1795980445,
+    "usd": 8.4,
+    "shares": 40.0,
+    "price": 0.21
+   },
+   {
+    "ts": 1795980446,
+    "usd": 36.55,
+    "shares": 174.07,
+    "price": 0.21
+   },
+   {
+    "ts": 1795980449,
+    "usd": 1.05,
+    "shares": 5.0,
+    "price": 0.21
+   },
+   {
+    "ts": 1795980449,
+    "usd": 3.99,
+    "shares": 19.0,
+    "price": 0.21
+   },
+   {
+    "ts": 1795980464,
+    "usd": 10.5,
+    "shares": 50.0,
+    "price": 0.21
+   }
+  ],
+  "id": 11
+ },
+ {
+  "a": "0x3dca854f147d9b9ecc56d37800f36b347ce23c13",
+  "n": "Ryxon21",
+  "avatar": "https://polymarket-upload.s3.us-east-2.amazonaws.com/profile-image-3741982-fa6ae504-06b2-4a07-82e9-9d1726c7bd34.webp",
+  "t": "Will PP win the most seats in the 2026 Spanish general election?",
+  "url": "https://polymarket.com/event/spain-general-election-winner/will-pp-win-the-most-seats-in-the-2026-spanish-general-election",
+  "img": "https://polymarket-upload.s3.us-east-2.amazonaws.com/es26-pp-d0f8023be4.jpg",
+  "cid": "0x162e356bfab7ad18fe4e3029d5811d9a95fce95d93858b42924a3b9ffbcf1a93",
+  "slug": "will-pp-win-the-most-seats-in-the-2026-spanish-general-election",
+  "side": "BUY",
+  "out": "No",
+  "price": 0.2007,
+  "usd": 582.58,
+  "shares": 2903.32,
+  "ts": 1795980449,
+  "held": 34064.12,
+  "heldUsd": 8005.07,
+  "peak": 34064.12,
+  "chip": "With",
+  "split": "6/8",
+  "arrow": "\u2191",
+  "fills": [
+   {
+    "ts": 1795980413,
+    "usd": 49.92,
+    "shares": 240.0,
+    "price": 0.2
+   },
+   {
+    "ts": 1795980422,
+    "usd": 229.05,
+    "shares": 1145.24,
+    "price": 0.2
+   },
+   {
+    "ts": 1795980433,
+    "usd": 1.25,
+    "shares": 6.25,
+    "price": 0.2
+   },
+   {
+    "ts": 1795980437,
+    "usd": 25.36,
+    "shares": 126.83,
+    "price": 0.2
+   },
+   {
+    "ts": 1795980443,
+    "usd": 250.0,
+    "shares": 1250.0,
+    "price": 0.2
+   },
+   {
+    "ts": 1795980449,
+    "usd": 27.0,
+    "shares": 135.0,
+    "price": 0.2
+   }
+  ],
+  "id": 12
+ },
+ {
+  "a": "0x5a218c7ad04135830a45c41aaed7294df7809318",
+  "n": "balthazar",
+  "avatar": "https://polymarket-upload.s3.us-east-2.amazonaws.com/profile-image-1873784-90701920-ed3d-4d2c-bfee-9129b7f735a0.gif",
+  "t": "Will Greens win the second-most seats in the next Victorian state election?",
+  "url": "https://polymarket.com/event/victoria-parliamentary-election-2nd-place/will-greens-win-the-second-most-seats-in-the-next-victorian-state-election",
+  "img": "https://polymarket-upload.s3.us-east-2.amazonaws.com/vicparty-greens-480ea0685d.jpg",
+  "cid": "0x6a040ddf490063f2e92424a7ab135b7ae57d44d32810aa8031522587c40a59c7",
+  "slug": "will-greens-win-the-second-most-seats-in-the-next-victorian-state-election",
+  "side": "BUY",
+  "out": "No",
+  "price": 0.227,
+  "usd": 4.54,
+  "shares": 20.0,
+  "ts": 1795980446,
+  "held": 50.2,
+  "heldUsd": 9.69,
+  "peak": 70.2,
+  "chip": "Exited",
+  "split": "",
+  "arrow": "\u2193",
+  "fills": [],
+  "id": 13
+ },
+ {
+  "a": "0xc8b9a30184244d427169cf62485dde6041b2b836",
+  "n": "SnowLover7",
+  "avatar": "",
+  "t": "Will Luka Mesec win the 2026 Ljubljana mayoral election?",
+  "url": "https://polymarket.com/event/ljubljana-mayoral-election-winner-2026/will-luka-mesec-win-the-2026-ljubljana-mayoral-election",
+  "img": "https://polymarket-upload.s3.us-east-2.amazonaws.com/pf26r-luka-mesec-q215-ea1cd6c6ca.jpg",
+  "cid": "0xcf639892d7de2fbab86000fd2bbcaee181b6a9b611664512a415ac16d13dfb4a",
+  "slug": "will-luka-mesec-win-the-2026-ljubljana-mayoral-election",
+  "side": "BUY",
+  "out": "Yes",
+  "price": 0.9502,
+  "usd": 4206.54,
+  "shares": 4426.81,
+  "ts": 1795980445,
+  "held": 8105.92,
+  "heldUsd": 7895.17,
+  "peak": 8105.92,
+  "chip": "With",
+  "split": "3/4",
+  "arrow": "\u2193",
+  "fills": [
+   {
+    "ts": 1795980433,
+    "usd": 430.82,
+    "shares": 452.36,
+    "price": 0.95
+   },
+   {
+    "ts": 1795980445,
+    "usd": 3751.94,
+    "shares": 3949.41,
+    "price": 0.95
+   },
+   {
+    "ts": 1795980445,
+    "usd": 23.79,
+    "shares": 25.04,
+    "price": 0.95
+   }
+  ],
+  "id": 14
+ },
+ {
+  "a": "0x614dc8d3542c12103d2c6a3553fd761e391d1546",
+  "n": "mr.ozi",
+  "avatar": "https://polymarket-upload.s3.us-east-2.amazonaws.com/Capture_2c5e68de-e9d9-41e8-b25d-2dcc67eefc45_1721219990648.PNG",
+  "t": "Will Chuck Schumer be the next Senate Majority Leader?",
+  "url": "https://polymarket.com/event/next-senate-majority-leader-485/will-chuck-schumer-be-the-next-senate-majority-leader",
+  "img": "https://polymarket-upload.s3.us-east-2.amazonaws.com/will-chuck-schumer-be-the-next-senate-majority-leader-a1necZ9baEAb.jpg",
+  "cid": "0x99dcf0abf02cdbd62e6a17a95c68f7864be5f5779d25d44cf7ea134f5d7979a9",
+  "slug": "will-chuck-schumer-be-the-next-senate-majority-leader",
+  "side": "SELL",
+  "out": "Yes",
+  "price": 0.93,
+  "usd": 1.6,
+  "shares": 1.72,
+  "ts": 1795980428,
+  "held": 30587.53,
+  "heldUsd": 28293.47,
+  "peak": 47068.07,
+  "chip": "Against",
+  "split": "7/9",
+  "arrow": "\u2191",
+  "fills": [],
+  "id": 15
+ },
+ {
+  "a": "0x5a218c7ad04135830a45c41aaed7294df7809318",
+  "n": "balthazar",
+  "avatar": "https://polymarket-upload.s3.us-east-2.amazonaws.com/profile-image-1873784-90701920-ed3d-4d2c-bfee-9129b7f735a0.gif",
+  "t": "Will Jorge Yunda win the next Quito mayoral election?",
+  "url": "https://polymarket.com/event/quito-mayoral-election-winner-2026/will-jorge-yunda-win-the-next-quito-mayoral-elections",
+  "img": "https://polymarket-upload.s3.us-east-2.amazonaws.com/quito-mayor-26-jorge-yunda-3bf6438988.jpg",
+  "cid": "0xb601ea8fbfc22e22de56daed791b63d7028eccd69c4c7b058ed3f8b30295cf20",
+  "slug": "will-jorge-yunda-win-the-next-quito-mayoral-elections",
+  "side": "BUY",
+  "out": "No",
+  "price": 0.9943,
+  "usd": 119.32,
+  "shares": 120.0,
+  "ts": 1795980400,
+  "held": 208.0,
+  "heldUsd": 204.15,
+  "peak": 208.0,
+  "chip": "With",
+  "split": "2/2",
+  "arrow": "",
+  "fills": [],
+  "id": 16
+ },
+ {
+  "a": "0x5a218c7ad04135830a45c41aaed7294df7809318",
+  "n": "balthazar",
+  "avatar": "https://polymarket-upload.s3.us-east-2.amazonaws.com/profile-image-1873784-90701920-ed3d-4d2c-bfee-9129b7f735a0.gif",
+  "t": "Will Harold Burbano win the next Quito mayoral election?",
+  "url": "https://polymarket.com/event/quito-mayoral-election-winner-2026/will-harold-burbano-win-the-next-quito-mayoral-elections",
+  "img": "https://polymarket-upload.s3.us-east-2.amazonaws.com/quito-mayor-26-harold-burbano-2719041ef1.jpg",
+  "cid": "0x8eee239894fdd08f7092cf15fad8b5d12bb5da7c32a4975b0e1f2635613e9951",
+  "slug": "will-harold-burbano-win-the-next-quito-mayoral-elections",
+  "side": "BUY",
+  "out": "No",
+  "price": 0.7399,
+  "usd": 88.78,
+  "shares": 120.0,
+  "ts": 1795980398,
+  "held": 207.3,
+  "heldUsd": 158.59,
+  "peak": 207.3,
+  "chip": "First",
+  "split": "",
+  "arrow": "\u2191",
+  "fills": [],
+  "id": 17
+ },
+ {
+  "a": "0x5a218c7ad04135830a45c41aaed7294df7809318",
+  "n": "balthazar",
+  "avatar": "https://polymarket-upload.s3.us-east-2.amazonaws.com/profile-image-1873784-90701920-ed3d-4d2c-bfee-9129b7f735a0.gif",
+  "t": "Will Pabel Mu\u00f1oz win the next Quito mayoral election?",
+  "url": "https://polymarket.com/event/quito-mayoral-election-winner-2026/will-pabel-munoz-win-the-next-quito-mayoral-elections",
+  "img": "https://polymarket-upload.s3.us-east-2.amazonaws.com/quito-mayor-26-pabel-munoz-a94b045f76.jpg",
+  "cid": "0x9c6a82dcf6cf65851a14804182ddfc53b21dc24e1d684a530c88e56428a24d56",
+  "slug": "will-pabel-munoz-win-the-next-quito-mayoral-elections",
+  "side": "BUY",
+  "out": "No",
+  "price": 0.3,
+  "usd": 36.0,
+  "shares": 120.0,
+  "ts": 1795980398,
+  "held": 208.0,
+  "heldUsd": 58.24,
+  "peak": 208.0,
+  "chip": "Exited",
+  "split": "",
+  "arrow": "\u2193",
+  "fills": [],
+  "id": 18
+ },
+ {
+  "a": "0x8a4c788f043023b8b28a762216d037e9f148532b",
+  "n": "occasionalAwareness",
+  "avatar": "https://polymarket-upload.s3.us-east-2.amazonaws.com/profile-image-66621-bb0a834b-8130-4d89-a00d-16c8453096db.png",
+  "t": "Will the average Ornn H200 rental price in December 2027 be above $20.00?",
+  "url": "https://polymarket.com/event/h200-average-rental-price-in-december-2027/h200-average-rental-price-in-december-2027-above-20pt00",
+  "img": "https://polymarket-upload.s3.us-east-2.amazonaws.com/h200-5724eab7ad.jpg",
+  "cid": "0x02eec30b1896d5d68705ea0b0f56ada4bdd7aeb8298b18713e9fc848ff2c438c",
+  "slug": "h200-average-rental-price-in-december-2027-above-20pt00",
+  "side": "BUY",
+  "out": "Yes",
+  "price": 0.021,
+  "usd": 9.57,
+  "shares": 455.9,
+  "ts": 1795980341,
+  "held": 455.9,
+  "heldUsd": 12.54,
+  "peak": 455.9,
+  "chip": "First",
+  "split": "",
+  "arrow": "\u2191",
+  "fills": [
+   {
+    "ts": 1795980340,
+    "usd": 1.05,
+    "shares": 50.0,
+    "price": 0.021
+   },
+   {
+    "ts": 1795980341,
+    "usd": 8.52,
+    "shares": 405.9,
+    "price": 0.021
+   }
+  ],
+  "id": 19
+ },
+ {
+  "a": "0x0787a58e205a70320db638113fe8da18c8800ca3",
+  "n": "melonmanm",
+  "avatar": "",
+  "t": "Will Vox win fewer than 56 seats in the 2026 Spanish general election?",
+  "url": "https://polymarket.com/event/spain-general-election-vox-of-seats/will-vox-win-fewer-than-56-seats-in-the-2026-spanish-general-election",
+  "img": "https://polymarket-upload.s3.us-east-2.amazonaws.com/es26-vox-d8444e6bfa.jpg",
+  "cid": "0xf50c799db46b404fbbc3f80447f58118046a16352e9f4f878f3189c9f146ab4d",
+  "slug": "will-vox-win-fewer-than-56-seats-in-the-2026-spanish-general-election",
+  "side": "BUY",
+  "out": "No",
+  "price": 0.2081,
+  "usd": 15.4,
+  "shares": 74.0,
+  "ts": 1795980320,
+  "held": 124.0,
+  "heldUsd": 57.04,
+  "peak": 124.0,
+  "chip": "With",
+  "split": "2/3",
+  "arrow": "\u2191",
+  "fills": [
+   {
+    "ts": 1795980256,
+    "usd": 11.25,
+    "shares": 50.0,
+    "price": 0.225
+   },
+   {
+    "ts": 1795980320,
+    "usd": 4.15,
+    "shares": 24.0,
+    "price": 0.173
+   }
+  ],
+  "id": 20
+ },
+ {
+  "a": "0x5a218c7ad04135830a45c41aaed7294df7809318",
+  "n": "balthazar",
+  "avatar": "https://polymarket-upload.s3.us-east-2.amazonaws.com/profile-image-1873784-90701920-ed3d-4d2c-bfee-9129b7f735a0.gif",
+  "t": "Will Vox win the most seats in the 2026 Spanish general election?",
+  "url": "https://polymarket.com/event/spain-general-election-winner/will-vox-win-the-most-seats-in-the-2026-spanish-general-election",
+  "img": "https://polymarket-upload.s3.us-east-2.amazonaws.com/es26-vox-d8444e6bfa.jpg",
+  "cid": "0x32efce5c16d89771617eb4e28a42db8845b7fceae965b18d64b72baf1775d2c4",
+  "slug": "will-vox-win-the-most-seats-in-the-2026-spanish-general-election",
+  "side": "SELL",
+  "out": "Yes",
+  "price": 0.005,
+  "usd": 2.5,
+  "shares": 500.0,
+  "ts": 1795980298,
+  "held": 2688.52,
+  "heldUsd": 1.34,
+  "peak": 4734.52,
+  "chip": "Against",
+  "split": "1/1",
+  "arrow": "",
+  "fills": [],
+  "id": 21
+ },
+ {
   "a": "0xf1f9a438f2697381b4ac8eb283d6f4dd772d1245",
   "n": "tunatyler",
   "avatar": "https://polymarket-upload.s3.us-east-2.amazonaws.com/profile-image-566685-689e8606-e3cf-4fb0-b4b1-d55fa3c39874.jpg",
@@ -11,17 +781,194 @@
   "side": "BUY",
   "out": "No",
   "price": 0.19,
-  "usd": 791.27,
-  "shares": 4164.59,
-  "ts": 1795980203,
-  "held": 4164.59,
-  "heldUsd": 895.39,
-  "peak": 4164.59,
+  "usd": 835.49,
+  "shares": 4397.32,
+  "ts": 1795980277,
+  "held": 4397.32,
+  "heldUsd": 1033.37,
+  "peak": 4397.32,
   "chip": "With",
-  "split": "5/7",
+  "split": "6/8",
+  "arrow": "\u2191",
+  "fills": [
+   {
+    "ts": 1795980203,
+    "usd": 791.27,
+    "shares": 4164.59,
+    "price": 0.19
+   },
+   {
+    "ts": 1795980268,
+    "usd": 33.43,
+    "shares": 175.93,
+    "price": 0.19
+   },
+   {
+    "ts": 1795980277,
+    "usd": 10.79,
+    "shares": 56.8,
+    "price": 0.19
+   }
+  ],
+  "id": 22
+ },
+ {
+  "a": "0x63d43bbb87f85af03b8f2f9e2fad7b54334fa2f1",
+  "n": "wokerjoesleeper",
+  "avatar": "",
+  "t": "Will the Iranian regime fall before 2027?",
+  "url": "https://polymarket.com/event/will-the-iranian-regime-fall-by-the-end-of-2026",
+  "img": "https://polymarket-upload.s3.us-east-2.amazonaws.com/will-the-iranian-regime-fall-in-2025-YLXIniTmQs4q.png",
+  "cid": "0xbb4d51e6364066d92eb6f9b8413dd7193de70966736044463b205834805a1f3b",
+  "slug": "will-the-iranian-regime-fall-by-the-end-of-2026",
+  "side": "SELL",
+  "out": "No",
+  "price": 0.983,
+  "usd": 33.17,
+  "shares": 33.74,
+  "ts": 1795980275,
+  "held": 51042.7,
+  "heldUsd": 50123.94,
+  "peak": 55068.57,
+  "chip": "Against",
+  "split": "10/12",
+  "arrow": "",
+  "fills": [
+   {
+    "ts": 1795980275,
+    "usd": 18.26,
+    "shares": 18.58,
+    "price": 0.983
+   },
+   {
+    "ts": 1795980275,
+    "usd": 9.86,
+    "shares": 10.03,
+    "price": 0.983
+   },
+   {
+    "ts": 1795980275,
+    "usd": 5.05,
+    "shares": 5.14,
+    "price": 0.983
+   }
+  ],
+  "id": 23
+ },
+ {
+  "a": "0x3dca854f147d9b9ecc56d37800f36b347ce23c13",
+  "n": "Ryxon21",
+  "avatar": "https://polymarket-upload.s3.us-east-2.amazonaws.com/profile-image-3741982-fa6ae504-06b2-4a07-82e9-9d1726c7bd34.webp",
+  "t": "Will PP win the most seats in the 2026 Spanish general election?",
+  "url": "https://polymarket.com/event/spain-general-election-winner/will-pp-win-the-most-seats-in-the-2026-spanish-general-election",
+  "img": "https://polymarket-upload.s3.us-east-2.amazonaws.com/es26-pp-d0f8023be4.jpg",
+  "cid": "0x162e356bfab7ad18fe4e3029d5811d9a95fce95d93858b42924a3b9ffbcf1a93",
+  "slug": "will-pp-win-the-most-seats-in-the-2026-spanish-general-election",
+  "side": "BUY",
+  "out": "No",
+  "price": 0.2,
+  "usd": 1000.0,
+  "shares": 5000.0,
+  "ts": 1795980268,
+  "held": 34064.12,
+  "heldUsd": 8005.07,
+  "peak": 34064.12,
+  "chip": "With",
+  "split": "6/8",
   "arrow": "\u2191",
   "fills": [],
-  "id": 0
+  "id": 24
+ },
+ {
+  "a": "0x3dca854f147d9b9ecc56d37800f36b347ce23c13",
+  "n": "Ryxon21",
+  "avatar": "https://polymarket-upload.s3.us-east-2.amazonaws.com/profile-image-3741982-fa6ae504-06b2-4a07-82e9-9d1726c7bd34.webp",
+  "t": "Will PSOE win the most seats in the 2026 Spanish general election?",
+  "url": "https://polymarket.com/event/spain-general-election-winner/will-psoe-win-the-most-seats-in-the-2026-spanish-general-election",
+  "img": "https://polymarket-upload.s3.us-east-2.amazonaws.com/es26-psoe-99bb5820c4.jpg",
+  "cid": "0x989e60030a12b3b8c3014ca744df34fce5bc014a803f5a0c717557e11a0a04b8",
+  "slug": "will-psoe-win-the-most-seats-in-the-2026-spanish-general-election",
+  "side": "BUY",
+  "out": "Yes",
+  "price": 0.2,
+  "usd": 600.0,
+  "shares": 3000.0,
+  "ts": 1795980268,
+  "held": 0.0,
+  "heldUsd": 0.0,
+  "peak": 6000.3,
+  "chip": "Against",
+  "split": "4/6",
+  "arrow": "\u2191",
+  "fills": [],
+  "id": 25
+ },
+ {
+  "a": "0xf1f9a438f2697381b4ac8eb283d6f4dd772d1245",
+  "n": "tunatyler",
+  "avatar": "https://polymarket-upload.s3.us-east-2.amazonaws.com/profile-image-566685-689e8606-e3cf-4fb0-b4b1-d55fa3c39874.jpg",
+  "t": "Will PSOE win the most seats in the 2026 Spanish general election?",
+  "url": "https://polymarket.com/event/spain-general-election-winner/will-psoe-win-the-most-seats-in-the-2026-spanish-general-election",
+  "img": "https://polymarket-upload.s3.us-east-2.amazonaws.com/es26-psoe-99bb5820c4.jpg",
+  "cid": "0x989e60030a12b3b8c3014ca744df34fce5bc014a803f5a0c717557e11a0a04b8",
+  "slug": "will-psoe-win-the-most-seats-in-the-2026-spanish-general-election",
+  "side": "BUY",
+  "out": "Yes",
+  "price": 0.18,
+  "usd": 292.4,
+  "shares": 1624.45,
+  "ts": 1795980268,
+  "held": 21708.46,
+  "heldUsd": 5101.49,
+  "peak": 21708.46,
+  "chip": "Against",
+  "split": "4/6",
+  "arrow": "\u2191",
+  "fills": [],
+  "id": 26
+ },
+ {
+  "a": "0x1f0a343513aa6060488fabe96960e6d1e177f7aa",
+  "n": "archaic",
+  "avatar": "https://polymarket-upload.s3.us-east-2.amazonaws.com/d_d_usepic_b134fd85-ac75-4474-b983-d5196b546338_1739983370667.webp",
+  "t": "Will the Iranian regime fall before 2027?",
+  "url": "https://polymarket.com/event/will-the-iranian-regime-fall-by-the-end-of-2026",
+  "img": "https://polymarket-upload.s3.us-east-2.amazonaws.com/will-the-iranian-regime-fall-in-2025-YLXIniTmQs4q.png",
+  "cid": "0xbb4d51e6364066d92eb6f9b8413dd7193de70966736044463b205834805a1f3b",
+  "slug": "will-the-iranian-regime-fall-by-the-end-of-2026",
+  "side": "BUY",
+  "out": "No",
+  "price": 0.9805,
+  "usd": 1573.76,
+  "shares": 1605.0,
+  "ts": 1795980241,
+  "held": 6611.65,
+  "heldUsd": 6492.64,
+  "peak": 6611.65,
+  "chip": "With",
+  "split": "10/12",
+  "arrow": "",
+  "fills": [
+   {
+    "ts": 1795980241,
+    "usd": 735.0,
+    "shares": 750.0,
+    "price": 0.98
+   },
+   {
+    "ts": 1795980241,
+    "usd": 294.3,
+    "shares": 300.0,
+    "price": 0.981
+   },
+   {
+    "ts": 1795980241,
+    "usd": 544.46,
+    "shares": 555.0,
+    "price": 0.981
+   }
+  ],
+  "id": 27
  },
  {
   "a": "0x1f0a343513aa6060488fabe96960e6d1e177f7aa",
@@ -45,7 +992,7 @@
   "split": "2/3",
   "arrow": "",
   "fills": [],
-  "id": 1
+  "id": 28
  },
  {
   "a": "0xc8b9a30184244d427169cf62485dde6041b2b836",
@@ -62,9 +1009,9 @@
   "usd": 2109.65,
   "shares": 2683.37,
   "ts": 1795980154,
-  "held": 3248.55,
-  "heldUsd": 2949.69,
-  "peak": 3248.55,
+  "held": 8105.92,
+  "heldUsd": 7895.17,
+  "peak": 8105.92,
   "chip": "With",
   "split": "3/4",
   "arrow": "\u2193",
@@ -94,7 +1041,7 @@
     "price": 0.7811
    }
   ],
-  "id": 2
+  "id": 29
  },
  {
   "a": "0x1f0a343513aa6060488fabe96960e6d1e177f7aa",
@@ -112,13 +1059,13 @@
   "shares": 72.47,
   "ts": 1795980124,
   "held": 208.87,
-  "heldUsd": 170.23,
+  "heldUsd": 171.27,
   "peak": 281.34,
   "chip": "Against",
   "split": "1/1",
   "arrow": "",
   "fills": [],
-  "id": 3
+  "id": 30
  },
  {
   "a": "0xf1f9a438f2697381b4ac8eb283d6f4dd772d1245",
@@ -136,13 +1083,13 @@
   "shares": 4358.02,
   "ts": 1795980119,
   "held": 9358.0,
-  "heldUsd": 8085.31,
+  "heldUsd": 7916.87,
   "peak": 9358.0,
   "chip": "With",
   "split": "7/7",
   "arrow": "\u2191",
   "fills": [],
-  "id": 4
+  "id": 31
  },
  {
   "a": "0x0787a58e205a70320db638113fe8da18c8800ca3",
@@ -159,14 +1106,14 @@
   "usd": 6.36,
   "shares": 11.36,
   "ts": 1795980110,
-  "held": 11.36,
-  "heldUsd": 7.61,
-  "peak": 11.36,
+  "held": 13.86,
+  "heldUsd": 9.5,
+  "peak": 13.86,
   "chip": "First",
   "split": "",
   "arrow": "\u2191",
   "fills": [],
-  "id": 5
+  "id": 32
  },
  {
   "a": "0x9d84ce0306f8551e02efef1680475fc0f1dc1344",
@@ -183,9 +1130,9 @@
   "usd": 6.23,
   "shares": 389.2,
   "ts": 1795980026,
-  "held": 899945.05,
-  "heldUsd": 14849.09,
-  "peak": 899945.05,
+  "held": 900116.26,
+  "heldUsd": 14851.92,
+  "peak": 900116.26,
   "chip": "With",
   "split": "6/8",
   "arrow": "",
@@ -203,7 +1150,7 @@
     "price": 0.016
    }
   ],
-  "id": 6
+  "id": 33
  },
  {
   "a": "0x5a218c7ad04135830a45c41aaed7294df7809318",
@@ -221,13 +1168,13 @@
   "shares": 100.0,
   "ts": 1795979971,
   "held": 100.0,
-  "heldUsd": 99.65,
+  "heldUsd": 99.7,
   "peak": 100.0,
   "chip": "Exited",
   "split": "",
   "arrow": "\u2193",
   "fills": [],
-  "id": 7
+  "id": 34
  },
  {
   "a": "0xc8b9a30184244d427169cf62485dde6041b2b836",
@@ -244,9 +1191,9 @@
   "usd": 401.06,
   "shares": 565.17,
   "ts": 1795979951,
-  "held": 3248.55,
-  "heldUsd": 2949.69,
-  "peak": 3248.55,
+  "held": 8105.92,
+  "heldUsd": 7895.17,
+  "peak": 8105.92,
   "chip": "With",
   "split": "3/4",
   "arrow": "\u2193",
@@ -264,7 +1211,7 @@
     "price": 0.7
    }
   ],
-  "id": 8
+  "id": 35
  },
  {
   "a": "0xeca0c0888e34df59589c67fbe53dc7f298b5e8f8",
@@ -282,7 +1229,7 @@
   "shares": 100.0,
   "ts": 1795979915,
   "held": 699.99,
-  "heldUsd": 391.99,
+  "heldUsd": 385.0,
   "peak": 699.99,
   "chip": "With",
   "split": "3/3",
@@ -307,7 +1254,7 @@
     "price": 0.53
    }
   ],
-  "id": 9
+  "id": 36
  },
  {
   "a": "0x0787a58e205a70320db638113fe8da18c8800ca3",
@@ -325,13 +1272,13 @@
   "shares": 250.0,
   "ts": 1795979888,
   "held": 250.0,
-  "heldUsd": 20.0,
+  "heldUsd": 35.0,
   "peak": 250.0,
   "chip": "With",
   "split": "1/2",
   "arrow": "\u2193",
   "fills": [],
-  "id": 10
+  "id": 37
  },
  {
   "a": "0x12d6cccfc7470a3f4bafc53599a4779cbf2cf2a8",
@@ -368,7 +1315,7 @@
     "price": 0.987
    }
   ],
-  "id": 11
+  "id": 38
  },
  {
   "a": "0x9ad091ca2e8f1bd69f27662edcb49dceeaa5bf3d",
@@ -392,7 +1339,7 @@
   "split": "4/7",
   "arrow": "",
   "fills": [],
-  "id": 12
+  "id": 39
  },
  {
   "a": "0x9ad091ca2e8f1bd69f27662edcb49dceeaa5bf3d",
@@ -416,7 +1363,7 @@
   "split": "",
   "arrow": "\u2191",
   "fills": [],
-  "id": 13
+  "id": 40
  },
  {
   "a": "0x5a218c7ad04135830a45c41aaed7294df7809318",
@@ -434,13 +1381,13 @@
   "shares": 20.0,
   "ts": 1795979696,
   "held": 20.0,
-  "heldUsd": 3.86,
+  "heldUsd": 3.96,
   "peak": 20.0,
   "chip": "First",
   "split": "",
   "arrow": "\u2191",
   "fills": [],
-  "id": 14
+  "id": 41
  },
  {
   "a": "0x5a218c7ad04135830a45c41aaed7294df7809318",
@@ -458,13 +1405,13 @@
   "shares": 19.6,
   "ts": 1795979696,
   "held": 19.61,
-  "heldUsd": 15.93,
+  "heldUsd": 15.87,
   "peak": 19.61,
   "chip": "First",
   "split": "",
   "arrow": "\u2191",
   "fills": [],
-  "id": 15
+  "id": 42
  },
  {
   "a": "0x5a218c7ad04135830a45c41aaed7294df7809318",
@@ -482,13 +1429,13 @@
   "shares": 810.0,
   "ts": 1795979683,
   "held": 5.99,
-  "heldUsd": 5.17,
+  "heldUsd": 5.06,
   "peak": 2013.9,
   "chip": "With",
   "split": "7/7",
   "arrow": "\u2191",
   "fills": [],
-  "id": 16
+  "id": 43
  },
  {
   "a": "0x5a218c7ad04135830a45c41aaed7294df7809318",
@@ -512,7 +1459,7 @@
   "split": "3/3",
   "arrow": "",
   "fills": [],
-  "id": 17
+  "id": 44
  },
  {
   "a": "0x5a218c7ad04135830a45c41aaed7294df7809318",
@@ -536,7 +1483,7 @@
   "split": "1/1",
   "arrow": "\u2191",
   "fills": [],
-  "id": 18
+  "id": 45
  },
  {
   "a": "0x5a218c7ad04135830a45c41aaed7294df7809318",
@@ -554,13 +1501,13 @@
   "shares": 309.96,
   "ts": 1795979615,
   "held": 5.67,
-  "heldUsd": 1.22,
+  "heldUsd": 1.33,
   "peak": 2848.99,
   "chip": "With",
-  "split": "5/7",
+  "split": "6/8",
   "arrow": "\u2191",
   "fills": [],
-  "id": 19
+  "id": 46
  },
  {
   "a": "0x5a218c7ad04135830a45c41aaed7294df7809318",
@@ -581,10 +1528,10 @@
   "heldUsd": 0.0,
   "peak": 2850.06,
   "chip": "With",
-  "split": "3/5",
+  "split": "4/6",
   "arrow": "\u2191",
   "fills": [],
-  "id": 20
+  "id": 47
  },
  {
   "a": "0xf1f9a438f2697381b4ac8eb283d6f4dd772d1245",
@@ -601,11 +1548,11 @@
   "usd": 750.0,
   "shares": 3000.0,
   "ts": 1795979615,
-  "held": 4164.59,
-  "heldUsd": 895.39,
-  "peak": 4164.59,
+  "held": 4397.32,
+  "heldUsd": 1033.37,
+  "peak": 4397.32,
   "chip": "Against",
-  "split": "5/7",
+  "split": "6/8",
   "arrow": "\u2191",
   "fills": [
    {
@@ -621,7 +1568,7 @@
     "price": 0.25
    }
   ],
-  "id": 21
+  "id": 48
  },
  {
   "a": "0x401ee31e9ebf9ab9f6315cd95faca5f950436fc9",
@@ -645,7 +1592,7 @@
   "split": "4/6",
   "arrow": "\u2193",
   "fills": [],
-  "id": 22
+  "id": 49
  },
  {
   "a": "0x43440ab002eaac9fede6f9d21bea96d84228f90d",
@@ -669,7 +1616,7 @@
   "split": "4/6",
   "arrow": "\u2193",
   "fills": [],
-  "id": 23
+  "id": 50
  },
  {
   "a": "0xa8c63f775ddbbe66b56614191747def3021444e8",
@@ -736,7 +1683,7 @@
     "price": 0.91
    }
   ],
-  "id": 24
+  "id": 51
  },
  {
   "a": "0x401ee31e9ebf9ab9f6315cd95faca5f950436fc9",
@@ -760,7 +1707,7 @@
   "split": "4/6",
   "arrow": "\u2193",
   "fills": [],
-  "id": 25
+  "id": 52
  },
  {
   "a": "0x7c3db723f1d4d8cb9c550095203b686cb11e5c6b",
@@ -778,7 +1725,7 @@
   "shares": 443.99,
   "ts": 1795979563,
   "held": 611.51,
-  "heldUsd": 440.29,
+  "heldUsd": 434.17,
   "peak": 1277.5,
   "chip": "Against",
   "split": "2/4",
@@ -803,7 +1750,7 @@
     "price": 0.73
    }
   ],
-  "id": 26
+  "id": 53
  },
  {
   "a": "0x6d9fc316c3b8377060a44b852ba664adbfd59790",
@@ -821,13 +1768,13 @@
   "shares": 2000.0,
   "ts": 1795979558,
   "held": 5535.16,
-  "heldUsd": 3985.32,
+  "heldUsd": 3929.96,
   "peak": 5535.16,
   "chip": "With",
   "split": "2/4",
   "arrow": "\u2193",
   "fills": [],
-  "id": 27
+  "id": 54
  },
  {
   "a": "0x60a92c8620846d81f5ea17b0564e0d4b7c545a71",
@@ -845,7 +1792,7 @@
   "shares": 160.52,
   "ts": 1795979549,
   "held": 162.99,
-  "heldUsd": 44.01,
+  "heldUsd": 44.82,
   "peak": 162.99,
   "chip": "With",
   "split": "3/4",
@@ -876,7 +1823,7 @@
     "price": 0.21
    }
   ],
-  "id": 28
+  "id": 55
  },
  {
   "a": "0x5a218c7ad04135830a45c41aaed7294df7809318",
@@ -894,13 +1841,13 @@
   "shares": 50.0,
   "ts": 1795979548,
   "held": 237.83,
-  "heldUsd": 65.4,
+  "heldUsd": 68.97,
   "peak": 990.0,
   "chip": "With",
   "split": "2/3",
   "arrow": "\u2191",
   "fills": [],
-  "id": 29
+  "id": 56
  },
  {
   "a": "0x5a218c7ad04135830a45c41aaed7294df7809318",
@@ -918,13 +1865,13 @@
   "shares": 50.0,
   "ts": 1795979548,
   "held": 245.91,
-  "heldUsd": 179.51,
+  "heldUsd": 178.28,
   "peak": 990.0,
   "chip": "Against",
   "split": "3/4",
   "arrow": "\u2193",
   "fills": [],
-  "id": 30
+  "id": 57
  },
  {
   "a": "0x5a218c7ad04135830a45c41aaed7294df7809318",
@@ -941,9 +1888,9 @@
   "usd": 63.33,
   "shares": 87.3,
   "ts": 1795979546,
-  "held": 87.3,
-  "heldUsd": 63.29,
-  "peak": 87.3,
+  "held": 207.3,
+  "heldUsd": 158.59,
+  "peak": 207.3,
   "chip": "First",
   "split": "",
   "arrow": "\u2191",
@@ -961,7 +1908,7 @@
     "price": 0.73
    }
   ],
-  "id": 31
+  "id": 58
  },
  {
   "a": "0x5a218c7ad04135830a45c41aaed7294df7809318",
@@ -978,9 +1925,9 @@
   "usd": 28.9,
   "shares": 88.0,
   "ts": 1795979546,
-  "held": 88.0,
-  "heldUsd": 26.84,
-  "peak": 88.0,
+  "held": 208.0,
+  "heldUsd": 58.24,
+  "peak": 208.0,
   "chip": "Exited",
   "split": "",
   "arrow": "\u2193",
@@ -998,7 +1945,7 @@
     "price": 0.3
    }
   ],
-  "id": 32
+  "id": 59
  },
  {
   "a": "0x5a218c7ad04135830a45c41aaed7294df7809318",
@@ -1015,14 +1962,14 @@
   "usd": 37.55,
   "shares": 38.0,
   "ts": 1795979546,
-  "held": 88.0,
-  "heldUsd": 86.94,
-  "peak": 88.0,
+  "held": 208.0,
+  "heldUsd": 204.15,
+  "peak": 208.0,
   "chip": "With",
   "split": "2/2",
   "arrow": "",
   "fills": [],
-  "id": 33
+  "id": 60
  },
  {
   "a": "0x6d9fc316c3b8377060a44b852ba664adbfd59790",
@@ -1040,13 +1987,13 @@
   "shares": 1216.24,
   "ts": 1795979524,
   "held": 4274.66,
-  "heldUsd": 4180.61,
+  "heldUsd": 4193.44,
   "peak": 5490.9,
   "chip": "With",
   "split": "3/6",
   "arrow": "",
   "fills": [],
-  "id": 34
+  "id": 61
  },
  {
   "a": "0x5a218c7ad04135830a45c41aaed7294df7809318",
@@ -1064,13 +2011,13 @@
   "shares": 40.0,
   "ts": 1795979488,
   "held": 5.99,
-  "heldUsd": 5.17,
+  "heldUsd": 5.06,
   "peak": 2013.9,
   "chip": "With",
   "split": "7/7",
   "arrow": "\u2191",
   "fills": [],
-  "id": 35
+  "id": 62
  },
  {
   "a": "0x5a218c7ad04135830a45c41aaed7294df7809318",
@@ -1094,7 +2041,7 @@
   "split": "3/3",
   "arrow": "",
   "fills": [],
-  "id": 36
+  "id": 63
  },
  {
   "a": "0x5a218c7ad04135830a45c41aaed7294df7809318",
@@ -1118,7 +2065,7 @@
   "split": "1/1",
   "arrow": "\u2191",
   "fills": [],
-  "id": 37
+  "id": 64
  },
  {
   "a": "0x5a218c7ad04135830a45c41aaed7294df7809318",
@@ -1142,7 +2089,7 @@
   "split": "",
   "arrow": "",
   "fills": [],
-  "id": 38
+  "id": 65
  },
  {
   "a": "0x5a218c7ad04135830a45c41aaed7294df7809318",
@@ -1160,13 +2107,13 @@
   "shares": 96.35,
   "ts": 1795979485,
   "held": 0.26,
-  "heldUsd": 0.07,
+  "heldUsd": 0.1,
   "peak": 253.85,
   "chip": "First",
   "split": "",
   "arrow": "\u2191",
   "fills": [],
-  "id": 39
+  "id": 66
  },
  {
   "a": "0x5a218c7ad04135830a45c41aaed7294df7809318",
@@ -1184,13 +2131,13 @@
   "shares": 53.2,
   "ts": 1795979471,
   "held": 53.2,
-  "heldUsd": 1.52,
+  "heldUsd": 1.44,
   "peak": 53.2,
   "chip": "Exited",
   "split": "",
   "arrow": "\u2193",
   "fills": [],
-  "id": 40
+  "id": 67
  },
  {
   "a": "0x5a218c7ad04135830a45c41aaed7294df7809318",
@@ -1208,13 +2155,13 @@
   "shares": 53.43,
   "ts": 1795979471,
   "held": 53.43,
-  "heldUsd": 53.11,
+  "heldUsd": 53.19,
   "peak": 53.43,
   "chip": "Exited",
   "split": "",
   "arrow": "\u2193",
   "fills": [],
-  "id": 41
+  "id": 68
  },
  {
   "a": "0x5a218c7ad04135830a45c41aaed7294df7809318",
@@ -1238,7 +2185,7 @@
   "split": "",
   "arrow": "\u2193",
   "fills": [],
-  "id": 42
+  "id": 69
  },
  {
   "a": "0x5a218c7ad04135830a45c41aaed7294df7809318",
@@ -1256,13 +2203,13 @@
   "shares": 53.44,
   "ts": 1795979471,
   "held": 53.44,
-  "heldUsd": 52.67,
+  "heldUsd": 52.69,
   "peak": 53.44,
   "chip": "Exited",
   "split": "",
   "arrow": "\u2193",
   "fills": [],
-  "id": 43
+  "id": 70
  },
  {
   "a": "0x5a218c7ad04135830a45c41aaed7294df7809318",
@@ -1280,13 +2227,13 @@
   "shares": 220.0,
   "ts": 1795979450,
   "held": 218.16,
-  "heldUsd": 4.58,
+  "heldUsd": 11.24,
   "peak": 449.99,
   "chip": "Against",
   "split": "1/2",
   "arrow": "\u2191",
   "fills": [],
-  "id": 44
+  "id": 71
  },
  {
   "a": "0xc8b9a30184244d427169cf62485dde6041b2b836",
@@ -1304,13 +2251,13 @@
   "shares": 2036.55,
   "ts": 1795979450,
   "held": 2036.55,
-  "heldUsd": 1993.78,
+  "heldUsd": 1963.23,
   "peak": 2036.55,
   "chip": "With",
   "split": "1/2",
   "arrow": "\u2191",
   "fills": [],
-  "id": 45
+  "id": 72
  },
  {
   "a": "0x0787a58e205a70320db638113fe8da18c8800ca3",
@@ -1328,13 +2275,13 @@
   "shares": 50.0,
   "ts": 1795979381,
   "held": 100.0,
-  "heldUsd": 45.0,
+  "heldUsd": 42.5,
   "peak": 100.0,
   "chip": "With",
   "split": "2/3",
   "arrow": "",
   "fills": [],
-  "id": 46
+  "id": 73
  },
  {
   "a": "0x5a218c7ad04135830a45c41aaed7294df7809318",
@@ -1352,13 +2299,13 @@
   "shares": 133.96,
   "ts": 1795979351,
   "held": 5.99,
-  "heldUsd": 5.17,
+  "heldUsd": 5.06,
   "peak": 2013.9,
   "chip": "With",
   "split": "7/7",
   "arrow": "\u2191",
   "fills": [],
-  "id": 47
+  "id": 74
  },
  {
   "a": "0x5a218c7ad04135830a45c41aaed7294df7809318",
@@ -1382,7 +2329,7 @@
   "split": "3/3",
   "arrow": "",
   "fills": [],
-  "id": 48
+  "id": 75
  },
  {
   "a": "0x5a218c7ad04135830a45c41aaed7294df7809318",
@@ -1406,7 +2353,7 @@
   "split": "1/1",
   "arrow": "\u2191",
   "fills": [],
-  "id": 49
+  "id": 76
  },
  {
   "a": "0x6d9fc316c3b8377060a44b852ba664adbfd59790",
@@ -1430,7 +2377,7 @@
   "split": "4/4",
   "arrow": "",
   "fills": [],
-  "id": 50
+  "id": 77
  },
  {
   "a": "0x6d9fc316c3b8377060a44b852ba664adbfd59790",
@@ -1454,7 +2401,7 @@
   "split": "4/7",
   "arrow": "\u2191",
   "fills": [],
-  "id": 51
+  "id": 78
  },
  {
   "a": "0xc8b9a30184244d427169cf62485dde6041b2b836",
@@ -1472,13 +2419,13 @@
   "shares": 11753.44,
   "ts": 1795979326,
   "held": 17753.44,
-  "heldUsd": 14202.75,
+  "heldUsd": 13403.84,
   "peak": 17753.44,
   "chip": "With",
   "split": "2/3",
   "arrow": "",
   "fills": [],
-  "id": 52
+  "id": 79
  },
  {
   "a": "0x5a218c7ad04135830a45c41aaed7294df7809318",
@@ -1496,13 +2443,13 @@
   "shares": 50.0,
   "ts": 1795979270,
   "held": 50.0,
-  "heldUsd": 47.0,
+  "heldUsd": 47.02,
   "peak": 50.0,
   "chip": "First",
   "split": "",
   "arrow": "\u2191",
   "fills": [],
-  "id": 53
+  "id": 80
  },
  {
   "a": "0x5a218c7ad04135830a45c41aaed7294df7809318",
@@ -1526,7 +2473,7 @@
   "split": "",
   "arrow": "\u2193",
   "fills": [],
-  "id": 54
+  "id": 81
  },
  {
   "a": "0x5a218c7ad04135830a45c41aaed7294df7809318",
@@ -1544,13 +2491,13 @@
   "shares": 49.43,
   "ts": 1795979270,
   "held": 54.18,
-  "heldUsd": 3.63,
+  "heldUsd": 3.6,
   "peak": 54.18,
   "chip": "First",
   "split": "",
   "arrow": "",
   "fills": [],
-  "id": 55
+  "id": 82
  },
  {
   "a": "0x5a218c7ad04135830a45c41aaed7294df7809318",
@@ -1574,7 +2521,7 @@
   "split": "",
   "arrow": "\u2193",
   "fills": [],
-  "id": 56
+  "id": 83
  },
  {
   "a": "0xc8b9a30184244d427169cf62485dde6041b2b836",
@@ -1592,13 +2539,13 @@
   "shares": 34.0,
   "ts": 1795979255,
   "held": 34.0,
-  "heldUsd": 16.63,
+  "heldUsd": 16.08,
   "peak": 34.0,
   "chip": "First",
   "split": "",
   "arrow": "\u2191",
   "fills": [],
-  "id": 57
+  "id": 84
  },
  {
   "a": "0x0787a58e205a70320db638113fe8da18c8800ca3",
@@ -1616,13 +2563,13 @@
   "shares": 100.0,
   "ts": 1795979243,
   "held": 100.0,
-  "heldUsd": 27.5,
+  "heldUsd": 30.0,
   "peak": 100.0,
   "chip": "Against",
   "split": "2/3",
   "arrow": "\u2191",
   "fills": [],
-  "id": 58
+  "id": 85
  },
  {
   "a": "0x9ad091ca2e8f1bd69f27662edcb49dceeaa5bf3d",
@@ -1646,7 +2593,7 @@
   "split": "1/1",
   "arrow": "",
   "fills": [],
-  "id": 59
+  "id": 86
  },
  {
   "a": "0x6d9fc316c3b8377060a44b852ba664adbfd59790",
@@ -1664,13 +2611,13 @@
   "shares": 2850.0,
   "ts": 1795979207,
   "held": 5535.16,
-  "heldUsd": 3985.32,
+  "heldUsd": 3929.96,
   "peak": 5535.16,
   "chip": "With",
   "split": "2/4",
   "arrow": "\u2193",
   "fills": [],
-  "id": 60
+  "id": 87
  },
  {
   "a": "0x1f0a343513aa6060488fabe96960e6d1e177f7aa",
@@ -1694,7 +2641,7 @@
   "split": "2/2",
   "arrow": "",
   "fills": [],
-  "id": 61
+  "id": 88
  },
  {
   "a": "0x60a92c8620846d81f5ea17b0564e0d4b7c545a71",
@@ -1711,14 +2658,14 @@
   "usd": 107.08,
   "shares": 730.9,
   "ts": 1795979177,
-  "held": 3603.93,
-  "heldUsd": 756.82,
-  "peak": 5334.1,
+  "held": 11721.91,
+  "heldUsd": 2754.65,
+  "peak": 11721.91,
   "chip": "Against",
-  "split": "3/5",
+  "split": "4/6",
   "arrow": "\u2191",
   "fills": [],
-  "id": 62
+  "id": 89
  },
  {
   "a": "0x5a218c7ad04135830a45c41aaed7294df7809318",
@@ -1742,7 +2689,7 @@
   "split": "2/2",
   "arrow": "",
   "fills": [],
-  "id": 63
+  "id": 90
  },
  {
   "a": "0xd44e974a3edb232aa4aedbdcc59792b76a5f67e2",
@@ -1785,7 +2732,7 @@
     "price": 0.59
    }
   ],
-  "id": 64
+  "id": 91
  },
  {
   "a": "0xa8c63f775ddbbe66b56614191747def3021444e8",
@@ -1803,10 +2750,10 @@
   "shares": 755.86,
   "ts": 1795979102,
   "held": 229.94,
-  "heldUsd": 181.65,
+  "heldUsd": 175.9,
   "peak": 2971.5,
   "chip": "Against",
-  "split": "3/5",
+  "split": "4/6",
   "arrow": "\u2191",
   "fills": [
    {
@@ -1834,7 +2781,7 @@
     "price": 0.9
    }
   ],
-  "id": 65
+  "id": 92
  },
  {
   "a": "0x40cfb29411d29f4fa0908f2a121297042cccd21d",
@@ -1852,13 +2799,13 @@
   "shares": 99.09,
   "ts": 1795979096,
   "held": 99.09,
-  "heldUsd": 21.31,
+  "heldUsd": 23.29,
   "peak": 3797.05,
   "chip": "With",
-  "split": "5/7",
+  "split": "6/8",
   "arrow": "\u2191",
   "fills": [],
-  "id": 66
+  "id": 93
  },
  {
   "a": "0x0787a58e205a70320db638113fe8da18c8800ca3",
@@ -1876,10 +2823,10 @@
   "shares": 350.0,
   "ts": 1795979087,
   "held": 350.0,
-  "heldUsd": 75.25,
+  "heldUsd": 82.25,
   "peak": 350.0,
   "chip": "With",
-  "split": "5/7",
+  "split": "6/8",
   "arrow": "\u2191",
   "fills": [
    {
@@ -1895,7 +2842,7 @@
     "price": 0.11
    }
   ],
-  "id": 67
+  "id": 94
  },
  {
   "a": "0x5a218c7ad04135830a45c41aaed7294df7809318",
@@ -1913,13 +2860,13 @@
   "shares": 20.05,
   "ts": 1795979059,
   "held": 20.12,
-  "heldUsd": 19.84,
+  "heldUsd": 20.0,
   "peak": 20.12,
   "chip": "First",
   "split": "",
   "arrow": "",
   "fills": [],
-  "id": 68
+  "id": 95
  },
  {
   "a": "0x5a218c7ad04135830a45c41aaed7294df7809318",
@@ -1943,7 +2890,7 @@
   "split": "",
   "arrow": "",
   "fills": [],
-  "id": 69
+  "id": 96
  },
  {
   "a": "0x5a218c7ad04135830a45c41aaed7294df7809318",
@@ -1961,7 +2908,7 @@
   "shares": 1029.93,
   "ts": 1795979039,
   "held": 5.99,
-  "heldUsd": 5.17,
+  "heldUsd": 5.06,
   "peak": 2013.9,
   "chip": "With",
   "split": "7/7",
@@ -1980,7 +2927,7 @@
     "price": 0.899
    }
   ],
-  "id": 70
+  "id": 97
  },
  {
   "a": "0x5a218c7ad04135830a45c41aaed7294df7809318",
@@ -2017,7 +2964,7 @@
     "price": 0.1
    }
   ],
-  "id": 71
+  "id": 98
  },
  {
   "a": "0x5a218c7ad04135830a45c41aaed7294df7809318",
@@ -2041,7 +2988,7 @@
   "split": "1/1",
   "arrow": "\u2191",
   "fills": [],
-  "id": 72
+  "id": 99
  },
  {
   "a": "0xf1f9a438f2697381b4ac8eb283d6f4dd772d1245",
@@ -2058,14 +3005,14 @@
   "usd": 300.0,
   "shares": 3000.0,
   "ts": 1795979032,
-  "held": 4164.59,
-  "heldUsd": 895.39,
-  "peak": 4164.59,
+  "held": 4397.32,
+  "heldUsd": 1033.37,
+  "peak": 4397.32,
   "chip": "With",
-  "split": "5/7",
+  "split": "6/8",
   "arrow": "\u2191",
   "fills": [],
-  "id": 73
+  "id": 100
  },
  {
   "a": "0x60a92c8620846d81f5ea17b0564e0d4b7c545a71",
@@ -2102,7 +3049,7 @@
     "price": 0.9021
    }
   ],
-  "id": 74
+  "id": 101
  },
  {
   "a": "0xa8c63f775ddbbe66b56614191747def3021444e8",
@@ -2123,10 +3070,10 @@
   "heldUsd": 0.0,
   "peak": 1999.98,
   "chip": "With",
-  "split": "5/7",
+  "split": "6/8",
   "arrow": "\u2191",
   "fills": [],
-  "id": 75
+  "id": 102
  },
  {
   "a": "0x5a218c7ad04135830a45c41aaed7294df7809318",
@@ -2144,13 +3091,13 @@
   "shares": 13.74,
   "ts": 1795978867,
   "held": 13.74,
-  "heldUsd": 11.48,
+  "heldUsd": 11.0,
   "peak": 13.74,
   "chip": "Exited",
   "split": "",
   "arrow": "\u2193",
   "fills": [],
-  "id": 76
+  "id": 103
  },
  {
   "a": "0x5a218c7ad04135830a45c41aaed7294df7809318",
@@ -2168,10 +3115,10 @@
   "shares": 1010.0,
   "ts": 1795978864,
   "held": 5.67,
-  "heldUsd": 1.22,
+  "heldUsd": 1.33,
   "peak": 2848.99,
   "chip": "With",
-  "split": "5/7",
+  "split": "6/8",
   "arrow": "\u2191",
   "fills": [
    {
@@ -2187,7 +3134,7 @@
     "price": 0.13
    }
   ],
-  "id": 77
+  "id": 104
  },
  {
   "a": "0x1f0a343513aa6060488fabe96960e6d1e177f7aa",
@@ -2211,7 +3158,7 @@
   "split": "",
   "arrow": "\u2193",
   "fills": [],
-  "id": 78
+  "id": 105
  },
  {
   "a": "0x5a218c7ad04135830a45c41aaed7294df7809318",
@@ -2232,10 +3179,10 @@
   "heldUsd": 0.0,
   "peak": 2850.06,
   "chip": "With",
-  "split": "3/5",
+  "split": "4/6",
   "arrow": "\u2191",
   "fills": [],
-  "id": 79
+  "id": 106
  },
  {
   "a": "0x63d43bbb87f85af03b8f2f9e2fad7b54334fa2f1",
@@ -2252,8 +3199,8 @@
   "usd": 820.92,
   "shares": 835.12,
   "ts": 1795978846,
-  "held": 51076.45,
-  "heldUsd": 50182.61,
+  "held": 51042.7,
+  "heldUsd": 50123.94,
   "peak": 55068.57,
   "chip": "Against",
   "split": "10/12",
@@ -2272,7 +3219,7 @@
     "price": 0.983
    }
   ],
-  "id": 80
+  "id": 107
  },
  {
   "a": "0x1ee9a5fc09665909c0cce297c581703bfbb9197f",
@@ -2290,13 +3237,13 @@
   "shares": 110.0,
   "ts": 1795978805,
   "held": 5449.49,
-  "heldUsd": 4441.34,
+  "heldUsd": 4141.61,
   "peak": 5449.49,
   "chip": "First",
   "split": "",
   "arrow": "",
   "fills": [],
-  "id": 81
+  "id": 108
  },
  {
   "a": "0x60a92c8620846d81f5ea17b0564e0d4b7c545a71",
@@ -2313,11 +3260,11 @@
   "usd": 50.28,
   "shares": 201.14,
   "ts": 1795978784,
-  "held": 752.01,
-  "heldUsd": 161.68,
-  "peak": 8792.08,
+  "held": 7968.11,
+  "heldUsd": 1872.51,
+  "peak": 8796.27,
   "chip": "Against",
-  "split": "5/7",
+  "split": "6/8",
   "arrow": "\u2191",
   "fills": [
    {
@@ -2333,7 +3280,7 @@
     "price": 0.25
    }
   ],
-  "id": 82
+  "id": 109
  },
  {
   "a": "0xa8c63f775ddbbe66b56614191747def3021444e8",
@@ -2376,7 +3323,7 @@
     "price": 0.91
    }
   ],
-  "id": 83
+  "id": 110
  },
  {
   "a": "0xf1f9a438f2697381b4ac8eb283d6f4dd772d1245",
@@ -2394,13 +3341,13 @@
   "shares": 3278.47,
   "ts": 1795978769,
   "held": 9358.0,
-  "heldUsd": 8085.31,
+  "heldUsd": 7916.87,
   "peak": 9358.0,
   "chip": "With",
   "split": "7/7",
   "arrow": "\u2191",
   "fills": [],
-  "id": 84
+  "id": 111
  },
  {
   "a": "0xd44e974a3edb232aa4aedbdcc59792b76a5f67e2",
@@ -2449,7 +3396,7 @@
     "price": 0.6
    }
   ],
-  "id": 85
+  "id": 112
  },
  {
   "a": "0x1f0a343513aa6060488fabe96960e6d1e177f7aa",
@@ -2466,14 +3413,14 @@
   "usd": 260.29,
   "shares": 265.06,
   "ts": 1795978748,
-  "held": 5006.65,
-  "heldUsd": 4919.03,
-  "peak": 5006.65,
+  "held": 6611.65,
+  "heldUsd": 6492.64,
+  "peak": 6611.65,
   "chip": "With",
   "split": "10/12",
   "arrow": "",
   "fills": [],
-  "id": 86
+  "id": 113
  },
  {
   "a": "0x5a218c7ad04135830a45c41aaed7294df7809318",
@@ -2491,7 +3438,7 @@
   "shares": 229.99,
   "ts": 1795978745,
   "held": 218.16,
-  "heldUsd": 4.58,
+  "heldUsd": 11.24,
   "peak": 449.99,
   "chip": "Against",
   "split": "1/2",
@@ -2522,7 +3469,7 @@
     "price": 0.38
    }
   ],
-  "id": 87
+  "id": 114
  },
  {
   "a": "0x5a218c7ad04135830a45c41aaed7294df7809318",
@@ -2565,7 +3512,7 @@
     "price": 0.61
    }
   ],
-  "id": 88
+  "id": 115
  },
  {
   "a": "0x8a4c788f043023b8b28a762216d037e9f148532b",
@@ -2583,13 +3530,13 @@
   "shares": 175.3,
   "ts": 1795978642,
   "held": 175.3,
-  "heldUsd": 102.55,
+  "heldUsd": 106.06,
   "peak": 175.3,
   "chip": "First",
   "split": "",
   "arrow": "\u2191",
   "fills": [],
-  "id": 89
+  "id": 116
  },
  {
   "a": "0xf1f9a438f2697381b4ac8eb283d6f4dd772d1245",
@@ -2607,7 +3554,7 @@
   "shares": 840.24,
   "ts": 1795978628,
   "held": 9358.0,
-  "heldUsd": 8085.31,
+  "heldUsd": 7916.87,
   "peak": 9358.0,
   "chip": "With",
   "split": "7/7",
@@ -2626,7 +3573,7 @@
     "price": 0.875
    }
   ],
-  "id": 90
+  "id": 117
  },
  {
   "a": "0x5a218c7ad04135830a45c41aaed7294df7809318",
@@ -2645,12 +3592,12 @@
   "ts": 1795978573,
   "held": 0.0,
   "heldUsd": 0.0,
-  "peak": 319.99,
+  "peak": 300.0,
   "chip": "Exited",
   "split": "",
   "arrow": "",
   "fills": [],
-  "id": 91
+  "id": 118
  },
  {
   "a": "0x5a218c7ad04135830a45c41aaed7294df7809318",
@@ -2668,8 +3615,8 @@
   "shares": 299.99,
   "ts": 1795978573,
   "held": 1.9,
-  "heldUsd": 0.05,
-  "peak": 319.99,
+  "heldUsd": 0.04,
+  "peak": 299.99,
   "chip": "First",
   "split": "",
   "arrow": "\u2191",
@@ -2687,871 +3634,6 @@
     "price": 0.05
    }
   ],
-  "id": 92
- },
- {
-  "a": "0x1f0a343513aa6060488fabe96960e6d1e177f7aa",
-  "n": "archaic",
-  "avatar": "https://polymarket-upload.s3.us-east-2.amazonaws.com/d_d_usepic_b134fd85-ac75-4474-b983-d5196b546338_1739983370667.webp",
-  "t": "Andrew Tate released from custody by December 31, 2026?",
-  "url": "https://polymarket.com/event/andrew-tate-released-from-custody-byptptpt-20260719023459650/andrew-tate-released-from-custody-by-december-31-2026-20260719025109264",
-  "img": "https://polymarket-upload.s3.us-east-2.amazonaws.com/andrew-tate-released-from-custody-byptptpt-20260719023459650-bCJ0v9VoNA-o.jpg",
-  "cid": "0x7ea1e76e67652187bc6c484f832840a92ca3af5f36b5d86b2f78db66b28d972a",
-  "slug": "andrew-tate-released-from-custody-by-december-31-2026-20260719025109264",
-  "side": "BUY",
-  "out": "No",
-  "price": 0.941,
-  "usd": 51.68,
-  "shares": 54.92,
-  "ts": 1795978516,
-  "held": 260.95,
-  "heldUsd": 249.34,
-  "peak": 260.95,
-  "chip": "Against",
-  "split": "1/2",
-  "arrow": "",
-  "fills": [],
-  "id": 93
- },
- {
-  "a": "0x401ee31e9ebf9ab9f6315cd95faca5f950436fc9",
-  "n": "Lolakis",
-  "avatar": "https://polymarket-upload.s3.us-east-2.amazonaws.com/profile-image-4635510-1e9cb6ca-f3b8-4d22-b821-f3f350790ef4.png",
-  "t": "Will the average Ornn B300 rental price in March 2027 be above $9.00?",
-  "url": "https://polymarket.com/event/b300-average-rental-price-in-march-2027/b300-average-rental-price-in-march-2027-above-9pt00",
-  "img": "https://polymarket-upload.s3.us-east-2.amazonaws.com/b300-499ae9df4e.jpg",
-  "cid": "0xad3760aebb9ebde292cfc0682f0932fb41ff2d1c2c83cebd9b483c61cfd9701e",
-  "slug": "b300-average-rental-price-in-march-2027-above-9pt00",
-  "side": "SELL",
-  "out": "Yes",
-  "price": 0.82,
-  "usd": 4.3,
-  "shares": 5.25,
-  "ts": 1795978511,
-  "held": 649.76,
-  "heldUsd": 529.55,
-  "peak": 15190.76,
-  "chip": "Against",
-  "split": "1/2",
-  "arrow": "\u2193",
-  "fills": [],
-  "id": 94
- },
- {
-  "a": "0x0787a58e205a70320db638113fe8da18c8800ca3",
-  "n": "melonmanm",
-  "avatar": "",
-  "t": "Will the average Ornn B300 rental price in March 2027 be above $9.00?",
-  "url": "https://polymarket.com/event/b300-average-rental-price-in-march-2027/b300-average-rental-price-in-march-2027-above-9pt00",
-  "img": "https://polymarket-upload.s3.us-east-2.amazonaws.com/b300-499ae9df4e.jpg",
-  "cid": "0xad3760aebb9ebde292cfc0682f0932fb41ff2d1c2c83cebd9b483c61cfd9701e",
-  "slug": "b300-average-rental-price-in-march-2027-above-9pt00",
-  "side": "BUY",
-  "out": "No",
-  "price": 0.19,
-  "usd": 95.0,
-  "shares": 500.0,
-  "ts": 1795978510,
-  "held": 500.0,
-  "heldUsd": 92.5,
-  "peak": 500.0,
-  "chip": "Against",
-  "split": "1/2",
-  "arrow": "\u2193",
-  "fills": [],
-  "id": 95
- },
- {
-  "a": "0x1f0a343513aa6060488fabe96960e6d1e177f7aa",
-  "n": "archaic",
-  "avatar": "https://polymarket-upload.s3.us-east-2.amazonaws.com/d_d_usepic_b134fd85-ac75-4474-b983-d5196b546338_1739983370667.webp",
-  "t": "Will Santiago Abascal be the next Prime Minister of Spain?",
-  "url": "https://polymarket.com/event/next-prime-minister-of-spain-20260625005215443/will-santiago-abascal-be-the-next-prime-minister-of-spain-20260625005710104",
-  "img": "https://polymarket-upload.s3.us-east-2.amazonaws.com/spain-pm-fade3-santiago-abascal-0c816faa17.jpg",
-  "cid": "0xeab5e759a35d841c311bd90ca8c3e58d960927ef2af53143e49e8293e8b5258d",
-  "slug": "will-santiago-abascal-be-the-next-prime-minister-of-spain-20260625005710104",
-  "side": "BUY",
-  "out": "No",
-  "price": 0.996,
-  "usd": 96.55,
-  "shares": 96.94,
-  "ts": 1795978460,
-  "held": 503.84,
-  "heldUsd": 503.59,
-  "peak": 1998.0,
-  "chip": "First",
-  "split": "",
-  "arrow": "\u2191",
-  "fills": [],
-  "id": 96
- },
- {
-  "a": "0xa8c63f775ddbbe66b56614191747def3021444e8",
-  "n": "Tenebrus7",
-  "avatar": "https://polymarket-upload.s3.us-east-2.amazonaws.com/profile-image-561226-af4d2e36-9a46-4216-8305-ab6d8c97d1ce.png",
-  "t": "Will Pete Hegseth leave the Trump administration before 2027?",
-  "url": "https://polymarket.com/event/who-will-leave-trump-administration-before-2027/will-pete-hegseth-leave-the-trump-administration-before-2027",
-  "img": "https://polymarket-upload.s3.us-east-2.amazonaws.com/who-will-leave-trump-administration-in-2025-I6Rk9u0UMDav.jpg",
-  "cid": "0xeae757a623cf6a8e4d63ab5ebca6739519f87f3506accbfdd75ae514a72bf461",
-  "slug": "will-pete-hegseth-leave-the-trump-administration-before-2027",
-  "side": "BUY",
-  "out": "No",
-  "price": 0.91,
-  "usd": 90.99,
-  "shares": 99.99,
-  "ts": 1795978432,
-  "held": 881.67,
-  "heldUsd": 811.13,
-  "peak": 881.67,
-  "chip": "With",
-  "split": "9/9",
-  "arrow": "\u2191",
-  "fills": [],
-  "id": 97
- },
- {
-  "a": "0xf1f9a438f2697381b4ac8eb283d6f4dd772d1245",
-  "n": "tunatyler",
-  "avatar": "https://polymarket-upload.s3.us-east-2.amazonaws.com/profile-image-566685-689e8606-e3cf-4fb0-b4b1-d55fa3c39874.jpg",
-  "t": "Will Pedro S\u00e1nchez be the next Prime Minister of Spain?",
-  "url": "https://polymarket.com/event/next-prime-minister-of-spain-20260625005215443/will-pedro-sanchez-be-the-next-prime-minister-of-spain-20260625005710096",
-  "img": "https://polymarket-upload.s3.us-east-2.amazonaws.com/spain-pm-fade3-pedro-sanchez-b30c281cfa.jpg",
-  "cid": "0x91e20860241f7c90fcff5ec348a68f953bd66a02d5662ac26cab32ac1f904be6",
-  "slug": "will-pedro-sanchez-be-the-next-prime-minister-of-spain-20260625005710096",
-  "side": "BUY",
-  "out": "No",
-  "price": 0.875,
-  "usd": 771.12,
-  "shares": 881.28,
-  "ts": 1795978432,
-  "held": 9358.0,
-  "heldUsd": 8085.31,
-  "peak": 9358.0,
-  "chip": "With",
-  "split": "7/7",
-  "arrow": "\u2191",
-  "fills": [
-   {
-    "ts": 1795978310,
-    "usd": 104.83,
-    "shares": 119.81,
-    "price": 0.875
-   },
-   {
-    "ts": 1795978313,
-    "usd": 45.34,
-    "shares": 51.82,
-    "price": 0.875
-   },
-   {
-    "ts": 1795978432,
-    "usd": 620.94,
-    "shares": 709.65,
-    "price": 0.875
-   }
-  ],
-  "id": 98
- },
- {
-  "a": "0xa8c63f775ddbbe66b56614191747def3021444e8",
-  "n": "Tenebrus7",
-  "avatar": "https://polymarket-upload.s3.us-east-2.amazonaws.com/profile-image-561226-af4d2e36-9a46-4216-8305-ab6d8c97d1ce.png",
-  "t": "Will PP win the most seats in the 2026 Spanish general election?",
-  "url": "https://polymarket.com/event/spain-general-election-winner/will-pp-win-the-most-seats-in-the-2026-spanish-general-election",
-  "img": "https://polymarket-upload.s3.us-east-2.amazonaws.com/es26-pp-d0f8023be4.jpg",
-  "cid": "0x162e356bfab7ad18fe4e3029d5811d9a95fce95d93858b42924a3b9ffbcf1a93",
-  "slug": "will-pp-win-the-most-seats-in-the-2026-spanish-general-election",
-  "side": "SELL",
-  "out": "Yes",
-  "price": 0.77,
-  "usd": 16.95,
-  "shares": 22.01,
-  "ts": 1795978424,
-  "held": 0.0,
-  "heldUsd": 0.0,
-  "peak": 1999.98,
-  "chip": "With",
-  "split": "5/7",
-  "arrow": "\u2191",
-  "fills": [
-   {
-    "ts": 1795978354,
-    "usd": 1.5,
-    "shares": 1.95,
-    "price": 0.77
-   },
-   {
-    "ts": 1795978424,
-    "usd": 15.45,
-    "shares": 20.06,
-    "price": 0.77
-   }
-  ],
-  "id": 99
- },
- {
-  "a": "0x5a218c7ad04135830a45c41aaed7294df7809318",
-  "n": "balthazar",
-  "avatar": "https://polymarket-upload.s3.us-east-2.amazonaws.com/profile-image-1873784-90701920-ed3d-4d2c-bfee-9129b7f735a0.gif",
-  "t": "Will Vox win 61-65 seats in the 2026 Spanish general election?",
-  "url": "https://polymarket.com/event/spain-general-election-vox-of-seats/will-vox-win-61-65-seats-in-the-2026-spanish-general-election",
-  "img": "https://polymarket-upload.s3.us-east-2.amazonaws.com/es26-vox-d8444e6bfa.jpg",
-  "cid": "0xa086abbd96bd25878499190fbed1f502712862fa37eea3f0920699b992c0a55a",
-  "slug": "will-vox-win-61-65-seats-in-the-2026-spanish-general-election",
-  "side": "BUY",
-  "out": "No",
-  "price": 0.8177,
-  "usd": 32.71,
-  "shares": 40.0,
-  "ts": 1795978364,
-  "held": 1.43,
-  "heldUsd": 1.31,
-  "peak": 40.0,
-  "chip": "First",
-  "split": "",
-  "arrow": "\u2191",
-  "fills": [],
-  "id": 100
- },
- {
-  "a": "0x5a218c7ad04135830a45c41aaed7294df7809318",
-  "n": "balthazar",
-  "avatar": "https://polymarket-upload.s3.us-east-2.amazonaws.com/profile-image-1873784-90701920-ed3d-4d2c-bfee-9129b7f735a0.gif",
-  "t": "Will Vox win fewer than 56 seats in the 2026 Spanish general election?",
-  "url": "https://polymarket.com/event/spain-general-election-vox-of-seats/will-vox-win-fewer-than-56-seats-in-the-2026-spanish-general-election",
-  "img": "https://polymarket-upload.s3.us-east-2.amazonaws.com/es26-vox-d8444e6bfa.jpg",
-  "cid": "0xf50c799db46b404fbbc3f80447f58118046a16352e9f4f878f3189c9f146ab4d",
-  "slug": "will-vox-win-fewer-than-56-seats-in-the-2026-spanish-general-election",
-  "side": "BUY",
-  "out": "No",
-  "price": 0.3015,
-  "usd": 12.06,
-  "shares": 40.0,
-  "ts": 1795978364,
-  "held": 1.45,
-  "heldUsd": 0.37,
-  "peak": 40.0,
-  "chip": "With",
-  "split": "2/3",
-  "arrow": "\u2191",
-  "fills": [
-   {
-    "ts": 1795978364,
-    "usd": 5.8,
-    "shares": 20.0,
-    "price": 0.29
-   },
-   {
-    "ts": 1795978364,
-    "usd": 6.26,
-    "shares": 20.0,
-    "price": 0.313
-   }
-  ],
-  "id": 101
- },
- {
-  "a": "0x5a218c7ad04135830a45c41aaed7294df7809318",
-  "n": "balthazar",
-  "avatar": "https://polymarket-upload.s3.us-east-2.amazonaws.com/profile-image-1873784-90701920-ed3d-4d2c-bfee-9129b7f735a0.gif",
-  "t": "Will Vox win 71-75 seats in the 2026 Spanish general election?",
-  "url": "https://polymarket.com/event/spain-general-election-vox-of-seats/will-vox-win-71-75-seats-in-the-2026-spanish-general-election",
-  "img": "https://polymarket-upload.s3.us-east-2.amazonaws.com/es26-vox-d8444e6bfa.jpg",
-  "cid": "0xfc182a1a013dff7fa01922b71c92a3507d1c929322ddf9eef9ff9cb07ff3299a",
-  "slug": "will-vox-win-71-75-seats-in-the-2026-spanish-general-election",
-  "side": "BUY",
-  "out": "No",
-  "price": 0.9618,
-  "usd": 38.45,
-  "shares": 39.97,
-  "ts": 1795978364,
-  "held": 1.41,
-  "heldUsd": 1.38,
-  "peak": 39.97,
-  "chip": "Exited",
-  "split": "",
-  "arrow": "\u2193",
-  "fills": [],
-  "id": 102
- },
- {
-  "a": "0x401ee31e9ebf9ab9f6315cd95faca5f950436fc9",
-  "n": "Lolakis",
-  "avatar": "https://polymarket-upload.s3.us-east-2.amazonaws.com/profile-image-4635510-1e9cb6ca-f3b8-4d22-b821-f3f350790ef4.png",
-  "t": "Will the average Ornn B300 rental price in March 2027 be above $9.00?",
-  "url": "https://polymarket.com/event/b300-average-rental-price-in-march-2027/b300-average-rental-price-in-march-2027-above-9pt00",
-  "img": "https://polymarket-upload.s3.us-east-2.amazonaws.com/b300-499ae9df4e.jpg",
-  "cid": "0xad3760aebb9ebde292cfc0682f0932fb41ff2d1c2c83cebd9b483c61cfd9701e",
-  "slug": "b300-average-rental-price-in-march-2027-above-9pt00",
-  "side": "SELL",
-  "out": "Yes",
-  "price": 0.82,
-  "usd": 3670.89,
-  "shares": 4476.69,
-  "ts": 1795978343,
-  "held": 649.76,
-  "heldUsd": 529.55,
-  "peak": 15190.76,
-  "chip": "Against",
-  "split": "1/2",
-  "arrow": "\u2193",
-  "fills": [
-   {
-    "ts": 1795978342,
-    "usd": 39.19,
-    "shares": 47.79,
-    "price": 0.82
-   },
-   {
-    "ts": 1795978342,
-    "usd": 3413.22,
-    "shares": 4162.46,
-    "price": 0.82
-   },
-   {
-    "ts": 1795978342,
-    "usd": 164.0,
-    "shares": 200.0,
-    "price": 0.82
-   },
-   {
-    "ts": 1795978343,
-    "usd": 54.48,
-    "shares": 66.44,
-    "price": 0.82
-   }
-  ],
-  "id": 103
- },
- {
-  "a": "0x60a92c8620846d81f5ea17b0564e0d4b7c545a71",
-  "n": "paddaa",
-  "avatar": "https://polymarket-upload.s3.us-east-2.amazonaws.com/profile-image-3154451-d1120fcc-6e76-4148-b6a3-3622eebeee2e.jpeg",
-  "t": "Will the average Ornn B300 rental price in March 2027 be above $9.00?",
-  "url": "https://polymarket.com/event/b300-average-rental-price-in-march-2027/b300-average-rental-price-in-march-2027-above-9pt00",
-  "img": "https://polymarket-upload.s3.us-east-2.amazonaws.com/b300-499ae9df4e.jpg",
-  "cid": "0xad3760aebb9ebde292cfc0682f0932fb41ff2d1c2c83cebd9b483c61cfd9701e",
-  "slug": "b300-average-rental-price-in-march-2027-above-9pt00",
-  "side": "SELL",
-  "out": "No",
-  "price": 0.18,
-  "usd": 892.12,
-  "shares": 4956.2,
-  "ts": 1795978342,
-  "held": 0.0,
-  "heldUsd": 0.0,
-  "peak": 4956.2,
-  "chip": "With",
-  "split": "1/2",
-  "arrow": "\u2193",
-  "fills": [],
-  "id": 104
- },
- {
-  "a": "0x5a218c7ad04135830a45c41aaed7294df7809318",
-  "n": "balthazar",
-  "avatar": "https://polymarket-upload.s3.us-east-2.amazonaws.com/profile-image-1873784-90701920-ed3d-4d2c-bfee-9129b7f735a0.gif",
-  "t": "Will PP win the Ceuta seat in the 2026 Spanish general election?",
-  "url": "https://polymarket.com/event/spain-general-election-ceuta-winner/will-pp-win-the-ceuta-seat-in-the-2026-spanish-general-election",
-  "img": "https://polymarket-upload.s3.us-east-2.amazonaws.com/es26-pp-d0f8023be4.jpg",
-  "cid": "0x0b2af95dd6050edc1f61c345a95fd11191caee02a4c5bfb4099f2a10de870215",
-  "slug": "will-pp-win-the-ceuta-seat-in-the-2026-spanish-general-election",
-  "side": "BUY",
-  "out": "No",
-  "price": 0.19,
-  "usd": 178.6,
-  "shares": 940.0,
-  "ts": 1795978319,
-  "held": 237.83,
-  "heldUsd": 65.4,
-  "peak": 990.0,
-  "chip": "With",
-  "split": "2/3",
-  "arrow": "\u2191",
-  "fills": [],
-  "id": 105
- },
- {
-  "a": "0x5a218c7ad04135830a45c41aaed7294df7809318",
-  "n": "balthazar",
-  "avatar": "https://polymarket-upload.s3.us-east-2.amazonaws.com/profile-image-1873784-90701920-ed3d-4d2c-bfee-9129b7f735a0.gif",
-  "t": "Will Vox win the Ceuta seat in the 2026 Spanish general election?",
-  "url": "https://polymarket.com/event/spain-general-election-ceuta-winner/will-vox-win-the-ceuta-seat-in-the-2026-spanish-general-election",
-  "img": "https://polymarket-upload.s3.us-east-2.amazonaws.com/es26-vox-d8444e6bfa.jpg",
-  "cid": "0x314de4dba8b35d410a8c5403af084a395639cc54d75a5e2ae9d48666cd52cf42",
-  "slug": "will-vox-win-the-ceuta-seat-in-the-2026-spanish-general-election",
-  "side": "BUY",
-  "out": "No",
-  "price": 0.8069,
-  "usd": 758.49,
-  "shares": 940.0,
-  "ts": 1795978319,
-  "held": 245.91,
-  "heldUsd": 179.51,
-  "peak": 990.0,
-  "chip": "Against",
-  "split": "3/4",
-  "arrow": "\u2193",
-  "fills": [],
-  "id": 106
- },
- {
-  "a": "0x5a218c7ad04135830a45c41aaed7294df7809318",
-  "n": "balthazar",
-  "avatar": "https://polymarket-upload.s3.us-east-2.amazonaws.com/profile-image-1873784-90701920-ed3d-4d2c-bfee-9129b7f735a0.gif",
-  "t": "Will PSOE win the Ceuta seat in the 2026 Spanish general election?",
-  "url": "https://polymarket.com/event/spain-general-election-ceuta-winner/will-psoe-win-the-ceuta-seat-in-the-2026-spanish-general-election",
-  "img": "https://polymarket-upload.s3.us-east-2.amazonaws.com/es26-psoe-99bb5820c4.jpg",
-  "cid": "0xdc6ae7d1bb8811ba8b56cbc4cf7fd84c8570c179091c0da94625746c35b18bc1",
-  "slug": "will-psoe-win-the-ceuta-seat-in-the-2026-spanish-general-election",
-  "side": "BUY",
-  "out": "No",
-  "price": 0.9943,
-  "usd": 934.67,
-  "shares": 940.0,
-  "ts": 1795978319,
-  "held": 230.88,
-  "heldUsd": 225.69,
-  "peak": 940.0,
-  "chip": "Against",
-  "split": "1/1",
-  "arrow": "\u2193",
-  "fills": [],
-  "id": 107
- },
- {
-  "a": "0xa8c63f775ddbbe66b56614191747def3021444e8",
-  "n": "Tenebrus7",
-  "avatar": "https://polymarket-upload.s3.us-east-2.amazonaws.com/profile-image-561226-af4d2e36-9a46-4216-8305-ab6d8c97d1ce.png",
-  "t": "Will PSOE win the most seats in the 2026 Spanish general election?",
-  "url": "https://polymarket.com/event/spain-general-election-winner/will-psoe-win-the-most-seats-in-the-2026-spanish-general-election",
-  "img": "https://polymarket-upload.s3.us-east-2.amazonaws.com/es26-psoe-99bb5820c4.jpg",
-  "cid": "0x989e60030a12b3b8c3014ca744df34fce5bc014a803f5a0c717557e11a0a04b8",
-  "slug": "will-psoe-win-the-most-seats-in-the-2026-spanish-general-election",
-  "side": "SELL",
-  "out": "No",
-  "price": 0.77,
-  "usd": 204.23,
-  "shares": 265.24,
-  "ts": 1795978319,
-  "held": 229.94,
-  "heldUsd": 181.65,
-  "peak": 2971.5,
-  "chip": "Against",
-  "split": "3/5",
-  "arrow": "\u2191",
-  "fills": [],
-  "id": 108
- },
- {
-  "a": "0xc8b9a30184244d427169cf62485dde6041b2b836",
-  "n": "SnowLover7",
-  "avatar": "",
-  "t": "Will PP win the Ceuta seat in the 2026 Spanish general election?",
-  "url": "https://polymarket.com/event/spain-general-election-ceuta-winner/will-pp-win-the-ceuta-seat-in-the-2026-spanish-general-election",
-  "img": "https://polymarket-upload.s3.us-east-2.amazonaws.com/es26-pp-d0f8023be4.jpg",
-  "cid": "0x0b2af95dd6050edc1f61c345a95fd11191caee02a4c5bfb4099f2a10de870215",
-  "slug": "will-pp-win-the-ceuta-seat-in-the-2026-spanish-general-election",
-  "side": "BUY",
-  "out": "No",
-  "price": 0.2,
-  "usd": 717.17,
-  "shares": 3585.87,
-  "ts": 1795978319,
-  "held": 7008.5,
-  "heldUsd": 1927.34,
-  "peak": 7008.5,
-  "chip": "With",
-  "split": "2/3",
-  "arrow": "\u2191",
-  "fills": [],
-  "id": 109
- },
- {
-  "a": "0xc8b9a30184244d427169cf62485dde6041b2b836",
-  "n": "SnowLover7",
-  "avatar": "",
-  "t": "Will Vox win the Ceuta seat in the 2026 Spanish general election?",
-  "url": "https://polymarket.com/event/spain-general-election-ceuta-winner/will-vox-win-the-ceuta-seat-in-the-2026-spanish-general-election",
-  "img": "https://polymarket-upload.s3.us-east-2.amazonaws.com/es26-vox-d8444e6bfa.jpg",
-  "cid": "0x314de4dba8b35d410a8c5403af084a395639cc54d75a5e2ae9d48666cd52cf42",
-  "slug": "will-vox-win-the-ceuta-seat-in-the-2026-spanish-general-election",
-  "side": "BUY",
-  "out": "Yes",
-  "price": 0.1999,
-  "usd": 376.29,
-  "shares": 1882.17,
-  "ts": 1795978319,
-  "held": 3514.81,
-  "heldUsd": 949.0,
-  "peak": 3514.81,
-  "chip": "With",
-  "split": "3/4",
-  "arrow": "\u2193",
-  "fills": [
-   {
-    "ts": 1795978318,
-    "usd": 54.6,
-    "shares": 273.0,
-    "price": 0.2
-   },
-   {
-    "ts": 1795978318,
-    "usd": 23.0,
-    "shares": 115.0,
-    "price": 0.2
-   },
-   {
-    "ts": 1795978318,
-    "usd": 17.0,
-    "shares": 85.0,
-    "price": 0.2
-   },
-   {
-    "ts": 1795978319,
-    "usd": 1.21,
-    "shares": 6.39,
-    "price": 0.19
-   },
-   {
-    "ts": 1795978319,
-    "usd": 1.6,
-    "shares": 8.43,
-    "price": 0.19
-   },
-   {
-    "ts": 1795978319,
-    "usd": 110.01,
-    "shares": 550.07,
-    "price": 0.2
-   },
-   {
-    "ts": 1795978319,
-    "usd": 168.86,
-    "shares": 844.29,
-    "price": 0.2
-   }
-  ],
-  "id": 110
- },
- {
-  "a": "0x0787a58e205a70320db638113fe8da18c8800ca3",
-  "n": "melonmanm",
-  "avatar": "",
-  "t": "Will the average Ornn B200 rental price in February 2027 be above $8.00?",
-  "url": "https://polymarket.com/event/b200-average-rental-price-in-february-2027/b200-average-rental-price-in-february-2027-above-8pt00",
-  "img": "https://polymarket-upload.s3.us-east-2.amazonaws.com/B200-d60f23acf1.jpg",
-  "cid": "0x1489563136830118020c72b7673785937a08f28ffc850dc1b71440c78bbf6e6c",
-  "slug": "b200-average-rental-price-in-february-2027-above-8pt00",
-  "side": "BUY",
-  "out": "Yes",
-  "price": 0.71,
-  "usd": 491.62,
-  "shares": 692.42,
-  "ts": 1795978309,
-  "held": 692.42,
-  "heldUsd": 495.08,
-  "peak": 692.42,
-  "chip": "With",
-  "split": "2/2",
-  "arrow": "",
-  "fills": [],
-  "id": 111
- },
- {
-  "a": "0xf1f9a438f2697381b4ac8eb283d6f4dd772d1245",
-  "n": "tunatyler",
-  "avatar": "https://polymarket-upload.s3.us-east-2.amazonaws.com/profile-image-566685-689e8606-e3cf-4fb0-b4b1-d55fa3c39874.jpg",
-  "t": "Will PSOE win the most seats in Santa Cruz de Tenerife in the 2026 Spanish general election?",
-  "url": "https://polymarket.com/event/spain-general-election-santa-cruz-de-tenerife-winner/will-psoe-win-the-most-seats-in-santa-cruz-de-tenerife-in-the-2026-spanish-general-election",
-  "img": "https://polymarket-upload.s3.us-east-2.amazonaws.com/es26-psoe-99bb5820c4.jpg",
-  "cid": "0xcad30fcc10966c30da49f3a5187da03a020464627f78da1c14646f1b869354e3",
-  "slug": "will-psoe-win-the-most-seats-in-santa-cruz-de-tenerife-in-the-2026-spanish-general-election",
-  "side": "BUY",
-  "out": "Yes",
-  "price": 0.63,
-  "usd": 30.87,
-  "shares": 49.0,
-  "ts": 1795978301,
-  "held": 2549.0,
-  "heldUsd": 1707.83,
-  "peak": 2549.0,
-  "chip": "With",
-  "split": "2/3",
-  "arrow": "\u2191",
-  "fills": [],
-  "id": 112
- },
- {
-  "a": "0x9d84ce0306f8551e02efef1680475fc0f1dc1344",
-  "n": "ImJustKen",
-  "avatar": "https://polymarket-upload.s3.us-east-2.amazonaws.com/profile-image-82662-8ddbc8e8-0500-44b7-bb13-c0b32a40a45d.jpg",
-  "t": "Will the Fed increase interest rates by 50+ bps after the December 2026 meeting?",
-  "url": "https://polymarket.com/event/fed-decision-in-december-20260729232808632/will-the-fed-increase-interest-rates-by-50-bps-after-the-december-2026-meeting-20260729232808637",
-  "img": "https://polymarket-upload.s3.us-east-2.amazonaws.com/fed-decision-in-september-762-c4RyWuxRPo1L.jpg",
-  "cid": "0xa5f8a44504de30fa36fff2406b2b27b3d15476ed50448e4fc3ead4861d8a5e3e",
-  "slug": "will-the-fed-increase-interest-rates-by-50-bps-after-the-december-2026-meeting-20260729232808637",
-  "side": "BUY",
-  "out": "Yes",
-  "price": 0.016,
-  "usd": 1.69,
-  "shares": 105.43,
-  "ts": 1795978235,
-  "held": 899945.05,
-  "heldUsd": 14849.09,
-  "peak": 899945.05,
-  "chip": "With",
-  "split": "6/8",
-  "arrow": "",
-  "fills": [],
-  "id": 113
- },
- {
-  "a": "0xa8c63f775ddbbe66b56614191747def3021444e8",
-  "n": "Tenebrus7",
-  "avatar": "https://polymarket-upload.s3.us-east-2.amazonaws.com/profile-image-561226-af4d2e36-9a46-4216-8305-ab6d8c97d1ce.png",
-  "t": "Will PP win the most seats in the 2026 Spanish general election?",
-  "url": "https://polymarket.com/event/spain-general-election-winner/will-pp-win-the-most-seats-in-the-2026-spanish-general-election",
-  "img": "https://polymarket-upload.s3.us-east-2.amazonaws.com/es26-pp-d0f8023be4.jpg",
-  "cid": "0x162e356bfab7ad18fe4e3029d5811d9a95fce95d93858b42924a3b9ffbcf1a93",
-  "slug": "will-pp-win-the-most-seats-in-the-2026-spanish-general-election",
-  "side": "SELL",
-  "out": "Yes",
-  "price": 0.77,
-  "usd": 50.0,
-  "shares": 64.94,
-  "ts": 1795978223,
-  "held": 0.0,
-  "heldUsd": 0.0,
-  "peak": 1999.98,
-  "chip": "With",
-  "split": "5/7",
-  "arrow": "\u2191",
-  "fills": [],
-  "id": 114
- },
- {
-  "a": "0x1f0a343513aa6060488fabe96960e6d1e177f7aa",
-  "n": "archaic",
-  "avatar": "https://polymarket-upload.s3.us-east-2.amazonaws.com/d_d_usepic_b134fd85-ac75-4474-b983-d5196b546338_1739983370667.webp",
-  "t": "Will Santiago Abascal be the next Prime Minister of Spain?",
-  "url": "https://polymarket.com/event/next-prime-minister-of-spain-20260625005215443/will-santiago-abascal-be-the-next-prime-minister-of-spain-20260625005710104",
-  "img": "https://polymarket-upload.s3.us-east-2.amazonaws.com/spain-pm-fade3-santiago-abascal-0c816faa17.jpg",
-  "cid": "0xeab5e759a35d841c311bd90ca8c3e58d960927ef2af53143e49e8293e8b5258d",
-  "slug": "will-santiago-abascal-be-the-next-prime-minister-of-spain-20260625005710104",
-  "side": "BUY",
-  "out": "No",
-  "price": 0.996,
-  "usd": 405.27,
-  "shares": 406.89,
-  "ts": 1795978169,
-  "held": 503.84,
-  "heldUsd": 503.59,
-  "peak": 1998.0,
-  "chip": "First",
-  "split": "",
-  "arrow": "\u2191",
-  "fills": [],
-  "id": 115
- },
- {
-  "a": "0x154794795d978c5890b3f69264311f0bd966d066",
-  "n": "PMTraderAdam",
-  "avatar": "https://polymarket-upload.s3.us-east-2.amazonaws.com/profile-image-518067-8aa46ee9-7915-478a-aaf6-d23efd3ac1e9.png",
-  "t": "Israel x Iran ceasefire continues through December 15?",
-  "url": "https://polymarket.com/event/israel-x-iran-ceasefire-continues-throughptptpt-20260716224448963/israel-x-iran-ceasefire-continues-through-december-15",
-  "img": "https://polymarket-upload.s3.us-east-2.amazonaws.com/israel-x-iran-ceasefire-continues-throughptptpt-20260716224448963-FEQHrNm5Q53X.jpg",
-  "cid": "0x3a0c86d7d9d3e4e82d533d2b1351b5d3e63577f8e1495e2804b9ae540135a556",
-  "slug": "israel-x-iran-ceasefire-continues-through-december-15",
-  "side": "SELL",
-  "out": "Yes",
-  "price": 0.91,
-  "usd": 385.69,
-  "shares": 423.84,
-  "ts": 1795978105,
-  "held": 876.16,
-  "heldUsd": 771.02,
-  "peak": 1299.99,
-  "chip": "Against",
-  "split": "3/6",
-  "arrow": "\u2193",
-  "fills": [],
-  "id": 116
- },
- {
-  "a": "0xa8c63f775ddbbe66b56614191747def3021444e8",
-  "n": "Tenebrus7",
-  "avatar": "https://polymarket-upload.s3.us-east-2.amazonaws.com/profile-image-561226-af4d2e36-9a46-4216-8305-ab6d8c97d1ce.png",
-  "t": "Will PP win the most seats in the 2026 Spanish general election?",
-  "url": "https://polymarket.com/event/spain-general-election-winner/will-pp-win-the-most-seats-in-the-2026-spanish-general-election",
-  "img": "https://polymarket-upload.s3.us-east-2.amazonaws.com/es26-pp-d0f8023be4.jpg",
-  "cid": "0x162e356bfab7ad18fe4e3029d5811d9a95fce95d93858b42924a3b9ffbcf1a93",
-  "slug": "will-pp-win-the-most-seats-in-the-2026-spanish-general-election",
-  "side": "SELL",
-  "out": "Yes",
-  "price": 0.77,
-  "usd": 344.77,
-  "shares": 447.75,
-  "ts": 1795978004,
-  "held": 0.0,
-  "heldUsd": 0.0,
-  "peak": 1999.98,
-  "chip": "With",
-  "split": "5/7",
-  "arrow": "\u2191",
-  "fills": [
-   {
-    "ts": 1795977847,
-    "usd": 4.3,
-    "shares": 5.58,
-    "price": 0.77
-   },
-   {
-    "ts": 1795977854,
-    "usd": 3.86,
-    "shares": 5.01,
-    "price": 0.77
-   },
-   {
-    "ts": 1795977860,
-    "usd": 3.86,
-    "shares": 5.01,
-    "price": 0.77
-   },
-   {
-    "ts": 1795977868,
-    "usd": 15.0,
-    "shares": 19.48,
-    "price": 0.77
-   },
-   {
-    "ts": 1795977871,
-    "usd": 1.48,
-    "shares": 1.92,
-    "price": 0.77
-   },
-   {
-    "ts": 1795977893,
-    "usd": 77.0,
-    "shares": 100.0,
-    "price": 0.77
-   },
-   {
-    "ts": 1795977910,
-    "usd": 56.98,
-    "shares": 74.0,
-    "price": 0.77
-   },
-   {
-    "ts": 1795977943,
-    "usd": 3.85,
-    "shares": 5.0,
-    "price": 0.77
-   },
-   {
-    "ts": 1795977944,
-    "usd": 3.92,
-    "shares": 5.09,
-    "price": 0.77
-   },
-   {
-    "ts": 1795977971,
-    "usd": 40.0,
-    "shares": 51.95,
-    "price": 0.77
-   },
-   {
-    "ts": 1795977997,
-    "usd": 2.0,
-    "shares": 2.6,
-    "price": 0.77
-   },
-   {
-    "ts": 1795978001,
-    "usd": 20.0,
-    "shares": 25.97,
-    "price": 0.77
-   },
-   {
-    "ts": 1795978004,
-    "usd": 112.52,
-    "shares": 146.13,
-    "price": 0.77
-   }
-  ],
-  "id": 117
- },
- {
-  "a": "0x3dca854f147d9b9ecc56d37800f36b347ce23c13",
-  "n": "Ryxon21",
-  "avatar": "https://polymarket-upload.s3.us-east-2.amazonaws.com/profile-image-3741982-fa6ae504-06b2-4a07-82e9-9d1726c7bd34.webp",
-  "t": "Will PP win the most seats in the 2026 Spanish general election?",
-  "url": "https://polymarket.com/event/spain-general-election-winner/will-pp-win-the-most-seats-in-the-2026-spanish-general-election",
-  "img": "https://polymarket-upload.s3.us-east-2.amazonaws.com/es26-pp-d0f8023be4.jpg",
-  "cid": "0x162e356bfab7ad18fe4e3029d5811d9a95fce95d93858b42924a3b9ffbcf1a93",
-  "slug": "will-pp-win-the-most-seats-in-the-2026-spanish-general-election",
-  "side": "BUY",
-  "out": "Yes",
-  "price": 0.75,
-  "usd": 424.25,
-  "shares": 565.67,
-  "ts": 1795977941,
-  "held": 565.67,
-  "heldUsd": 444.05,
-  "peak": 565.67,
-  "chip": "Against",
-  "split": "5/7",
-  "arrow": "\u2191",
-  "fills": [
-   {
-    "ts": 1795977844,
-    "usd": 343.79,
-    "shares": 458.39,
-    "price": 0.75
-   },
-   {
-    "ts": 1795977844,
-    "usd": 55.14,
-    "shares": 73.52,
-    "price": 0.75
-   },
-   {
-    "ts": 1795977859,
-    "usd": 3.75,
-    "shares": 5.0,
-    "price": 0.75
-   },
-   {
-    "ts": 1795977941,
-    "usd": 21.57,
-    "shares": 28.76,
-    "price": 0.75
-   }
-  ],
-  "id": 118
- },
- {
-  "a": "0x5a218c7ad04135830a45c41aaed7294df7809318",
-  "n": "balthazar",
-  "avatar": "https://polymarket-upload.s3.us-east-2.amazonaws.com/profile-image-1873784-90701920-ed3d-4d2c-bfee-9129b7f735a0.gif",
-  "t": "Will Vox win the most seats in the 2026 Spanish general election?",
-  "url": "https://polymarket.com/event/spain-general-election-winner/will-vox-win-the-most-seats-in-the-2026-spanish-general-election",
-  "img": "https://polymarket-upload.s3.us-east-2.amazonaws.com/es26-vox-d8444e6bfa.jpg",
-  "cid": "0x32efce5c16d89771617eb4e28a42db8845b7fceae965b18d64b72baf1775d2c4",
-  "slug": "will-vox-win-the-most-seats-in-the-2026-spanish-general-election",
-  "side": "SELL",
-  "out": "Yes",
-  "price": 0.005,
-  "usd": 1.98,
-  "shares": 396.0,
-  "ts": 1795977890,
-  "held": 3453.52,
-  "heldUsd": 1.73,
-  "peak": 4999.52,
-  "chip": "Against",
-  "split": "1/1",
-  "arrow": "",
-  "fills": [],
   "id": 119
  }
 ]
