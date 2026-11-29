@@ -656,15 +656,15 @@
   ],
   "endDate": "2026-12-09",
   "icon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/fed-decision-in-september-762-c4RyWuxRPo1L.jpg",
-  "total": 343117.2846,
+  "total": 343227.94600000005,
   "holders": [
    {
     "trader": "ImJustKen",
     "outcome": "Yes",
     "size": 236771.75,
     "avgPrice": 0.0333,
-    "curPrice": 0.039,
-    "currentValue": 9234.0982,
+    "curPrice": 0.038,
+    "currentValue": 8997.3265,
     "asset": "42865728742506860386768556888821101266630139112044622335353850919229585308601",
     "fe": 1795617725
    },
@@ -673,8 +673,8 @@
     "outcome": "No",
     "size": 344635.5377,
     "avgPrice": 0.9587,
-    "curPrice": 0.961,
-    "currentValue": 331194.7517,
+    "curPrice": 0.962,
+    "currentValue": 331539.3873,
     "asset": "8077351031134730167836761678618167504307708651130165095377248922919635337796",
     "fe": 1795128307
    },
@@ -683,14 +683,14 @@
     "outcome": "No",
     "size": 2797.5387,
     "avgPrice": 0.9569,
-    "curPrice": 0.961,
-    "currentValue": 2688.4347,
+    "curPrice": 0.962,
+    "currentValue": 2691.2322,
     "asset": "8077351031134730167836761678618167504307708651130165095377248922919635337796",
     "fe": 1785845370
    }
   ],
-  "bid": 0.038,
-  "ask": 0.04
+  "bid": 0.037,
+  "ask": 0.039
  },
  {
   "conditionId": "0x5c79dfde05559b79a9cb9f7c4187e4d49632dd042572ae676952f812732591cc",
@@ -1422,15 +1422,15 @@
   ],
   "endDate": "2026-10-28",
   "icon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/israel-benjamin-netanyahu-9221e795d7.jpg",
-  "total": 104266.392,
+  "total": 104352.7859,
   "holders": [
    {
     "trader": "Dropper",
     "outcome": "No",
     "size": 69298.6661,
     "avgPrice": 0.6745,
-    "curPrice": 0.9175,
-    "currentValue": 63581.5261,
+    "curPrice": 0.9185,
+    "currentValue": 63650.8248,
     "asset": "54533569528927082430133047556849600511985191158927477533124630301934489498530",
     "fe": 1789769089
    },
@@ -1439,8 +1439,8 @@
     "outcome": "Yes",
     "size": 25000.0,
     "avgPrice": 0.14,
-    "curPrice": 0.0825,
-    "currentValue": 2062.5,
+    "curPrice": 0.0815,
+    "currentValue": 2037.5,
     "asset": "20006732765674855733524007935991362439352594042415161039767275461950712817548",
     "fe": 1793643886
    },
@@ -1449,8 +1449,8 @@
     "outcome": "No",
     "size": 30000.0123,
     "avgPrice": 0.7597,
-    "curPrice": 0.9175,
-    "currentValue": 27525.0113,
+    "curPrice": 0.9185,
+    "currentValue": 27555.0113,
     "asset": "54533569528927082430133047556849600511985191158927477533124630301934489498530",
     "fe": 1789715898
    },
@@ -1459,8 +1459,8 @@
     "outcome": "No",
     "size": 4471.368,
     "avgPrice": 0.8939,
-    "curPrice": 0.9175,
-    "currentValue": 4102.4802,
+    "curPrice": 0.9185,
+    "currentValue": 4106.9515,
     "asset": "54533569528927082430133047556849600511985191158927477533124630301934489498530",
     "fe": 1792441449
    },
@@ -1469,8 +1469,8 @@
     "outcome": "No",
     "size": 4349.9727,
     "avgPrice": 0.7452,
-    "curPrice": 0.9175,
-    "currentValue": 3991.0999,
+    "curPrice": 0.9185,
+    "currentValue": 3995.4499,
     "asset": "54533569528927082430133047556849600511985191158927477533124630301934489498530",
     "fe": 1790090554
    },
@@ -1479,14 +1479,14 @@
     "outcome": "No",
     "size": 3273.8687,
     "avgPrice": 0.8917,
-    "curPrice": 0.9175,
-    "currentValue": 3003.7745,
+    "curPrice": 0.9185,
+    "currentValue": 3007.0484,
     "asset": "54533569528927082430133047556849600511985191158927477533124630301934489498530",
     "fe": 1779575479
    }
   ],
   "bid": 0.073,
-  "ask": 0.092
+  "ask": 0.09
  },
  {
   "conditionId": "0x67f3f8d0a0ecdfc008c99650284a4674388a8c3029b0eb7ca0abd65dde8d996f",
@@ -3418,6 +3418,78 @@
   "ask": 0.13
  },
  {
+  "conditionId": "0x84c625fdccf5c5246a15e476361e4563033906ee225800e1136c0d737596a72f",
+  "title": "Russia x Ukraine ceasefire by December 31, 2026?",
+  "slug": "russia-x-ukraine-ceasefire-by-december-31-2026",
+  "eventSlug": "russia-x-ukraine-ceasefire-by",
+  "tags": [
+   "Geopolitics",
+   "Ukraine Peace Deal",
+   "putin",
+   "zelensky",
+   "Trump",
+   "Ukraine",
+   "zelenskyy"
+  ],
+  "endDate": "2026-12-31",
+  "icon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/russia-x-ukraine-ceasefire-in-2025-w2voYOygx80B.jpg",
+  "total": 27598.2624,
+  "holders": [
+   {
+    "trader": "Car",
+    "outcome": "Yes",
+    "size": 17147.6554,
+    "avgPrice": 0.0616,
+    "curPrice": 0.0445,
+    "currentValue": 763.0706,
+    "asset": "51308444364217538450493615474295421156909090806486317984535574801660314569304",
+    "fe": 1787015202
+   },
+   {
+    "trader": "ImJustKen",
+    "outcome": "Yes",
+    "size": 56634.3628,
+    "avgPrice": 0.1737,
+    "curPrice": 0.0445,
+    "currentValue": 2520.2291,
+    "asset": "51308444364217538450493615474295421156909090806486317984535574801660314569304",
+    "fe": 1785533274
+   },
+   {
+    "trader": "MEPP",
+    "outcome": "No",
+    "size": 2023.2,
+    "avgPrice": 0.8572,
+    "curPrice": 0.9555,
+    "currentValue": 1933.1676,
+    "asset": "74076568846866714142503847026760702713555643778038790220454009063912340064073",
+    "fe": 1779144916
+   },
+   {
+    "trader": "KrackenSruster",
+    "outcome": "No",
+    "size": 18146.2589,
+    "avgPrice": 0.7461,
+    "curPrice": 0.9555,
+    "currentValue": 17338.7504,
+    "asset": "74076568846866714142503847026760702713555643778038790220454009063912340064073",
+    "fe": 1781478990
+   },
+   {
+    "trader": "Tenebrus7",
+    "outcome": "No",
+    "size": 5277.9117,
+    "avgPrice": 0.9325,
+    "curPrice": 0.9555,
+    "currentValue": 5043.0447,
+    "asset": "74076568846866714142503847026760702713555643778038790220454009063912340064073",
+    "fe": 1779183260
+   }
+  ],
+  "bid": 0.043,
+  "ask": 0.046
+ },
+ {
   "conditionId": "0x94f240d042917cabd55f0bcbcac7d4d2accd4436773bf91596f76572cac643cb",
   "title": "Will Google have the best AI model at the end of December 2026?",
   "slug": "will-google-have-the-best-ai-model-at-the-end-of-december-2026",
@@ -3595,78 +3667,6 @@
   "ask": 0.27
  },
  {
-  "conditionId": "0x84c625fdccf5c5246a15e476361e4563033906ee225800e1136c0d737596a72f",
-  "title": "Russia x Ukraine ceasefire by December 31, 2026?",
-  "slug": "russia-x-ukraine-ceasefire-by-december-31-2026",
-  "eventSlug": "russia-x-ukraine-ceasefire-by",
-  "tags": [
-   "Geopolitics",
-   "Ukraine Peace Deal",
-   "putin",
-   "zelensky",
-   "Trump",
-   "Ukraine",
-   "zelenskyy"
-  ],
-  "endDate": "2026-12-31",
-  "icon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/russia-x-ukraine-ceasefire-in-2025-w2voYOygx80B.jpg",
-  "total": 27574.094999999998,
-  "holders": [
-   {
-    "trader": "Car",
-    "outcome": "Yes",
-    "size": 17147.6554,
-    "avgPrice": 0.0616,
-    "curPrice": 0.044,
-    "currentValue": 754.4968,
-    "asset": "51308444364217538450493615474295421156909090806486317984535574801660314569304",
-    "fe": 1787015202
-   },
-   {
-    "trader": "ImJustKen",
-    "outcome": "Yes",
-    "size": 56634.3628,
-    "avgPrice": 0.1737,
-    "curPrice": 0.044,
-    "currentValue": 2491.9119,
-    "asset": "51308444364217538450493615474295421156909090806486317984535574801660314569304",
-    "fe": 1785533274
-   },
-   {
-    "trader": "MEPP",
-    "outcome": "No",
-    "size": 2023.2,
-    "avgPrice": 0.8572,
-    "curPrice": 0.956,
-    "currentValue": 1934.1792,
-    "asset": "74076568846866714142503847026760702713555643778038790220454009063912340064073",
-    "fe": 1779144916
-   },
-   {
-    "trader": "KrackenSruster",
-    "outcome": "No",
-    "size": 18146.2589,
-    "avgPrice": 0.7461,
-    "curPrice": 0.956,
-    "currentValue": 17347.8235,
-    "asset": "74076568846866714142503847026760702713555643778038790220454009063912340064073",
-    "fe": 1781478990
-   },
-   {
-    "trader": "Tenebrus7",
-    "outcome": "No",
-    "size": 5277.9117,
-    "avgPrice": 0.9325,
-    "curPrice": 0.956,
-    "currentValue": 5045.6836,
-    "asset": "74076568846866714142503847026760702713555643778038790220454009063912340064073",
-    "fe": 1779183260
-   }
-  ],
-  "bid": 0.043,
-  "ask": 0.046
- },
- {
   "conditionId": "0x74dba1ce1ae9dd535414e85f2d9ab5ea32c0fb1acc9b7130b67e6d91217e24e1",
   "title": "Will Jon Ossoff win the 2028 Democratic presidential nomination?",
   "slug": "will-jon-ossoff-win-the-2028-democratic-presidential-nomination-885",
@@ -3742,15 +3742,15 @@
   ],
   "endDate": "2026-12-01",
   "icon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/yet-again-the-next-press-secretary-in-2026-IMyD8yPohcuU.jpg",
-  "total": 25627.324500000002,
+  "total": 25627.382999999998,
   "holders": [
    {
     "trader": "paddaa",
     "outcome": "Yes",
     "size": 25682.8206,
     "avgPrice": 0.3074,
-    "curPrice": 0.051,
-    "currentValue": 1309.8238,
+    "curPrice": 0.052,
+    "currentValue": 1335.5066,
     "asset": "18045834217036644114164507342036770181337197361770922213469776763779998191350",
     "fe": 1793991577
    },
@@ -3759,8 +3759,8 @@
     "outcome": "No",
     "size": 700.0,
     "avgPrice": 0.6114,
-    "curPrice": 0.949,
-    "currentValue": 664.3,
+    "curPrice": 0.948,
+    "currentValue": 663.6,
     "asset": "44485763975713520033552528650896513706576156566067992136204875988064392973388",
     "fe": 1792508727
    },
@@ -3769,8 +3769,8 @@
     "outcome": "No",
     "size": 24924.3422,
     "avgPrice": 0.6806,
-    "curPrice": 0.949,
-    "currentValue": 23653.2007,
+    "curPrice": 0.948,
+    "currentValue": 23628.2764,
     "asset": "44485763975713520033552528650896513706576156566067992136204875988064392973388",
     "fe": 1792609143
    }
@@ -4048,15 +4048,15 @@
   ],
   "endDate": "2026-12-01",
   "icon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/us-x-iran-meeting-by-9btZGbUg-ikA.jpg",
-  "total": 23676.2978,
+  "total": 23688.2375,
   "holders": [
    {
     "trader": "MEPP",
     "outcome": "No",
     "size": 20068.3878,
     "avgPrice": 0.7582,
-    "curPrice": 0.9915,
-    "currentValue": 19897.8065,
+    "curPrice": 0.992,
+    "currentValue": 19907.8407,
     "asset": "36682914673111536364981345753115247086971450181387093708701121115023371302558",
     "fe": 1793244824
    },
@@ -4065,8 +4065,8 @@
     "outcome": "No",
     "size": 1666.8333,
     "avgPrice": 0.7223,
-    "curPrice": 0.9915,
-    "currentValue": 1652.6652,
+    "curPrice": 0.992,
+    "currentValue": 1653.4986,
     "asset": "36682914673111536364981345753115247086971450181387093708701121115023371302558",
     "fe": 1792013803
    },
@@ -4075,13 +4075,13 @@
     "outcome": "No",
     "size": 2144.0506,
     "avgPrice": 0.8405,
-    "curPrice": 0.9915,
-    "currentValue": 2125.8261,
+    "curPrice": 0.992,
+    "currentValue": 2126.8982,
     "asset": "36682914673111536364981345753115247086971450181387093708701121115023371302558",
     "fe": 1794059313
    }
   ],
-  "bid": 0.008,
+  "bid": 0.007,
   "ask": 0.009
  },
  {
@@ -5313,6 +5313,46 @@
   "ask": 0.071
  },
  {
+  "conditionId": "0xa466e17524bcc473279c4ca86f4f1fb01932946a8204e68f6ca96628f8bf2b5e",
+  "title": "China x Japan military clash before 2027?",
+  "slug": "china-x-japan-military-clash-before-2027",
+  "eventSlug": "china-x-japan-military-clash-before-2027",
+  "tags": [
+   "HFC",
+   "China",
+   "World",
+   "Geopolitics",
+   "Japan"
+  ],
+  "endDate": "2027-01-01",
+  "icon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/china-x-japan-military-clash-before-2027-S3WQfSEVZxJ8.jpg",
+  "total": 14215.635400000001,
+  "holders": [
+   {
+    "trader": "aenews2",
+    "outcome": "Yes",
+    "size": 16605.85,
+    "avgPrice": 0.0759,
+    "curPrice": 0.035,
+    "currentValue": 581.2047,
+    "asset": "24359841971256354562338291910316825498086150942929460621080163666720754945761",
+    "fe": 1786696695
+   },
+   {
+    "trader": "elmcap2",
+    "outcome": "No",
+    "size": 14128.9437,
+    "avgPrice": 0.9251,
+    "curPrice": 0.965,
+    "currentValue": 13634.4307,
+    "asset": "102617319572539919553357676752315366758463499662855057808806666308412570450045",
+    "fe": 1782588163
+   }
+  ],
+  "bid": 0.027,
+  "ask": 0.043
+ },
+ {
   "conditionId": "0x172692fefbd4f6938282c942da0b8fb6afa672518b14b93ae7c21be34b368ac7",
   "title": "Strait of Hormuz traffic returns to normal by June 30, 2027?",
   "slug": "strait-of-hormuz-traffic-returns-to-normal-by-june-30-2027",
@@ -5355,46 +5395,6 @@
   ],
   "bid": 0.22,
   "ask": 0.23
- },
- {
-  "conditionId": "0xa466e17524bcc473279c4ca86f4f1fb01932946a8204e68f6ca96628f8bf2b5e",
-  "title": "China x Japan military clash before 2027?",
-  "slug": "china-x-japan-military-clash-before-2027",
-  "eventSlug": "china-x-japan-military-clash-before-2027",
-  "tags": [
-   "HFC",
-   "China",
-   "World",
-   "Geopolitics",
-   "Japan"
-  ],
-  "endDate": "2027-01-01",
-  "icon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/china-x-japan-military-clash-before-2027-S3WQfSEVZxJ8.jpg",
-  "total": 14214.3969,
-  "holders": [
-   {
-    "trader": "aenews2",
-    "outcome": "Yes",
-    "size": 16605.85,
-    "avgPrice": 0.0759,
-    "curPrice": 0.0345,
-    "currentValue": 572.9018,
-    "asset": "24359841971256354562338291910316825498086150942929460621080163666720754945761",
-    "fe": 1786696695
-   },
-   {
-    "trader": "elmcap2",
-    "outcome": "No",
-    "size": 14128.9437,
-    "avgPrice": 0.9251,
-    "curPrice": 0.9655,
-    "currentValue": 13641.4951,
-    "asset": "102617319572539919553357676752315366758463499662855057808806666308412570450045",
-    "fe": 1782588163
-   }
-  ],
-  "bid": 0.026,
-  "ask": 0.043
  },
  {
   "conditionId": "0x1e5564c1a2a6839cc2780a889437c63786a2c2ec5e95569b710ee659a3e8baa2",
@@ -5914,15 +5914,15 @@
   ],
   "endDate": "2027-01-01",
   "icon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/ai-wins-math-olympiad-in-2025-4DTQg_awNAxY.jpg",
-  "total": 11968.890800000001,
+  "total": 12028.9034,
   "holders": [
    {
     "trader": "bernardbulletin",
     "outcome": "No",
     "size": 13069.5786,
     "avgPrice": 0.2752,
-    "curPrice": 0.575,
-    "currentValue": 7515.0077,
+    "curPrice": 0.58,
+    "currentValue": 7580.3556,
     "asset": "46880936063726672657797078201333909385441060945385583745907220413527023447350",
     "fe": 1795384855
    },
@@ -5931,8 +5931,8 @@
     "outcome": "Yes",
     "size": 5067.44,
     "avgPrice": 0.6955,
-    "curPrice": 0.425,
-    "currentValue": 2153.662,
+    "curPrice": 0.42,
+    "currentValue": 2128.3248,
     "asset": "20749841130196303837148426451451645883604233475151483773090206836677732642979",
     "fe": 1795465030
    },
@@ -5941,13 +5941,13 @@
     "outcome": "No",
     "size": 4000.3846,
     "avgPrice": 0.2641,
-    "curPrice": 0.575,
-    "currentValue": 2300.2211,
+    "curPrice": 0.58,
+    "currentValue": 2320.223,
     "asset": "46880936063726672657797078201333909385441060945385583745907220413527023447350",
     "fe": 1795190926
    }
   ],
-  "bid": 0.42,
+  "bid": 0.41,
   "ask": 0.43
  },
  {
@@ -6357,15 +6357,15 @@
   ],
   "endDate": "2027-01-01",
   "icon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/venezuela-leader-end-of-2026-lOfqbUxiKAsg.png",
-  "total": 10792.1534,
+  "total": 10827.501400000001,
   "holders": [
    {
     "trader": "paddaa",
     "outcome": "Yes",
-    "size": 43951.5959,
-    "avgPrice": 0.132,
+    "size": 44367.4546,
+    "avgPrice": 0.1315,
     "curPrice": 0.085,
-    "currentValue": 3735.8856,
+    "currentValue": 3771.2336,
     "asset": "38667196958602416137463628517439560119304765709104570192447644733106171420112",
     "fe": 1790026693
    },
@@ -7509,15 +7509,15 @@
   ],
   "endDate": "2026-12-01",
   "icon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/predictfun-fdv-above-one-day-after-launch-zZFszLpgj-eU.jpg",
-  "total": 7911.7982999999995,
+  "total": 7915.8084,
   "holders": [
    {
     "trader": "StarMaster",
     "outcome": "No",
     "size": 911.61,
     "avgPrice": 0.771,
-    "curPrice": 0.9865,
-    "currentValue": 899.3032,
+    "curPrice": 0.987,
+    "currentValue": 899.759,
     "asset": "73093973009684816032024182749184784015176348800765201085693380958981886861203",
     "fe": 1794895268
    },
@@ -7526,8 +7526,8 @@
     "outcome": "No",
     "size": 1624.9961,
     "avgPrice": 0.9127,
-    "curPrice": 0.9865,
-    "currentValue": 1603.0587,
+    "curPrice": 0.987,
+    "currentValue": 1603.8712,
     "asset": "73093973009684816032024182749184784015176348800765201085693380958981886861203",
     "fe": 1794917192
    },
@@ -7536,8 +7536,8 @@
     "outcome": "No",
     "size": 5483.4632,
     "avgPrice": 0.7129,
-    "curPrice": 0.9865,
-    "currentValue": 5409.4364,
+    "curPrice": 0.987,
+    "currentValue": 5412.1782,
     "asset": "73093973009684816032024182749184784015176348800765201085693380958981886861203",
     "fe": 1794100933
    }
@@ -8640,15 +8640,15 @@
   ],
   "endDate": "2026-12-31",
   "icon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/how-many-fed-rate-hikes-in-2026-20260623190717369-4jkAPcKtJbqP.jpg",
-  "total": 5809.2312,
+  "total": 5812.263199999999,
   "holders": [
    {
     "trader": "HolyMoses7",
     "outcome": "No",
     "size": 4040.77,
     "avgPrice": 0.8178,
-    "curPrice": 0.958,
-    "currentValue": 3871.0576,
+    "curPrice": 0.9585,
+    "currentValue": 3873.078,
     "asset": "35414596740213378069170625791446991875990905907136131620747277699691527960887",
     "fe": 1789603461
    },
@@ -8657,14 +8657,14 @@
     "outcome": "No",
     "size": 2023.1457,
     "avgPrice": 0.9468,
-    "curPrice": 0.958,
-    "currentValue": 1938.1736,
+    "curPrice": 0.9585,
+    "currentValue": 1939.1852,
     "asset": "35414596740213378069170625791446991875990905907136131620747277699691527960887",
     "fe": 1790706480
    }
   ],
   "bid": 0.04,
-  "ask": 0.044
+  "ask": 0.043
  },
  {
   "conditionId": "0x84dc47b1dd9cd99a9217b92a95690729334b647650bb6bf676bb31c3db0d7f79",
@@ -9106,7 +9106,7 @@
   ],
   "endDate": "2027-02-01",
   "icon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/b300-499ae9df4e.jpg",
-  "total": 5326.3431,
+  "total": 5320.2603,
   "holders": [
    {
     "trader": "paddaa",
@@ -9121,10 +9121,10 @@
    {
     "trader": "Lolakis",
     "outcome": "No",
-    "size": 5857.8876,
+    "size": 5848.4569,
     "avgPrice": 0.6385,
     "curPrice": 0.645,
-    "currentValue": 3778.3375,
+    "currentValue": 3772.2547,
     "asset": "37658443879809118017724159266151309634986914369495331669608066393526221986416",
     "fe": 1795807381
    }
@@ -9587,15 +9587,15 @@
   ],
   "endDate": "2027-01-01",
   "icon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/time-2024-person-of-the-year-opFCUnLfR7Sv.png",
-  "total": 4571.1285,
+  "total": 4562.9266,
   "holders": [
    {
     "trader": "paddaa",
     "outcome": "Yes",
     "size": 12018.4481,
     "avgPrice": 0.0832,
-    "curPrice": 0.092,
-    "currentValue": 1105.6972,
+    "curPrice": 0.091,
+    "currentValue": 1093.6787,
     "asset": "35527825951692459592498484172559933106826770027951195030449715982833475501901",
     "fe": 1795904747
    },
@@ -9604,8 +9604,8 @@
     "outcome": "No",
     "size": 2057.99,
     "avgPrice": 0.9436,
-    "curPrice": 0.908,
-    "currentValue": 1868.6549,
+    "curPrice": 0.909,
+    "currentValue": 1870.7129,
     "asset": "114009078735598058500829111884753185825640363325438204418800276312456283775682",
     "fe": 1795451162
    },
@@ -9614,14 +9614,14 @@
     "outcome": "No",
     "size": 1758.5643,
     "avgPrice": 0.9307,
-    "curPrice": 0.908,
-    "currentValue": 1596.7764,
+    "curPrice": 0.909,
+    "currentValue": 1598.535,
     "asset": "114009078735598058500829111884753185825640363325438204418800276312456283775682",
     "fe": 1795019710
    }
   ],
-  "bid": 0.089,
-  "ask": 0.095
+  "bid": 0.088,
+  "ask": 0.094
  },
  {
   "conditionId": "0xf3c45168753dfa2eed00c6a3ab38c5db7b4e9b5c90f7a2a208e8c673b9489723",
@@ -9642,15 +9642,15 @@
   ],
   "endDate": "2028-01-01",
   "icon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/anthropic-acquired-in-2025-kX0mpsBdqxEL.png",
-  "total": 4544.086,
+  "total": 4538.5546,
   "holders": [
    {
     "trader": "aenews2",
     "outcome": "Yes",
     "size": 4408.93,
     "avgPrice": 0.8922,
-    "curPrice": 0.8215,
-    "currentValue": 3621.9359,
+    "curPrice": 0.8205,
+    "currentValue": 3617.527,
     "asset": "79367736165462814281650133999077825355351391570394711638282848338012709157148",
     "fe": 1795833253
    },
@@ -9659,14 +9659,14 @@
     "outcome": "Yes",
     "size": 1122.52,
     "avgPrice": 0.7138,
-    "curPrice": 0.8215,
-    "currentValue": 922.1501,
+    "curPrice": 0.8205,
+    "currentValue": 921.0276,
     "asset": "79367736165462814281650133999077825355351391570394711638282848338012709157148",
     "fe": 1795184030
    }
   ],
-  "bid": 0.774,
-  "ask": 0.869
+  "bid": 0.762,
+  "ask": 0.879
  },
  {
   "conditionId": "0xaad0c8484cc9f91162f667120780d75fd822f399ee9060591a065602b1d1efbb",
@@ -10795,47 +10795,6 @@
   "ask": 0.15
  },
  {
-  "conditionId": "0x8b2d3edd0500a52b39676e1d59a0da5ac145f4e03e97b0d0412da13ca0e70c2a",
-  "title": "Will Israel annex any territory by December 31?",
-  "slug": "will-israel-annex-any-territory-by-december-31-348",
-  "eventSlug": "will-israel-annex-any-territory-by-december-31",
-  "tags": [
-   "Politics",
-   "Israel",
-   "world affairs",
-   "Middle East",
-   "World",
-   "Geopolitics"
-  ],
-  "endDate": "2027-01-01",
-  "icon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/will-israel-annex-any-territory-by-june-30-5ihDQWWOPld2.jpg",
-  "total": 3006.0604000000003,
-  "holders": [
-   {
-    "trader": "denizz",
-    "outcome": "No",
-    "size": 1811.0189,
-    "avgPrice": 0.8858,
-    "curPrice": 0.975,
-    "currentValue": 1765.7434,
-    "asset": "52837405094236171687649460051264604710453798793021773034180132912701882960185",
-    "fe": 1781604043
-   },
-   {
-    "trader": "MEPP",
-    "outcome": "No",
-    "size": 1272.12,
-    "avgPrice": 0.9241,
-    "curPrice": 0.975,
-    "currentValue": 1240.317,
-    "asset": "52837405094236171687649460051264604710453798793021773034180132912701882960185",
-    "fe": 1783054442
-   }
-  ],
-  "bid": 0.022,
-  "ask": 0.028
- },
- {
   "conditionId": "0x408d41fccaa94a40b0dfb3b786e379a138c9d87657953f64ef76827df599918d",
   "title": "Will Peter Olofsson be the next Regional Board Chair of Region V\u00e4sterbotten?",
   "slug": "will-peter-olofsson-be-the-next-regional-board-chair-of-region-vasterbotten-1786127850913",
@@ -10888,6 +10847,47 @@
   "ask": 1
  },
  {
+  "conditionId": "0x8b2d3edd0500a52b39676e1d59a0da5ac145f4e03e97b0d0412da13ca0e70c2a",
+  "title": "Will Israel annex any territory by December 31?",
+  "slug": "will-israel-annex-any-territory-by-december-31-348",
+  "eventSlug": "will-israel-annex-any-territory-by-december-31",
+  "tags": [
+   "Politics",
+   "Israel",
+   "world affairs",
+   "Middle East",
+   "World",
+   "Geopolitics"
+  ],
+  "endDate": "2027-01-01",
+  "icon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/will-israel-annex-any-territory-by-june-30-5ihDQWWOPld2.jpg",
+  "total": 2981.3953,
+  "holders": [
+   {
+    "trader": "denizz",
+    "outcome": "No",
+    "size": 1811.0189,
+    "avgPrice": 0.8858,
+    "curPrice": 0.967,
+    "currentValue": 1751.2553,
+    "asset": "52837405094236171687649460051264604710453798793021773034180132912701882960185",
+    "fe": 1781604043
+   },
+   {
+    "trader": "MEPP",
+    "outcome": "No",
+    "size": 1272.12,
+    "avgPrice": 0.9241,
+    "curPrice": 0.967,
+    "currentValue": 1230.14,
+    "asset": "52837405094236171687649460051264604710453798793021773034180132912701882960185",
+    "fe": 1783054442
+   }
+  ],
+  "bid": 0.022,
+  "ask": 0.044
+ },
+ {
   "conditionId": "0x43204573cf724eda06c520a42a7cb97df319cc27ed997be3b96ca74398ede87f",
   "title": "Will the next UK election be called by December 31, 2026?",
   "slug": "will-the-next-uk-election-be-called-by-december-31-2026",
@@ -10901,15 +10901,15 @@
   ],
   "endDate": "2027-01-01",
   "icon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/uk-election-called-by-YBeFE9xxrUNy.jpg",
-  "total": 2973.966,
+  "total": 2975.5029,
   "holders": [
    {
     "trader": "M888",
     "outcome": "No",
     "size": 549.494,
     "avgPrice": 0.819,
-    "curPrice": 0.9675,
-    "currentValue": 531.6354,
+    "curPrice": 0.968,
+    "currentValue": 531.9101,
     "asset": "37064221817179838225957455025143891294172126736355626367799841115771049178138",
     "fe": 1793193235
    },
@@ -10918,14 +10918,14 @@
     "outcome": "No",
     "size": 2524.3728,
     "avgPrice": 0.8772,
-    "curPrice": 0.9675,
-    "currentValue": 2442.3306,
+    "curPrice": 0.968,
+    "currentValue": 2443.5928,
     "asset": "37064221817179838225957455025143891294172126736355626367799841115771049178138",
     "fe": 1780389639
    }
   ],
   "bid": 0.016,
-  "ask": 0.049
+  "ask": 0.048
  },
  {
   "conditionId": "0xb7e58bb8beb863161f6e85c1ee06f1f912125bbab0f0eddf2c40f6967aecbef6",
@@ -11242,15 +11242,15 @@
   ],
   "endDate": "2027-01-01",
   "icon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/will-a-millennium-prize-problem-be-solved-before-the-end-of-2025-o952nXYzhLWZ.jpg",
-  "total": 2654.8292,
+  "total": 2658.1957,
   "holders": [
    {
     "trader": "JJo",
     "outcome": "Yes",
     "size": 2838.8,
     "avgPrice": 0.8499,
-    "curPrice": 0.5355,
-    "currentValue": 1520.1774,
+    "curPrice": 0.544,
+    "currentValue": 1544.3072,
     "asset": "80108765023562418278305756757327490293166310800251142023703626044311144753731",
     "fe": 1795826686
    },
@@ -11259,14 +11259,14 @@
     "outcome": "No",
     "size": 2442.738,
     "avgPrice": 0.1685,
-    "curPrice": 0.4645,
-    "currentValue": 1134.6518,
+    "curPrice": 0.456,
+    "currentValue": 1113.8885,
     "asset": "1586406854289718689660617167423525354907234586354047686124371951205118937393",
     "fe": 1788961822
    }
   ],
-  "bid": 0.528,
-  "ask": 0.545
+  "bid": 0.529,
+  "ask": 0.559
  },
  {
   "conditionId": "0x4437c8690e2edae1ab7acb0dcb40e536109ae6366e630d97f0bd764c9545ae57",
@@ -11371,15 +11371,15 @@
   ],
   "endDate": "2027-01-01",
   "icon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/will-any-state-enact-a-data-center-moratorium-by-december-31-20260707003733282-HXYfuWKbOnSt.jpg",
-  "total": 2464.6213,
+  "total": 2469.706,
   "holders": [
    {
     "trader": "paddaa",
     "outcome": "Yes",
     "size": 6293.3481,
     "avgPrice": 0.2784,
-    "curPrice": 0.247,
-    "currentValue": 1554.4569,
+    "curPrice": 0.248,
+    "currentValue": 1560.7503,
     "asset": "60627611922741067460925016602165487743117047836226934701962220609565073390497",
     "fe": 1794368092
    },
@@ -11388,14 +11388,14 @@
     "outcome": "No",
     "size": 1208.7177,
     "avgPrice": 0.7641,
-    "curPrice": 0.753,
-    "currentValue": 910.1644,
+    "curPrice": 0.752,
+    "currentValue": 908.9557,
     "asset": "52528093922401828864992320625906381917436794029559801131325093448447639780612",
     "fe": 1790828021
    }
   ],
   "bid": 0.233,
-  "ask": 0.261
+  "ask": 0.262
  },
  {
   "conditionId": "0x17fc2ae8fd1ca647756f55b6e816fae0b4e437a53f513bc61e163e02ed1cdb8c",
@@ -11413,15 +11413,15 @@
   ],
   "endDate": "2027-06-30",
   "icon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/il26-rzp-zehut-789e45194e.jpg",
-  "total": 2415.0738,
+  "total": 2398.6447,
   "holders": [
    {
     "trader": "paddaa",
     "outcome": "No",
     "size": 1734.2247,
     "avgPrice": 0.6888,
-    "curPrice": 0.735,
-    "currentValue": 1274.6552,
+    "curPrice": 0.73,
+    "currentValue": 1265.984,
     "asset": "32382311299583283602393272794044807804204198439454447453352736462803295809534",
     "fe": 1793383041
    },
@@ -11430,14 +11430,14 @@
     "outcome": "No",
     "size": 1551.59,
     "avgPrice": 0.7471,
-    "curPrice": 0.735,
-    "currentValue": 1140.4186,
+    "curPrice": 0.73,
+    "currentValue": 1132.6607,
     "asset": "32382311299583283602393272794044807804204198439454447453352736462803295809534",
     "fe": 1795731585
    }
   ],
-  "bid": 0.17,
-  "ask": 0.36
+  "bid": 0.15,
+  "ask": 0.39
  },
  {
   "conditionId": "0x9c8c0ef1a573ea1b641900c2cd9f55f084925576fde1c178410146afe348264b",
@@ -11485,47 +11485,6 @@
   "ask": 0.002
  },
  {
-  "conditionId": "0x1e5204036bd51e6ca0e0da6221319c5839bd9940782adc6d0f6fa703aa8a3bf4",
-  "title": "Will Hamas agree to disarm by December 31?",
-  "slug": "will-hamas-agree-to-disarm-by-december-31",
-  "eventSlug": "will-hamaz-disarm-by-december-31",
-  "tags": [
-   "Gaza",
-   "Geopolitics",
-   "Politics",
-   "Global",
-   "Foreign Policy",
-   "Israel"
-  ],
-  "endDate": "2027-01-01",
-  "icon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/will-hamaz-disarm-by-december-31-qapFZWHfEvne.jpg",
-  "total": 2327.1964,
-  "holders": [
-   {
-    "trader": "Car",
-    "outcome": "Yes",
-    "size": 14999.6098,
-    "avgPrice": 0.3505,
-    "curPrice": 0.1145,
-    "currentValue": 1717.4553,
-    "asset": "3833250547311424992805456252782158332407335422350263044535636678503072819141",
-    "fe": 1785387725
-   },
-   {
-    "trader": "ImJustKen",
-    "outcome": "Yes",
-    "size": 5325.25,
-    "avgPrice": 0.87,
-    "curPrice": 0.1145,
-    "currentValue": 609.7411,
-    "asset": "3833250547311424992805456252782158332407335422350263044535636678503072819141",
-    "fe": 1785526542
-   }
-  ],
-  "bid": 0.08,
-  "ask": 0.149
- },
- {
   "conditionId": "0xd65525f918d9957f6d72f34fe19b0819ca011207e4913d8a8f3855ab2b10ffd7",
   "title": "Will anyone be charged over Epstein disclosures?",
   "slug": "will-anyone-be-charged-over-epstein-disclosures",
@@ -11540,15 +11499,15 @@
   ],
   "endDate": "2027-01-01",
   "icon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/will-anyone-be-charged-over-epstein-disclosures-5teyGJq9yRmw.jpg",
-  "total": 2277.4885,
+  "total": 2290.0922,
   "holders": [
    {
     "trader": "Car",
     "outcome": "No",
     "size": 1000.0,
     "avgPrice": 0.9,
-    "curPrice": 0.9035,
-    "currentValue": 903.5,
+    "curPrice": 0.9085,
+    "currentValue": 908.5,
     "asset": "16348483977511303883982248731369904623029757846353678607728242143168595819323",
     "fe": 1789065145
    },
@@ -11557,14 +11516,55 @@
     "outcome": "No",
     "size": 1520.74,
     "avgPrice": 0.621,
-    "curPrice": 0.9035,
-    "currentValue": 1373.9885,
+    "curPrice": 0.9085,
+    "currentValue": 1381.5922,
     "asset": "16348483977511303883982248731369904623029757846353678607728242143168595819323",
     "fe": 1770794567
    }
   ],
   "bid": 0.043,
-  "ask": 0.15
+  "ask": 0.14
+ },
+ {
+  "conditionId": "0x1e5204036bd51e6ca0e0da6221319c5839bd9940782adc6d0f6fa703aa8a3bf4",
+  "title": "Will Hamas agree to disarm by December 31?",
+  "slug": "will-hamas-agree-to-disarm-by-december-31",
+  "eventSlug": "will-hamaz-disarm-by-december-31",
+  "tags": [
+   "Gaza",
+   "Geopolitics",
+   "Politics",
+   "Global",
+   "Foreign Policy",
+   "Israel"
+  ],
+  "endDate": "2027-01-01",
+  "icon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/will-hamaz-disarm-by-december-31-qapFZWHfEvne.jpg",
+  "total": 2286.5467,
+  "holders": [
+   {
+    "trader": "Car",
+    "outcome": "Yes",
+    "size": 14999.6098,
+    "avgPrice": 0.3505,
+    "curPrice": 0.1125,
+    "currentValue": 1687.4561,
+    "asset": "3833250547311424992805456252782158332407335422350263044535636678503072819141",
+    "fe": 1785387725
+   },
+   {
+    "trader": "ImJustKen",
+    "outcome": "Yes",
+    "size": 5325.25,
+    "avgPrice": 0.87,
+    "curPrice": 0.1125,
+    "currentValue": 599.0906,
+    "asset": "3833250547311424992805456252782158332407335422350263044535636678503072819141",
+    "fe": 1785526542
+   }
+  ],
+  "bid": 0.079,
+  "ask": 0.146
  },
  {
   "conditionId": "0x95feddfb444684affe3347fbe3c5af37092a6315ba2b389dc187ad5661527d0a",
@@ -11579,15 +11579,15 @@
   ],
   "endDate": "2027-01-01",
   "icon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/predictfun-fdv-above-one-day-after-launch-zZFszLpgj-eU.jpg",
-  "total": 2250.9097,
+  "total": 2245.2551,
   "holders": [
    {
     "trader": "MEPP",
     "outcome": "No",
     "size": 3911.93,
     "avgPrice": 0.4285,
-    "curPrice": 0.4125,
-    "currentValue": 1613.6711,
+    "curPrice": 0.4105,
+    "currentValue": 1605.8472,
     "asset": "110218864362089053198088384626568563755174763622047595529703602633589327401046",
     "fe": 1795846738
    },
@@ -11596,13 +11596,13 @@
     "outcome": "Yes",
     "size": 1084.6615,
     "avgPrice": 0.7381,
-    "curPrice": 0.5875,
-    "currentValue": 637.2386,
+    "curPrice": 0.5895,
+    "currentValue": 639.4079,
     "asset": "114601905620399478366872883723128209209706772729401525531940325145395181519141",
     "fe": 1791357506
    }
   ],
-  "bid": 0.571,
+  "bid": 0.575,
   "ask": 0.604
  },
  {
@@ -11866,7 +11866,7 @@
    }
   ],
   "bid": 0.42,
-  "ask": 0.43
+  "ask": 0.44
  },
  {
   "conditionId": "0xf5487c7bcb8c9279c176ed5f2d011d5b446961dccb7da2bcfb726da901dd8710",
@@ -11961,15 +11961,15 @@
   ],
   "endDate": "2027-01-01",
   "icon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/who-will-leave-trump-administration-in-2025-I6Rk9u0UMDav.jpg",
-  "total": 1662.7562,
+  "total": 1703.2422,
   "holders": [
    {
     "trader": "paddaa",
     "outcome": "Yes",
     "size": 20842.977,
     "avgPrice": 0.0657,
-    "curPrice": 0.0525,
-    "currentValue": 1094.2562,
+    "curPrice": 0.0545,
+    "currentValue": 1135.9422,
     "asset": "95318256583777437631346128153654225207158579225342155308918548288152471101798",
     "fe": 1794638138
    },
@@ -11978,14 +11978,14 @@
     "outcome": "No",
     "size": 600.0,
     "avgPrice": 0.907,
-    "curPrice": 0.9475,
-    "currentValue": 568.5,
+    "curPrice": 0.9455,
+    "currentValue": 567.3,
     "asset": "9994333081977222221307486572610159434001378244252640409029429911193067276415",
     "fe": 1794638138
    }
   ],
   "bid": 0.049,
-  "ask": 0.056
+  "ask": 0.06
  },
  {
   "conditionId": "0x90eb090b7cfb854b88e4252c9c2a74dcc875558212b71c10dc86188323e3e5c3",
@@ -12212,15 +12212,15 @@
   ],
   "endDate": "2027-02-07",
   "icon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/nigeria-gov-27-delta-oborevwori-6429b7598f.jpg",
-  "total": 1145.0711000000001,
+  "total": 1137.9589,
   "holders": [
    {
     "trader": "archaic",
     "outcome": "Yes",
     "size": 722.4486,
     "avgPrice": 0.8383,
-    "curPrice": 0.805,
-    "currentValue": 581.5711,
+    "curPrice": 0.8,
+    "currentValue": 577.9589,
     "asset": "102954911882252404477413069789463675820351610107824462259920433337704442077967",
     "fe": 1787547697
    },
@@ -12229,56 +12229,14 @@
     "outcome": "Yes",
     "size": 700.0,
     "avgPrice": 0.0303,
-    "curPrice": 0.805,
-    "currentValue": 563.5,
+    "curPrice": 0.8,
+    "currentValue": 560.0,
     "asset": "102954911882252404477413069789463675820351610107824462259920433337704442077967",
     "fe": 1788553374
    }
   ],
   "bid": 0.75,
-  "ask": 0.86
- },
- {
-  "conditionId": "0x5000db8fa7252c00b65280a0c601d494e6765a464ca0842bc256d57e7e128245",
-  "title": "Will Mikaela Waltersson be the next Regional Board Chair of Region Halland?",
-  "slug": "will-mikaela-waltersson-be-the-next-regional-board-chair-of-region-halland-1786127813332",
-  "eventSlug": "next-regional-board-chair-of-halland-20260810082025176",
-  "tags": [
-   "Sweden",
-   "Politics",
-   "Elections",
-   "Global Elections",
-   "International Election Props",
-   "Sweden Regional Elections",
-   "Sweden Elections"
-  ],
-  "endDate": "2026-09-14",
-  "icon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/sweden-regional-2-mikaela-waltersson-c8d395c4b6.jpg",
-  "total": 1050.9254,
-  "holders": [
-   {
-    "trader": "paddaa",
-    "outcome": "Yes",
-    "size": 624.0989,
-    "avgPrice": 0.5716,
-    "curPrice": 0.8115,
-    "currentValue": 506.4563,
-    "asset": "89978116674613774026158652509003927432922802335027059564691128940422459889155",
-    "fe": 1788469939
-   },
-   {
-    "trader": "balthazar",
-    "outcome": "Yes",
-    "size": 670.1158,
-    "avgPrice": 0.0312,
-    "curPrice": 0.8125,
-    "currentValue": 544.4691,
-    "asset": "89978116674613774026158652509003927432922802335027059564691128940422459889155",
-    "fe": 1788356578
-   }
-  ],
-  "bid": 0.635,
-  "ask": 0.988
+  "ask": 0.85
  },
  {
   "conditionId": "0xe005ed1628e64a5c2ed02cf769d3541ef3425e625a891b969b3fc2f6f9f3be2f",
