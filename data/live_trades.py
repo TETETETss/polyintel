@@ -10,6 +10,23 @@ import concurrent.futures as cf
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 V2 = "https://data-api.polymarket.com/v2/"
+
+def portfolio_record(rows, cash):
+    """Open-position value plus stablecoin cash. Size % is position / this total."""
+    pos = 0.0
+    for x in rows or []:
+        if x.get("redeemable"):
+            continue
+        try:
+            pos += float(x.get("currentValue") or 0)
+        except (TypeError, ValueError):
+            continue
+    try:
+        cash_v = None if cash is None else float(cash)
+    except (TypeError, ValueError):
+        cash_v = None
+    pv = pos + (cash_v or 0)
+    return {"pv": round(pv, 2), "pos": round(pos, 2), "cash": None if cash_v is None else round(cash_v, 2)}
 LIVE_HOURS = float(os.environ.get("LIVE_HOURS", 36))
 LIVE_PAGES = int(os.environ.get("LIVE_PAGES", 3))
 LIVE_ROWS = int(os.environ.get("LIVE_ROWS", 120))

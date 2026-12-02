@@ -283,13 +283,22 @@ class LiveTradesTest(unittest.TestCase):
         self.assertIn('class="pbar', html)
         self.assertIn(">Value</th>", html)
         self.assertIn(">PnL</th>", html)
-        self.assertIn("function pnl(value,cost)", html)
-        self.assertIn(".toFixed(1)}%", html)
+        self.assertIn("function pnlUsd(value,cost)", html)
+        self.assertIn("function pnl(value,cost){return pnlUsd(value,cost)}", html)
+        self.assertIn(">Size %</th>", html)
+        self.assertIn("open positions + cash", html)
+        self.assertIn('class="wa-go"', html)
+        self.assertIn("function openTrader", html)
+        self.assertIn("white-space:nowrap", html)
+        self.assertNotIn(".toFixed(1)}%", html)
         self.assertNotIn("}$${f}", html)
         self.assertNotIn(">Status</th>", html)
         self.assertIn("let AV=__AV__", html)
-        self.assertIn("#grid td.tn,#v-inflows td.tn{width:34%;padding-right:8px;font-size:13px;font-weight:400;letter-spacing:0;line-height:1.35}", html)
-        self.assertIn("holding · ", html)
+        self.assertIn("#grid td.tn,#v-inflows td.tn{width:auto;padding-right:6px;font-size:13px;font-weight:400;letter-spacing:0;line-height:1.35}", html)
+        self.assertIn('class="tscroll"', html)
+        self.assertIn(" holding", html)
+        self.assertIn(" buying", html)
+        self.assertIn(" new", html)
         self.assertIn("m.yavg", html)
         self.assertIn("__INFLOW__", html)
         self.assertNotIn(">Top Inflows</a>", html)
@@ -321,6 +330,16 @@ class LiveTradesTest(unittest.TestCase):
             {"conditionId": "0x" + "cd" * 32, "size": 40, "redeemable": True},
         ]}
         self.assertEqual(lt.open_conditions(raw), {cid})
+        book = lt.portfolio_record([
+            {"currentValue": 100.126, "redeemable": False},
+            {"currentValue": 40, "redeemable": True},
+            {"currentValue": "5.5", "redeemable": False},
+        ], 20)
+        self.assertEqual(book["pos"], 105.63)
+        self.assertEqual(book["cash"], 20)
+        self.assertEqual(book["pv"], 125.63)
+        self.assertEqual(lt.portfolio_record([{"currentValue": 3}], None)["pv"], 3)
+        self.assertIsNone(lt.portfolio_record([{"currentValue": 3}], None)["cash"])
 
     def test_build_injects_live_tokens_and_refresh_keeps_v2_positions(self):
         build = (ROOT / "build.py").read_text(encoding="utf-8")
@@ -331,6 +350,9 @@ class LiveTradesTest(unittest.TestCase):
         self.assertIn("__INFLOW__", build)
         self.assertIn("__AV__", build)
         self.assertIn("wallet_avatars", build)
+        self.assertIn("data/portfolios.json", build)
+        self.assertIn("portfolio_record", refresh)
+        self.assertIn("wallet_cash", refresh)
         self.assertIn("profileImage", build)
         self.assertIn("publish_inflows", refresh)
         self.assertIn("data/live.json", build)

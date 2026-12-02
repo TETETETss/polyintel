@@ -78,10 +78,21 @@ for m in out:
         t['sh'], t['avg'], t['val'] = _r(t.get('sh'), 2), _r(t.get('avg'), 4), _r(t.get('val'), 2)
 def _traders():
     tr = json.load(open('traders.json'))
+    books = {}
+    if os.path.exists('data/portfolios.json'):
+        try: books = json.load(open('data/portfolios.json'))
+        except Exception: books = {}
     for t in tr:
         if isinstance(t.get('pnl'), float): t['pnl'] = round(t['pnl'], 2)
         if isinstance(t.get('mpnl'), float): t['mpnl'] = round(t['mpnl'], 2)
         if isinstance(t.get('s'), list): t['s'] = [round(x) if isinstance(x, float) else x for x in t['s']]
+        rec = books.get(t.get('n')) if isinstance(books, dict) else None
+        if isinstance(rec, dict):
+            try:
+                pv = float(rec.get('pv'))
+            except (TypeError, ValueError):
+                pv = 0
+            if pv > 0: t['pv'] = round(pv, 2)
     return tr
 _av=wallet_avatars()
 html=open('tpl.html').read().replace('__AV__',_js(_av)).replace('__INFLOW__',_js(_in)).replace('__NLIVE__',str(len(_live))).replace('__LIVE__',_js(_live)).replace('__DATA__',_js(out)).replace('__TRADERS__',_js(_traders())).replace('{{BUILT}}',__import__('datetime').datetime.now(__import__('datetime').timezone.utc).strftime('%Y-%m-%dT%H:%M:%SZ')).replace('{{NTRADERS}}',str(len(json.load(open('data/wallets.json')))))
