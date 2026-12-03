@@ -1,5 +1,1003 @@
 [
  {
+  "a": "0x1f0a343513aa6060488fabe96960e6d1e177f7aa",
+  "n": "archaic",
+  "avatar": "https://polymarket-upload.s3.us-east-2.amazonaws.com/d_d_usepic_b134fd85-ac75-4474-b983-d5196b546338_1739983370667.webp",
+  "t": "Trump out as President before 2027?",
+  "url": "https://polymarket.com/event/trump-out-as-president-before-2027",
+  "img": "https://polymarket-upload.s3.us-east-2.amazonaws.com/trump-out-as-president-by-march-31-c3SENQhH7Ao1.jpg",
+  "cid": "0x48b0b0bca515f68fccf95af4793dbd0edbfec1f8ec6e8df2c0f69ba74f8c4722",
+  "slug": "trump-out-as-president-before-2027",
+  "side": "SELL",
+  "out": "No",
+  "price": 0.985,
+  "usd": 954.53,
+  "shares": 969.07,
+  "ts": 1796326135,
+  "held": 6498.62,
+  "heldUsd": 6401.14,
+  "peak": 8101.81,
+  "chip": "Against",
+  "split": "3/3",
+  "arrow": "",
+  "fills": [],
+  "id": 0
+ },
+ {
+  "a": "0x5a218c7ad04135830a45c41aaed7294df7809318",
+  "n": "balthazar",
+  "avatar": "https://polymarket-upload.s3.us-east-2.amazonaws.com/profile-image-1873784-90701920-ed3d-4d2c-bfee-9129b7f735a0.gif",
+  "t": "Will G2 Win the PGL Major Singapore 2026?",
+  "url": "https://polymarket.com/event/pgl-major-singapore-2026-winner-1793811600000/will-g2-win-the-pgl-major-singapore-2026-1793811600000",
+  "img": "https://polymarket-upload.s3.us-east-2.amazonaws.com/team_logos/esports/cs2/G2-Zk4FTuJ-BY9o.png",
+  "cid": "0x1a2d553deb4eaa939d1c4fdccd6b2d09ac98cf94fd0f7ad9397821051a4b92eb",
+  "slug": "will-g2-win-the-pgl-major-singapore-2026-1793811600000",
+  "side": "BUY",
+  "out": "No",
+  "price": 0.9651,
+  "usd": 135.12,
+  "shares": 140.0,
+  "ts": 1796326087,
+  "held": 140.0,
+  "heldUsd": 137.13,
+  "peak": 160.0,
+  "chip": "Exited",
+  "split": "",
+  "arrow": "\u2193",
+  "fills": [
+   {
+    "ts": 1796326033,
+    "usd": 29.52,
+    "shares": 30.0,
+    "price": 0.983
+   },
+   {
+    "ts": 1796326087,
+    "usd": 105.6,
+    "shares": 110.0,
+    "price": 0.96
+   }
+  ],
+  "id": 1
+ },
+ {
+  "a": "0x5a218c7ad04135830a45c41aaed7294df7809318",
+  "n": "balthazar",
+  "avatar": "https://polymarket-upload.s3.us-east-2.amazonaws.com/profile-image-1873784-90701920-ed3d-4d2c-bfee-9129b7f735a0.gif",
+  "t": "Will FUT Win the PGL Major Singapore 2026?",
+  "url": "https://polymarket.com/event/pgl-major-singapore-2026-winner-1793811600000/will-fut-win-the-pgl-major-singapore-2026-1793811600000",
+  "img": "https://polymarket-upload.s3.us-east-2.amazonaws.com/FUT-b3b17bd91e.png",
+  "cid": "0x44048ad73ea26ad044d02fdd90dc32c18a361bfe4a1fbeddb5a3adbf9c21ac90",
+  "slug": "will-fut-win-the-pgl-major-singapore-2026-1793811600000",
+  "side": "BUY",
+  "out": "No",
+  "price": 0.8795,
+  "usd": 123.13,
+  "shares": 140.0,
+  "ts": 1796326087,
+  "held": 140.0,
+  "heldUsd": 122.29,
+  "peak": 160.0,
+  "chip": "Exited",
+  "split": "",
+  "arrow": "\u2193",
+  "fills": [
+   {
+    "ts": 1796326033,
+    "usd": 26.39,
+    "shares": 30.0,
+    "price": 0.874
+   },
+   {
+    "ts": 1796326087,
+    "usd": 96.75,
+    "shares": 110.0,
+    "price": 0.874
+   }
+  ],
+  "id": 2
+ },
+ {
+  "a": "0x5a218c7ad04135830a45c41aaed7294df7809318",
+  "n": "balthazar",
+  "avatar": "https://polymarket-upload.s3.us-east-2.amazonaws.com/profile-image-1873784-90701920-ed3d-4d2c-bfee-9129b7f735a0.gif",
+  "t": "Will MOUZ Win the PGL Major Singapore 2026?",
+  "url": "https://polymarket.com/event/pgl-major-singapore-2026-winner-1793811600000/will-mouz-win-the-pgl-major-singapore-2026-1793811600000",
+  "img": "https://polymarket-upload.s3.us-east-2.amazonaws.com/team_logos/esports/cs2/MOUZ-npvEbx86rfua.png",
+  "cid": "0x4c9768a3b6d895257862abf73f2afda865f97015ae7393ea1ed26698cc9a7170",
+  "slug": "will-mouz-win-the-pgl-major-singapore-2026-1793811600000",
+  "side": "BUY",
+  "out": "No",
+  "price": 0.8647,
+  "usd": 121.06,
+  "shares": 140.0,
+  "ts": 1796326087,
+  "held": 140.0,
+  "heldUsd": 119.7,
+  "peak": 160.0,
+  "chip": "Exited",
+  "split": "",
+  "arrow": "\u2193",
+  "fills": [
+   {
+    "ts": 1796326033,
+    "usd": 25.8,
+    "shares": 30.0,
+    "price": 0.86
+   },
+   {
+    "ts": 1796326087,
+    "usd": 95.26,
+    "shares": 110.0,
+    "price": 0.86
+   }
+  ],
+  "id": 3
+ },
+ {
+  "a": "0x5a218c7ad04135830a45c41aaed7294df7809318",
+  "n": "balthazar",
+  "avatar": "https://polymarket-upload.s3.us-east-2.amazonaws.com/profile-image-1873784-90701920-ed3d-4d2c-bfee-9129b7f735a0.gif",
+  "t": "Will Ninjas in Pyjamas Win the PGL Major Singapore 2026?",
+  "url": "https://polymarket.com/event/pgl-major-singapore-2026-winner-1793811600000/will-ninjas-in-pyjamas-win-the-pgl-major-singapore-2026-1793811600000",
+  "img": "https://polymarket-upload.s3.us-east-2.amazonaws.com/will-ninjas-in-pyjamas-win-blast-bounty-2026-split-2-20260708212559529-qWXkSRHk3Krw.jpg",
+  "cid": "0x53f45146306177ff40486d00fb9166bdaa9f81ee617fcf7ac378f61a027c5a99",
+  "slug": "will-ninjas-in-pyjamas-win-the-pgl-major-singapore-2026-1793811600000",
+  "side": "BUY",
+  "out": "No",
+  "price": 0.9966,
+  "usd": 139.52,
+  "shares": 140.0,
+  "ts": 1796326087,
+  "held": 140.0,
+  "heldUsd": 139.51,
+  "peak": 160.0,
+  "chip": "Exited",
+  "split": "",
+  "arrow": "\u2193",
+  "fills": [
+   {
+    "ts": 1796326033,
+    "usd": 29.89,
+    "shares": 30.0,
+    "price": 0.996
+   },
+   {
+    "ts": 1796326087,
+    "usd": 109.63,
+    "shares": 110.0,
+    "price": 0.9965
+   }
+  ],
+  "id": 4
+ },
+ {
+  "a": "0x5a218c7ad04135830a45c41aaed7294df7809318",
+  "n": "balthazar",
+  "avatar": "https://polymarket-upload.s3.us-east-2.amazonaws.com/profile-image-1873784-90701920-ed3d-4d2c-bfee-9129b7f735a0.gif",
+  "t": "Will Spirit Win the PGL Major Singapore 2026?",
+  "url": "https://polymarket.com/event/pgl-major-singapore-2026-winner-1793811600000/will-spirit-win-the-pgl-major-singapore-2026-1793811600000",
+  "img": "https://polymarket-upload.s3.us-east-2.amazonaws.com/team_logos/esports/cs2/Spirit-Lo5xnoaRCKvn.png",
+  "cid": "0x66f5ed73ffd41546d8ff8d5beef28bf9c2b78a96414c0e769ea9c7de0d6254c3",
+  "slug": "will-spirit-win-the-pgl-major-singapore-2026-1793811600000",
+  "side": "BUY",
+  "out": "No",
+  "price": 0.8057,
+  "usd": 112.8,
+  "shares": 140.0,
+  "ts": 1796326087,
+  "held": 140.0,
+  "heldUsd": 112.7,
+  "peak": 160.0,
+  "chip": "Exited",
+  "split": "",
+  "arrow": "\u2193",
+  "fills": [
+   {
+    "ts": 1796326033,
+    "usd": 23.95,
+    "shares": 30.0,
+    "price": 0.79
+   },
+   {
+    "ts": 1796326087,
+    "usd": 88.85,
+    "shares": 110.0,
+    "price": 0.7997
+   }
+  ],
+  "id": 5
+ },
+ {
+  "a": "0x5a218c7ad04135830a45c41aaed7294df7809318",
+  "n": "balthazar",
+  "avatar": "https://polymarket-upload.s3.us-east-2.amazonaws.com/profile-image-1873784-90701920-ed3d-4d2c-bfee-9129b7f735a0.gif",
+  "t": "Will FURIA Win the PGL Major Singapore 2026?",
+  "url": "https://polymarket.com/event/pgl-major-singapore-2026-winner-1793811600000/will-furia-win-the-pgl-major-singapore-2026-1793811600000",
+  "img": "https://polymarket-upload.s3.us-east-2.amazonaws.com/team_logos/esports/cs2/FURIA-byL0fn-Ev6sf.png",
+  "cid": "0x6e5b18328f3cabd4346eaa6be8beaed29ab8964824b8658443ae4e6b7999222b",
+  "slug": "will-furia-win-the-pgl-major-singapore-2026-1793811600000",
+  "side": "BUY",
+  "out": "No",
+  "price": 0.8371,
+  "usd": 92.08,
+  "shares": 110.0,
+  "ts": 1796326087,
+  "held": 110.04,
+  "heldUsd": 90.78,
+  "peak": 129.99,
+  "chip": "First",
+  "split": "",
+  "arrow": "\u2191",
+  "fills": [],
+  "id": 6
+ },
+ {
+  "a": "0x5a218c7ad04135830a45c41aaed7294df7809318",
+  "n": "balthazar",
+  "avatar": "https://polymarket-upload.s3.us-east-2.amazonaws.com/profile-image-1873784-90701920-ed3d-4d2c-bfee-9129b7f735a0.gif",
+  "t": "Will Aurora Win the PGL Major Singapore 2026?",
+  "url": "https://polymarket.com/event/pgl-major-singapore-2026-winner-1793811600000/will-aurora-win-the-pgl-major-singapore-2026-1793811600000",
+  "img": "https://polymarket-upload.s3.us-east-2.amazonaws.com/team_logos/esports/cs2/cs-go_aurora%20gaming_131505.png",
+  "cid": "0x7606fc5cb70e53deac40b8b2fe2cc7b5d75d18f8152993daa5b7a43e575848da",
+  "slug": "will-aurora-win-the-pgl-major-singapore-2026-1793811600000",
+  "side": "BUY",
+  "out": "No",
+  "price": 0.9962,
+  "usd": 139.47,
+  "shares": 140.0,
+  "ts": 1796326087,
+  "held": 140.0,
+  "heldUsd": 139.37,
+  "peak": 160.0,
+  "chip": "First",
+  "split": "",
+  "arrow": "\u2191",
+  "fills": [
+   {
+    "ts": 1796326033,
+    "usd": 29.89,
+    "shares": 30.0,
+    "price": 0.996
+   },
+   {
+    "ts": 1796326087,
+    "usd": 109.58,
+    "shares": 110.0,
+    "price": 0.996
+   }
+  ],
+  "id": 7
+ },
+ {
+  "a": "0x5a218c7ad04135830a45c41aaed7294df7809318",
+  "n": "balthazar",
+  "avatar": "https://polymarket-upload.s3.us-east-2.amazonaws.com/profile-image-1873784-90701920-ed3d-4d2c-bfee-9129b7f735a0.gif",
+  "t": "Will Astralis Win the PGL Major Singapore 2026?",
+  "url": "https://polymarket.com/event/pgl-major-singapore-2026-winner-1793811600000/will-astralis-win-the-pgl-major-singapore-2026-1793811600000",
+  "img": "https://polymarket-upload.s3.us-east-2.amazonaws.com/astralis-de805bc776.png",
+  "cid": "0x937f922b4bcfefea26dd5157cd6670c0f7c09c0004827da67ca809e7520be750",
+  "slug": "will-astralis-win-the-pgl-major-singapore-2026-1793811600000",
+  "side": "BUY",
+  "out": "No",
+  "price": 0.9981,
+  "usd": 139.73,
+  "shares": 140.0,
+  "ts": 1796326087,
+  "held": 140.0,
+  "heldUsd": 139.65,
+  "peak": 160.0,
+  "chip": "Exited",
+  "split": "",
+  "arrow": "\u2193",
+  "fills": [
+   {
+    "ts": 1796326033,
+    "usd": 29.94,
+    "shares": 30.0,
+    "price": 0.998
+   },
+   {
+    "ts": 1796326087,
+    "usd": 109.79,
+    "shares": 110.0,
+    "price": 0.998
+   }
+  ],
+  "id": 8
+ },
+ {
+  "a": "0x5a218c7ad04135830a45c41aaed7294df7809318",
+  "n": "balthazar",
+  "avatar": "https://polymarket-upload.s3.us-east-2.amazonaws.com/profile-image-1873784-90701920-ed3d-4d2c-bfee-9129b7f735a0.gif",
+  "t": "Will BB Team (BetBoom) Win the PGL Major Singapore 2026?",
+  "url": "https://polymarket.com/event/pgl-major-singapore-2026-winner-1793811600000/will-betboom-win-the-pgl-major-singapore-2026-1793811600000",
+  "img": "https://polymarket-upload.s3.us-east-2.amazonaws.com/team_logos/esports/cs2/cs-go_betboom%20team_133458.png",
+  "cid": "0xa25cce9c883f8490b3754f0484d38c6ad4ebbaa8966f99e6afe2efff95767c35",
+  "slug": "will-betboom-win-the-pgl-major-singapore-2026-1793811600000",
+  "side": "BUY",
+  "out": "No",
+  "price": 0.9952,
+  "usd": 139.33,
+  "shares": 140.0,
+  "ts": 1796326087,
+  "held": 140.0,
+  "heldUsd": 138.95,
+  "peak": 160.0,
+  "chip": "Exited",
+  "split": "",
+  "arrow": "\u2193",
+  "fills": [
+   {
+    "ts": 1796326033,
+    "usd": 29.86,
+    "shares": 30.0,
+    "price": 0.995
+   },
+   {
+    "ts": 1796326087,
+    "usd": 109.48,
+    "shares": 110.0,
+    "price": 0.995
+   }
+  ],
+  "id": 9
+ },
+ {
+  "a": "0x5a218c7ad04135830a45c41aaed7294df7809318",
+  "n": "balthazar",
+  "avatar": "https://polymarket-upload.s3.us-east-2.amazonaws.com/profile-image-1873784-90701920-ed3d-4d2c-bfee-9129b7f735a0.gif",
+  "t": "Will Falcons Win the PGL Major Singapore 2026?",
+  "url": "https://polymarket.com/event/pgl-major-singapore-2026-winner-1793811600000/will-falcons-win-the-pgl-major-singapore-2026-1793811600000",
+  "img": "https://polymarket-upload.s3.us-east-2.amazonaws.com/team_logos/esports/cs2/Team%20Falcons-QLTkg4GK7JZe.png",
+  "cid": "0xbc2af47917821a762e7eb7c3c206bfd5def49b3c4d29190dd9f37518f04fabe4",
+  "slug": "will-falcons-win-the-pgl-major-singapore-2026-1793811600000",
+  "side": "BUY",
+  "out": "No",
+  "price": 0.9333,
+  "usd": 130.66,
+  "shares": 140.0,
+  "ts": 1796326087,
+  "held": 140.0,
+  "heldUsd": 129.5,
+  "peak": 160.0,
+  "chip": "Exited",
+  "split": "",
+  "arrow": "\u2193",
+  "fills": [
+   {
+    "ts": 1796326033,
+    "usd": 28.0,
+    "shares": 30.0,
+    "price": 0.93
+   },
+   {
+    "ts": 1796326087,
+    "usd": 102.66,
+    "shares": 110.0,
+    "price": 0.93
+   }
+  ],
+  "id": 10
+ },
+ {
+  "a": "0x5a218c7ad04135830a45c41aaed7294df7809318",
+  "n": "balthazar",
+  "avatar": "https://polymarket-upload.s3.us-east-2.amazonaws.com/profile-image-1873784-90701920-ed3d-4d2c-bfee-9129b7f735a0.gif",
+  "t": "Will THE ONE (1win) Win the PGL Major Singapore 2026?",
+  "url": "https://polymarket.com/event/pgl-major-singapore-2026-winner-1793811600000/will-1win-win-the-pgl-major-singapore-2026-1793811600000",
+  "img": "https://polymarket-upload.s3.us-east-2.amazonaws.com/team_logos/esports/cs2/1WIN-IrZHKVXhvDy7.png",
+  "cid": "0xc213d825f293770a581d0c6ded5a85bc12737edf8b97f5ca0a2f6c846fd16b81",
+  "slug": "will-1win-win-the-pgl-major-singapore-2026-1793811600000",
+  "side": "BUY",
+  "out": "No",
+  "price": 0.9762,
+  "usd": 136.67,
+  "shares": 140.0,
+  "ts": 1796326087,
+  "held": 140.0,
+  "heldUsd": 136.43,
+  "peak": 140.0,
+  "chip": "Exited",
+  "split": "",
+  "arrow": "\u2193",
+  "fills": [
+   {
+    "ts": 1796326033,
+    "usd": 29.29,
+    "shares": 30.0,
+    "price": 0.975
+   },
+   {
+    "ts": 1796326087,
+    "usd": 107.38,
+    "shares": 110.0,
+    "price": 0.975
+   }
+  ],
+  "id": 11
+ },
+ {
+  "a": "0x5a218c7ad04135830a45c41aaed7294df7809318",
+  "n": "balthazar",
+  "avatar": "https://polymarket-upload.s3.us-east-2.amazonaws.com/profile-image-1873784-90701920-ed3d-4d2c-bfee-9129b7f735a0.gif",
+  "t": "Will Legacy Win the PGL Major Singapore 2026?",
+  "url": "https://polymarket.com/event/pgl-major-singapore-2026-winner-1793811600000/will-legacy-win-the-pgl-major-singapore-2026-1793811600000",
+  "img": "https://polymarket-upload.s3.us-east-2.amazonaws.com/team_logos/esports/cs2/cs-go_legacy_133708.png",
+  "cid": "0xc51e12a9f65c3a06d7a96d9f00c406d94acd780683b6b012f30aeb844e2e539a",
+  "slug": "will-legacy-win-the-pgl-major-singapore-2026-1793811600000",
+  "side": "BUY",
+  "out": "No",
+  "price": 0.9952,
+  "usd": 139.33,
+  "shares": 140.0,
+  "ts": 1796326087,
+  "held": 140.0,
+  "heldUsd": 139.23,
+  "peak": 160.0,
+  "chip": "Exited",
+  "split": "",
+  "arrow": "\u2193",
+  "fills": [
+   {
+    "ts": 1796326033,
+    "usd": 29.86,
+    "shares": 30.0,
+    "price": 0.995
+   },
+   {
+    "ts": 1796326087,
+    "usd": 109.48,
+    "shares": 110.0,
+    "price": 0.995
+   }
+  ],
+  "id": 12
+ },
+ {
+  "a": "0x5a218c7ad04135830a45c41aaed7294df7809318",
+  "n": "balthazar",
+  "avatar": "https://polymarket-upload.s3.us-east-2.amazonaws.com/profile-image-1873784-90701920-ed3d-4d2c-bfee-9129b7f735a0.gif",
+  "t": "Will Nemiga Win the PGL Major Singapore 2026?",
+  "url": "https://polymarket.com/event/pgl-major-singapore-2026-winner-1793811600000/will-nemiga-win-the-pgl-major-singapore-2026-1793811600000",
+  "img": "https://polymarket-upload.s3.us-east-2.amazonaws.com/will-nemiga-win-blast-bounty-2026-split-2-20260708212559544-9bZU5fx3Df5m.png",
+  "cid": "0xcd1b857f4682d4f686d3909c408250aac51660a88edce1909654c69c80faf15b",
+  "slug": "will-nemiga-win-the-pgl-major-singapore-2026-1793811600000",
+  "side": "BUY",
+  "out": "No",
+  "price": 0.9952,
+  "usd": 139.33,
+  "shares": 140.0,
+  "ts": 1796326087,
+  "held": 140.0,
+  "heldUsd": 139.23,
+  "peak": 160.0,
+  "chip": "Exited",
+  "split": "",
+  "arrow": "\u2193",
+  "fills": [
+   {
+    "ts": 1796326033,
+    "usd": 29.86,
+    "shares": 30.0,
+    "price": 0.995
+   },
+   {
+    "ts": 1796326087,
+    "usd": 109.48,
+    "shares": 110.0,
+    "price": 0.995
+   }
+  ],
+  "id": 13
+ },
+ {
+  "a": "0x5a218c7ad04135830a45c41aaed7294df7809318",
+  "n": "balthazar",
+  "avatar": "https://polymarket-upload.s3.us-east-2.amazonaws.com/profile-image-1873784-90701920-ed3d-4d2c-bfee-9129b7f735a0.gif",
+  "t": "Will the next Claude Opus model (5.6+) be released on December 29, 2026?",
+  "url": "https://polymarket.com/event/next-claude-opus-5pt6-released-onptptpt-20261127/will-the-next-claude-opus-model-5pt6-be-released-on-december-29-2026",
+  "img": "https://polymarket-upload.s3.us-east-2.amazonaws.com/claude-4pt7-released-by-LSHFPBEUsncm.png",
+  "cid": "0x453289088015e38566114c2a6b2174822d09df2b9ed2172fa5a0e7cab6f81d26",
+  "slug": "will-the-next-claude-opus-model-5pt6-be-released-on-december-29-2026",
+  "side": "BUY",
+  "out": "No",
+  "price": 0.9879,
+  "usd": 29.63,
+  "shares": 29.99,
+  "ts": 1796326077,
+  "held": 29.99,
+  "heldUsd": 22.46,
+  "peak": 29.99,
+  "chip": "First",
+  "split": "",
+  "arrow": "\u2191",
+  "fills": [],
+  "id": 14
+ },
+ {
+  "a": "0x5a218c7ad04135830a45c41aaed7294df7809318",
+  "n": "balthazar",
+  "avatar": "https://polymarket-upload.s3.us-east-2.amazonaws.com/profile-image-1873784-90701920-ed3d-4d2c-bfee-9129b7f735a0.gif",
+  "t": "Next Claude Opus (5.6+) released by December 31, 2026?",
+  "url": "https://polymarket.com/event/next-claude-opus-released-byptptpt-20260923144500000/next-claude-opus-released-by-december-31-2026",
+  "img": "https://polymarket-upload.s3.us-east-2.amazonaws.com/claude-4pt7-released-by-LSHFPBEUsncm.png",
+  "cid": "0xa80ee0a13b4b5d5b5c45286bc0b4d9ae541db014991e57bc77f7f38f90708dee",
+  "slug": "next-claude-opus-released-by-december-31-2026",
+  "side": "BUY",
+  "out": "Yes",
+  "price": 0.7265,
+  "usd": 21.79,
+  "shares": 30.0,
+  "ts": 1796326077,
+  "held": 30.0,
+  "heldUsd": 21.11,
+  "peak": 30.0,
+  "chip": "First",
+  "split": "",
+  "arrow": "\u2191",
+  "fills": [],
+  "id": 15
+ },
+ {
+  "a": "0x5a218c7ad04135830a45c41aaed7294df7809318",
+  "n": "balthazar",
+  "avatar": "https://polymarket-upload.s3.us-east-2.amazonaws.com/profile-image-1873784-90701920-ed3d-4d2c-bfee-9129b7f735a0.gif",
+  "t": "Will the next Claude Opus model (5.6+) be released on December 31, 2026?",
+  "url": "https://polymarket.com/event/next-claude-opus-5pt6-released-onptptpt-20261127/will-the-next-claude-opus-model-5pt6-be-released-on-december-31-2026",
+  "img": "https://polymarket-upload.s3.us-east-2.amazonaws.com/claude-4pt7-released-by-LSHFPBEUsncm.png",
+  "cid": "0xce73ccfaa71a630989f561802b70356e9fe6b17fd7eacd3d9071ca458988bbf4",
+  "slug": "will-the-next-claude-opus-model-5pt6-be-released-on-december-31-2026",
+  "side": "BUY",
+  "out": "No",
+  "price": 0.9952,
+  "usd": 29.86,
+  "shares": 30.0,
+  "ts": 1796326077,
+  "held": 30.0,
+  "heldUsd": 24.09,
+  "peak": 30.0,
+  "chip": "First",
+  "split": "",
+  "arrow": "\u2191",
+  "fills": [],
+  "id": 16
+ },
+ {
+  "a": "0x5a218c7ad04135830a45c41aaed7294df7809318",
+  "n": "balthazar",
+  "avatar": "https://polymarket-upload.s3.us-east-2.amazonaws.com/profile-image-1873784-90701920-ed3d-4d2c-bfee-9129b7f735a0.gif",
+  "t": "Will the next Claude Opus model (5.6+) be released on December 28, 2026?",
+  "url": "https://polymarket.com/event/next-claude-opus-5pt6-released-onptptpt-20261127/will-the-next-claude-opus-model-5pt6-be-released-on-december-28-2026",
+  "img": "https://polymarket-upload.s3.us-east-2.amazonaws.com/claude-4pt7-released-by-LSHFPBEUsncm.png",
+  "cid": "0xea4693f388be8f3c1826078efe941c9c352eac77217e6838c5ccf5b064e3b03c",
+  "slug": "will-the-next-claude-opus-model-5pt6-be-released-on-december-28-2026",
+  "side": "BUY",
+  "out": "No",
+  "price": 0.9886,
+  "usd": 29.66,
+  "shares": 30.0,
+  "ts": 1796326077,
+  "held": 30.0,
+  "heldUsd": 24.87,
+  "peak": 30.0,
+  "chip": "First",
+  "split": "",
+  "arrow": "\u2191",
+  "fills": [],
+  "id": 17
+ },
+ {
+  "a": "0x5a218c7ad04135830a45c41aaed7294df7809318",
+  "n": "balthazar",
+  "avatar": "https://polymarket-upload.s3.us-east-2.amazonaws.com/profile-image-1873784-90701920-ed3d-4d2c-bfee-9129b7f735a0.gif",
+  "t": "Will there be no next Claude Opus model (5.6+) release by December 27, 2026?",
+  "url": "https://polymarket.com/event/when-will-the-next-claude-opus-model-5pt6-be-released-20261127/will-there-be-no-next-claude-opus-model-5pt6-release-by-december-27-2026",
+  "img": "https://polymarket-upload.s3.us-east-2.amazonaws.com/claude-4pt7-released-by-LSHFPBEUsncm.png",
+  "cid": "0xf4d6f66157f8466b124ddc21ff7e26cf4786522f798790c79d0b8fe6676daa28",
+  "slug": "will-there-be-no-next-claude-opus-model-5pt6-release-by-december-27-2026",
+  "side": "BUY",
+  "out": "Yes",
+  "price": 0.26,
+  "usd": 7.8,
+  "shares": 30.0,
+  "ts": 1796326077,
+  "held": 30.0,
+  "heldUsd": 10.65,
+  "peak": 30.0,
+  "chip": "First",
+  "split": "",
+  "arrow": "\u2191",
+  "fills": [],
+  "id": 18
+ },
+ {
+  "a": "0x5a218c7ad04135830a45c41aaed7294df7809318",
+  "n": "balthazar",
+  "avatar": "https://polymarket-upload.s3.us-east-2.amazonaws.com/profile-image-1873784-90701920-ed3d-4d2c-bfee-9129b7f735a0.gif",
+  "t": "Will Natus Vincere Win the PGL Major Singapore 2026?",
+  "url": "https://polymarket.com/event/pgl-major-singapore-2026-winner-1793811600000/will-natus-vincere-win-the-pgl-major-singapore-2026-1793811600000",
+  "img": "https://polymarket-upload.s3.us-east-2.amazonaws.com/team_logos/esports/cs2/Natus%20Vincere-8yqgYT2hHPx8.png",
+  "cid": "0xfd33bb051d9c316b6f1d23a53c9765ca93c91bdd1599f04760fc68d38549ab13",
+  "slug": "will-natus-vincere-win-the-pgl-major-singapore-2026-1793811600000",
+  "side": "BUY",
+  "out": "No",
+  "price": 0.9428,
+  "usd": 28.28,
+  "shares": 30.0,
+  "ts": 1796326033,
+  "held": 30.0,
+  "heldUsd": 28.39,
+  "peak": 50.0,
+  "chip": "Exited",
+  "split": "",
+  "arrow": "\u2193",
+  "fills": [],
+  "id": 19
+ },
+ {
+  "a": "0x60a92c8620846d81f5ea17b0564e0d4b7c545a71",
+  "n": "paddaa",
+  "avatar": "https://polymarket-upload.s3.us-east-2.amazonaws.com/profile-image-3154451-d1120fcc-6e76-4148-b6a3-3622eebeee2e.jpeg",
+  "t": "Will Roy Cooper be TIME Person of the Year 2026?",
+  "url": "https://polymarket.com/event/time-person-of-the-year-2026/will-roy-cooper-be-time-person-of-the-year-2026",
+  "img": "https://polymarket-upload.s3.us-east-2.amazonaws.com/time-2024-person-of-the-year-opFCUnLfR7Sv.png",
+  "cid": "0x9a4ed5081c440aa7e04172506e68e2755c27d32f8b2abd81f48739db34e40b92",
+  "slug": "will-roy-cooper-be-time-person-of-the-year-2026",
+  "side": "BUY",
+  "out": "No",
+  "price": 0.8811,
+  "usd": 1071.58,
+  "shares": 1216.24,
+  "ts": 1796326032,
+  "held": 1216.24,
+  "heldUsd": 1088.53,
+  "peak": 1216.24,
+  "chip": "First",
+  "split": "",
+  "arrow": "\u2191",
+  "fills": [],
+  "id": 20
+ },
+ {
+  "a": "0x60a92c8620846d81f5ea17b0564e0d4b7c545a71",
+  "n": "paddaa",
+  "avatar": "https://polymarket-upload.s3.us-east-2.amazonaws.com/profile-image-3154451-d1120fcc-6e76-4148-b6a3-3622eebeee2e.jpeg",
+  "t": "Will Dario Amodei be TIME Person of the Year 2026?",
+  "url": "https://polymarket.com/event/time-person-of-the-year-2026/will-dario-amodei-be-time-person-of-the-year-2026",
+  "img": "https://polymarket-upload.s3.us-east-2.amazonaws.com/time-2024-person-of-the-year-opFCUnLfR7Sv.png",
+  "cid": "0x2ec3186c25af8ca0e431db6fee3513489f6eddd7242c42eee59931b483d766ce",
+  "slug": "will-dario-amodei-be-time-person-of-the-year-2026",
+  "side": "SELL",
+  "out": "No",
+  "price": 0.9435,
+  "usd": 6038.22,
+  "shares": 6400.0,
+  "ts": 1796325957,
+  "held": 3136.38,
+  "heldUsd": 2940.36,
+  "peak": 9536.38,
+  "chip": "Against",
+  "split": "3/3",
+  "arrow": "\u2191",
+  "fills": [],
+  "id": 21
+ },
+ {
+  "a": "0x9ad091ca2e8f1bd69f27662edcb49dceeaa5bf3d",
+  "n": "PaddyAlpha",
+  "avatar": "https://polymarket-upload.s3.us-east-2.amazonaws.com/profile-image-1240150-021c4d43-6f52-420d-a457-6c631c9d922d.gif",
+  "t": "Will Benjamin Netanyahu be the next Prime Minister of Israel?",
+  "url": "https://polymarket.com/event/who-will-be-the-next-prime-minister-of-israel-after-the-next-election/will-benjamin-netanyahu-be-the-next-prime-minister-of-israel",
+  "img": "https://polymarket-upload.s3.us-east-2.amazonaws.com/israel-benjamin-netanyahu-9221e795d7.jpg",
+  "cid": "0x7586a96520578acaaaa4ea84a2582f197f84255da1f3392a7aa300386c187b37",
+  "slug": "will-benjamin-netanyahu-be-the-next-prime-minister-of-israel",
+  "side": "SELL",
+  "out": "Yes",
+  "price": 0.1115,
+  "usd": 22.86,
+  "shares": 205.0,
+  "ts": 1796325856,
+  "held": 929.61,
+  "heldUsd": 100.86,
+  "peak": 1137.61,
+  "chip": "With",
+  "split": "8/10",
+  "arrow": "\u2191",
+  "fills": [],
+  "id": 22
+ },
+ {
+  "a": "0x1f0a343513aa6060488fabe96960e6d1e177f7aa",
+  "n": "archaic",
+  "avatar": "https://polymarket-upload.s3.us-east-2.amazonaws.com/d_d_usepic_b134fd85-ac75-4474-b983-d5196b546338_1739983370667.webp",
+  "t": "Will Benjamin Netanyahu be the next Prime Minister of Israel?",
+  "url": "https://polymarket.com/event/who-will-be-the-next-prime-minister-of-israel-after-the-next-election/will-benjamin-netanyahu-be-the-next-prime-minister-of-israel",
+  "img": "https://polymarket-upload.s3.us-east-2.amazonaws.com/israel-benjamin-netanyahu-9221e795d7.jpg",
+  "cid": "0x7586a96520578acaaaa4ea84a2582f197f84255da1f3392a7aa300386c187b37",
+  "slug": "will-benjamin-netanyahu-be-the-next-prime-minister-of-israel",
+  "side": "BUY",
+  "out": "No",
+  "price": 0.8747,
+  "usd": 2644.98,
+  "shares": 3023.85,
+  "ts": 1796325850,
+  "held": 5427.83,
+  "heldUsd": 4838.91,
+  "peak": 5427.83,
+  "chip": "With",
+  "split": "8/10",
+  "arrow": "\u2191",
+  "fills": [
+   {
+    "ts": 1796325850,
+    "usd": 826.75,
+    "shares": 957.99,
+    "price": 0.863
+   },
+   {
+    "ts": 1796325850,
+    "usd": 624.43,
+    "shares": 716.91,
+    "price": 0.871
+   },
+   {
+    "ts": 1796325850,
+    "usd": 400.51,
+    "shares": 459.3,
+    "price": 0.872
+   },
+   {
+    "ts": 1796325850,
+    "usd": 373.57,
+    "shares": 420.69,
+    "price": 0.888
+   },
+   {
+    "ts": 1796325850,
+    "usd": 419.72,
+    "shares": 468.96,
+    "price": 0.895
+   }
+  ],
+  "id": 23
+ },
+ {
+  "a": "0x5a218c7ad04135830a45c41aaed7294df7809318",
+  "n": "balthazar",
+  "avatar": "https://polymarket-upload.s3.us-east-2.amazonaws.com/profile-image-1873784-90701920-ed3d-4d2c-bfee-9129b7f735a0.gif",
+  "t": "Will Benjamin Netanyahu be the next Prime Minister of Israel?",
+  "url": "https://polymarket.com/event/who-will-be-the-next-prime-minister-of-israel-after-the-next-election/will-benjamin-netanyahu-be-the-next-prime-minister-of-israel",
+  "img": "https://polymarket-upload.s3.us-east-2.amazonaws.com/israel-benjamin-netanyahu-9221e795d7.jpg",
+  "cid": "0x7586a96520578acaaaa4ea84a2582f197f84255da1f3392a7aa300386c187b37",
+  "slug": "will-benjamin-netanyahu-be-the-next-prime-minister-of-israel",
+  "side": "BUY",
+  "out": "No",
+  "price": 0.846,
+  "usd": 298.4,
+  "shares": 352.71,
+  "ts": 1796325850,
+  "held": 358.81,
+  "heldUsd": 319.88,
+  "peak": 358.81,
+  "chip": "With",
+  "split": "8/10",
+  "arrow": "\u2191",
+  "fills": [],
+  "id": 24
+ },
+ {
+  "a": "0x614dc8d3542c12103d2c6a3553fd761e391d1546",
+  "n": "mr.ozi",
+  "avatar": "https://polymarket-upload.s3.us-east-2.amazonaws.com/Capture_2c5e68de-e9d9-41e8-b25d-2dcc67eefc45_1721219990648.PNG",
+  "t": "Will Benjamin Netanyahu be the next Prime Minister of Israel?",
+  "url": "https://polymarket.com/event/who-will-be-the-next-prime-minister-of-israel-after-the-next-election/will-benjamin-netanyahu-be-the-next-prime-minister-of-israel",
+  "img": "https://polymarket-upload.s3.us-east-2.amazonaws.com/israel-benjamin-netanyahu-9221e795d7.jpg",
+  "cid": "0x7586a96520578acaaaa4ea84a2582f197f84255da1f3392a7aa300386c187b37",
+  "slug": "will-benjamin-netanyahu-be-the-next-prime-minister-of-israel",
+  "side": "BUY",
+  "out": "No",
+  "price": 0.9,
+  "usd": 18000.0,
+  "shares": 20000.0,
+  "ts": 1796325850,
+  "held": 70104.18,
+  "heldUsd": 62497.87,
+  "peak": 70104.18,
+  "chip": "With",
+  "split": "8/10",
+  "arrow": "\u2191",
+  "fills": [
+   {
+    "ts": 1796325841,
+    "usd": 3392.15,
+    "shares": 3769.06,
+    "price": 0.9
+   },
+   {
+    "ts": 1796325846,
+    "usd": 1656.0,
+    "shares": 1840.0,
+    "price": 0.9
+   },
+   {
+    "ts": 1796325850,
+    "usd": 12951.85,
+    "shares": 14390.94,
+    "price": 0.9
+   }
+  ],
+  "id": 25
+ },
+ {
+  "a": "0x5a218c7ad04135830a45c41aaed7294df7809318",
+  "n": "balthazar",
+  "avatar": "https://polymarket-upload.s3.us-east-2.amazonaws.com/profile-image-1873784-90701920-ed3d-4d2c-bfee-9129b7f735a0.gif",
+  "t": "Will Naftali Bennett be the next Prime Minister of Israel?",
+  "url": "https://polymarket.com/event/who-will-be-the-next-prime-minister-of-israel-after-the-next-election/will-naftali-bennett-be-the-next-prime-minister-of-israel",
+  "img": "https://polymarket-upload.s3.us-east-2.amazonaws.com/israel-naftali-bennett-f03400507a.jpg",
+  "cid": "0x9ed0ecc8b8589e67967d44c4420944a41b6a6806419019a1581d514174eee9b1",
+  "slug": "will-naftali-bennett-be-the-next-prime-minister-of-israel",
+  "side": "BUY",
+  "out": "No",
+  "price": 0.997,
+  "usd": 351.65,
+  "shares": 352.71,
+  "ts": 1796325849,
+  "held": 0.0,
+  "heldUsd": 0.0,
+  "peak": 352.71,
+  "chip": "Against",
+  "split": "3/4",
+  "arrow": "",
+  "fills": [],
+  "id": 26
+ },
+ {
+  "a": "0x5a218c7ad04135830a45c41aaed7294df7809318",
+  "n": "balthazar",
+  "avatar": "https://polymarket-upload.s3.us-east-2.amazonaws.com/profile-image-1873784-90701920-ed3d-4d2c-bfee-9129b7f735a0.gif",
+  "t": "Will Avigdor Lieberman be the next Prime Minister of Israel?",
+  "url": "https://polymarket.com/event/who-will-be-the-next-prime-minister-of-israel-after-the-next-election/will-avigdor-lieberman-be-the-next-prime-minister-of-israel",
+  "img": "https://polymarket-upload.s3.us-east-2.amazonaws.com/israel-avigdor-lieberman-c7d6358ef7.jpg",
+  "cid": "0xadffc96f54f350b3655f72fe2853c81bfd705e9703f62469e6a14782ad5d4ec0",
+  "slug": "will-avigdor-lieberman-be-the-next-prime-minister-of-israel",
+  "side": "BUY",
+  "out": "No",
+  "price": 0.998,
+  "usd": 352.0,
+  "shares": 352.7,
+  "ts": 1796325849,
+  "held": 0.0,
+  "heldUsd": 0.0,
+  "peak": 352.7,
+  "chip": "Against",
+  "split": "6/8",
+  "arrow": "\u2191",
+  "fills": [],
+  "id": 27
+ },
+ {
+  "a": "0x5a218c7ad04135830a45c41aaed7294df7809318",
+  "n": "balthazar",
+  "avatar": "https://polymarket-upload.s3.us-east-2.amazonaws.com/profile-image-1873784-90701920-ed3d-4d2c-bfee-9129b7f735a0.gif",
+  "t": "Will Gadi Eizenkot be the next Prime Minister of Israel?",
+  "url": "https://polymarket.com/event/who-will-be-the-next-prime-minister-of-israel-after-the-next-election/will-gadi-eizenkot-be-the-next-prime-minister-of-israel",
+  "img": "https://polymarket-upload.s3.us-east-2.amazonaws.com/israel-gadi-eizenkot-ccb92a000c.jpg",
+  "cid": "0xdbe93b5a701f36076a560fa4b9ba59e365a6e8e2ea6a83764640010657277ca4",
+  "slug": "will-gadi-eizenkot-be-the-next-prime-minister-of-israel",
+  "side": "BUY",
+  "out": "No",
+  "price": 0.132,
+  "usd": 46.55,
+  "shares": 352.65,
+  "ts": 1796325849,
+  "held": 352.65,
+  "heldUsd": 45.49,
+  "peak": 352.65,
+  "chip": "Against",
+  "split": "6/9",
+  "arrow": "\u2191",
+  "fills": [],
+  "id": 28
+ },
+ {
+  "a": "0xd5ccdf772f795547e299de57f47966e24de8dea4",
+  "n": "tsybka",
+  "avatar": "https://polymarket-upload.s3.us-east-2.amazonaws.com/profile-image-569365-b33c6387-88fd-415d-a8c6-5211cb11b04a.png",
+  "t": "Next Russia-Ukraine senior diplomatic meeting by December 31, 2026?",
+  "url": "https://polymarket.com/event/next-russia-ukraine-senior-diplomatic-meeting-byptptpt/next-russia-ukraine-senior-diplomatic-meeting-by-december-31-2026",
+  "img": "https://polymarket-upload.s3.us-east-2.amazonaws.com/russia-x-ukraine-diplomatic-meeting-by-2anNp08yc15i.jpg",
+  "cid": "0x487c395a01745992556f7d4a677e5c7a3c8868532325f847cdf5200240562b2b",
+  "slug": "next-russia-ukraine-senior-diplomatic-meeting-by-december-31-2026",
+  "side": "SELL",
+  "out": "Yes",
+  "price": 0.5167,
+  "usd": 706.28,
+  "shares": 1366.79,
+  "ts": 1796325838,
+  "held": 0.0,
+  "heldUsd": 0.0,
+  "peak": 1366.79,
+  "chip": "Exited",
+  "split": "",
+  "arrow": "\u2193",
+  "fills": [],
+  "id": 29
+ },
+ {
+  "a": "0x1f0a343513aa6060488fabe96960e6d1e177f7aa",
+  "n": "archaic",
+  "avatar": "https://polymarket-upload.s3.us-east-2.amazonaws.com/d_d_usepic_b134fd85-ac75-4474-b983-d5196b546338_1739983370667.webp",
+  "t": "Friedrich Merz out as Chancellor of Germany before December 31, 2026?",
+  "url": "https://polymarket.com/event/friedrich-merz-out-as-chancellor-of-germany-before-2027",
+  "img": "https://polymarket-upload.s3.us-east-2.amazonaws.com/friedrich-merz-out-as-chancellor-of-germany-in-2025-uyYzbnJj0tjS.jpg",
+  "cid": "0x176e84015b1cc54d470836ef1d8a60753e17fa232d9b55e9aa8dde580d03f436",
+  "slug": "friedrich-merz-out-as-chancellor-of-germany-before-2027",
+  "side": "BUY",
+  "out": "No",
+  "price": 0.981,
+  "usd": 931.95,
+  "shares": 950.0,
+  "ts": 1796325804,
+  "held": 950.01,
+  "heldUsd": 935.28,
+  "peak": 950.01,
+  "chip": "Against",
+  "split": "3/6",
+  "arrow": "",
+  "fills": [],
+  "id": 30
+ },
+ {
+  "a": "0x1f0a343513aa6060488fabe96960e6d1e177f7aa",
+  "n": "archaic",
+  "avatar": "https://polymarket-upload.s3.us-east-2.amazonaws.com/d_d_usepic_b134fd85-ac75-4474-b983-d5196b546338_1739983370667.webp",
+  "t": "Will Marco Rubio win the 2028 presidential election?",
+  "url": "https://polymarket.com/event/marco-rubio-2028-election-exact-outcome/will-marco-rubio-win-the-2028-presidential-election-path",
+  "img": "https://polymarket-upload.s3.us-east-2.amazonaws.com/will-marco-rubio-win-the-2028-us-presidential-election-snF_pVUw4Ymx.png",
+  "cid": "0xa03925feb62c995cc59c5371c1bb34522d8f87be7419a36da26dc524ce3ee276",
+  "slug": "will-marco-rubio-win-the-2028-presidential-election-path",
+  "side": "BUY",
+  "out": "No",
+  "price": 0.9,
+  "usd": 40.99,
+  "shares": 45.55,
+  "ts": 1796325751,
+  "held": 922.57,
+  "heldUsd": 831.7,
+  "peak": 922.57,
+  "chip": "First",
+  "split": "",
+  "arrow": "",
+  "fills": [],
+  "id": 31
+ },
+ {
+  "a": "0xa4b366ad22fc0d06f1e934ff468e8922431a87b8",
+  "n": "HolyMoses7",
+  "avatar": "https://polymarket-upload.s3.us-east-2.amazonaws.com/profile-image-1522789-c42e11fc-0535-4449-9628-d1ef34735d9d.jpg",
+  "t": "Will Michael Malchieli be the next Israeli Minister of Interior?",
+  "url": "https://polymarket.com/event/next-israeli-minister-of-interior/will-michael-malchieli-be-the-next-israeli-minister-of-interior",
+  "img": "https://polymarket-upload.s3.us-east-2.amazonaws.com/will-michael-malchieli-be-the-next-israeli-minister-of-interior-A4L69NICYe6V.jpg",
+  "cid": "0xc9735f35bbde76417cb5de68d0f3ead41a4cbe5a2fa5615f14e18da844f8cf93",
+  "slug": "will-michael-malchieli-be-the-next-israeli-minister-of-interior",
+  "side": "SELL",
+  "out": "No",
+  "price": 0.9357,
+  "usd": 416.13,
+  "shares": 444.72,
+  "ts": 1796325744,
+  "held": 0.0,
+  "heldUsd": 0.0,
+  "peak": 444.72,
+  "chip": "Against",
+  "split": "1/1",
+  "arrow": "\u2193",
+  "fills": [],
+  "id": 32
+ },
+ {
   "a": "0xa4b366ad22fc0d06f1e934ff468e8922431a87b8",
   "n": "HolyMoses7",
   "avatar": "https://polymarket-upload.s3.us-east-2.amazonaws.com/profile-image-1522789-c42e11fc-0535-4449-9628-d1ef34735d9d.jpg",
@@ -14,14 +1012,14 @@
   "usd": 5.13,
   "shares": 87.85,
   "ts": 1796325702,
-  "held": 87.85,
-  "heldUsd": 5.23,
-  "peak": 175.7,
+  "held": 0.0,
+  "heldUsd": 0.0,
+  "peak": 87.85,
   "chip": "Against",
-  "split": "2/2",
-  "arrow": "",
+  "split": "1/1",
+  "arrow": "\u2193",
   "fills": [],
-  "id": 0
+  "id": 33
  },
  {
   "a": "0x401ee31e9ebf9ab9f6315cd95faca5f950436fc9",
@@ -39,10 +1037,10 @@
   "shares": 4000.0,
   "ts": 1796325649,
   "held": 4000.0,
-  "heldUsd": 3500.0,
+  "heldUsd": 3484.0,
   "peak": 4000.0,
   "chip": "With",
-  "split": "6/8",
+  "split": "6/9",
   "arrow": "\u2191",
   "fills": [
    {
@@ -64,7 +1062,7 @@
     "price": 0.883
    }
   ],
-  "id": 1
+  "id": 34
  },
  {
   "a": "0xbaa2bcb5439e985ce4ccf815b4700027d1b92c73",
@@ -81,14 +1079,14 @@
   "usd": 6851.54,
   "shares": 7777.0,
   "ts": 1796325649,
-  "held": 12958.33,
-  "heldUsd": 11306.14,
+  "held": 20735.33,
+  "heldUsd": 18060.47,
   "peak": 20735.33,
   "chip": "With",
-  "split": "6/8",
+  "split": "6/9",
   "arrow": "\u2191",
   "fills": [],
-  "id": 2
+  "id": 35
  },
  {
   "a": "0x6d9fc316c3b8377060a44b852ba664adbfd59790",
@@ -131,7 +1129,7 @@
     "price": 0.937
    }
   ],
-  "id": 3
+  "id": 36
  },
  {
   "a": "0x401ee31e9ebf9ab9f6315cd95faca5f950436fc9",
@@ -155,7 +1153,7 @@
   "split": "",
   "arrow": "",
   "fills": [],
-  "id": 4
+  "id": 37
  },
  {
   "a": "0x60a92c8620846d81f5ea17b0564e0d4b7c545a71",
@@ -192,7 +1190,7 @@
     "price": 0.5482
    }
   ],
-  "id": 5
+  "id": 38
  },
  {
   "a": "0x1f0a343513aa6060488fabe96960e6d1e177f7aa",
@@ -216,7 +1214,7 @@
   "split": "4/4",
   "arrow": "",
   "fills": [],
-  "id": 6
+  "id": 39
  },
  {
   "a": "0x60a92c8620846d81f5ea17b0564e0d4b7c545a71",
@@ -234,13 +1232,13 @@
   "shares": 1072.7,
   "ts": 1796325395,
   "held": 7003.62,
-  "heldUsd": 5357.77,
+  "heldUsd": 5252.72,
   "peak": 7003.62,
   "chip": "With",
   "split": "2/2",
   "arrow": "\u2193",
   "fills": [],
-  "id": 7
+  "id": 40
  },
  {
   "a": "0xa8c63f775ddbbe66b56614191747def3021444e8",
@@ -258,7 +1256,7 @@
   "shares": 597.28,
   "ts": 1796325395,
   "held": 491.39,
-  "heldUsd": 375.92,
+  "heldUsd": 368.55,
   "peak": 1683.92,
   "chip": "Against",
   "split": "2/2",
@@ -277,7 +1275,7 @@
     "price": 0.74
    }
   ],
-  "id": 8
+  "id": 41
  },
  {
   "a": "0x5a218c7ad04135830a45c41aaed7294df7809318",
@@ -296,12 +1294,12 @@
   "ts": 1796325389,
   "held": 414.66,
   "heldUsd": 221.84,
-  "peak": 713.37,
+  "peak": 675.66,
   "chip": "Against",
   "split": "3/4",
   "arrow": "\u2193",
   "fills": [],
-  "id": 9
+  "id": 42
  },
  {
   "a": "0x60a92c8620846d81f5ea17b0564e0d4b7c545a71",
@@ -325,7 +1323,7 @@
   "split": "2/4",
   "arrow": "\u2193",
   "fills": [],
-  "id": 10
+  "id": 43
  },
  {
   "a": "0xa4b366ad22fc0d06f1e934ff468e8922431a87b8",
@@ -349,7 +1347,7 @@
   "split": "1/1",
   "arrow": "\u2191",
   "fills": [],
-  "id": 11
+  "id": 44
  },
  {
   "a": "0x5a218c7ad04135830a45c41aaed7294df7809318",
@@ -373,7 +1371,7 @@
   "split": "",
   "arrow": "\u2191",
   "fills": [],
-  "id": 12
+  "id": 45
  },
  {
   "a": "0x5a218c7ad04135830a45c41aaed7294df7809318",
@@ -391,13 +1389,13 @@
   "shares": 2.01,
   "ts": 1796325184,
   "held": 1418.42,
-  "heldUsd": 900.7,
+  "heldUsd": 893.6,
   "peak": 1420.43,
   "chip": "Against",
   "split": "1/1",
   "arrow": "",
   "fills": [],
-  "id": 13
+  "id": 46
  },
  {
   "a": "0x5a218c7ad04135830a45c41aaed7294df7809318",
@@ -415,13 +1413,13 @@
   "shares": 99.0,
   "ts": 1796325166,
   "held": 51.69,
-  "heldUsd": 39.8,
+  "heldUsd": 39.54,
   "peak": 150.69,
   "chip": "Against",
   "split": "2/2",
   "arrow": "",
   "fills": [],
-  "id": 14
+  "id": 47
  },
  {
   "a": "0x1f0a343513aa6060488fabe96960e6d1e177f7aa",
@@ -438,14 +1436,14 @@
   "usd": 5.91,
   "shares": 6.01,
   "ts": 1796325161,
-  "held": 7467.69,
-  "heldUsd": 7348.2,
+  "held": 6498.62,
+  "heldUsd": 6401.14,
   "peak": 8101.81,
   "chip": "Against",
   "split": "3/3",
   "arrow": "",
   "fills": [],
-  "id": 15
+  "id": 48
  },
  {
   "a": "0x5a218c7ad04135830a45c41aaed7294df7809318",
@@ -462,14 +1460,14 @@
   "usd": 17.78,
   "shares": 20.0,
   "ts": 1796325077,
-  "held": 20.0,
-  "heldUsd": 17.86,
+  "held": 0.0,
+  "heldUsd": 0.0,
   "peak": 20.0,
-  "chip": "First",
+  "chip": "Exited",
   "split": "",
-  "arrow": "\u2191",
+  "arrow": "",
   "fills": [],
-  "id": 16
+  "id": 49
  },
  {
   "a": "0x1f0a343513aa6060488fabe96960e6d1e177f7aa",
@@ -493,7 +1491,7 @@
   "split": "",
   "arrow": "\u2191",
   "fills": [],
-  "id": 17
+  "id": 50
  },
  {
   "a": "0x5a218c7ad04135830a45c41aaed7294df7809318",
@@ -511,13 +1509,13 @@
   "shares": 200.0,
   "ts": 1796325017,
   "held": 507.01,
-  "heldUsd": 128.53,
+  "heldUsd": 119.65,
   "peak": 707.01,
   "chip": "Against",
   "split": "1/1",
   "arrow": "",
   "fills": [],
-  "id": 18
+  "id": 51
  },
  {
   "a": "0x9d84ce0306f8551e02efef1680475fc0f1dc1344",
@@ -535,13 +1533,13 @@
   "shares": 6942.63,
   "ts": 1796324882,
   "held": 22757.0,
-  "heldUsd": 1399.56,
+  "heldUsd": 1433.69,
   "peak": 22757.0,
   "chip": "Against",
   "split": "6/8",
   "arrow": "\u2191",
   "fills": [],
-  "id": 19
+  "id": 52
  },
  {
   "a": "0x2e0b70d482e6b389e81dea528be57d825dd48070",
@@ -565,7 +1563,7 @@
   "split": "9/10",
   "arrow": "\u2193",
   "fills": [],
-  "id": 20
+  "id": 53
  },
  {
   "a": "0x9ad091ca2e8f1bd69f27662edcb49dceeaa5bf3d",
@@ -589,7 +1587,7 @@
   "split": "9/10",
   "arrow": "\u2193",
   "fills": [],
-  "id": 21
+  "id": 54
  },
  {
   "a": "0xa8c63f775ddbbe66b56614191747def3021444e8",
@@ -632,7 +1630,7 @@
     "price": 0.13
    }
   ],
-  "id": 22
+  "id": 55
  },
  {
   "a": "0x60a92c8620846d81f5ea17b0564e0d4b7c545a71",
@@ -650,7 +1648,7 @@
   "shares": 1491.16,
   "ts": 1796324789,
   "held": 12206.33,
-  "heldUsd": 945.99,
+  "heldUsd": 958.2,
   "peak": 13697.49,
   "chip": "With",
   "split": "8/12",
@@ -675,7 +1673,7 @@
     "price": 0.084
    }
   ],
-  "id": 23
+  "id": 56
  },
  {
   "a": "0x9ad091ca2e8f1bd69f27662edcb49dceeaa5bf3d",
@@ -693,13 +1691,13 @@
   "shares": 55.0,
   "ts": 1796324789,
   "held": 96.0,
-  "heldUsd": 88.56,
+  "heldUsd": 88.47,
   "peak": 96.0,
   "chip": "With",
   "split": "8/12",
   "arrow": "\u2191",
   "fills": [],
-  "id": 24
+  "id": 57
  },
  {
   "a": "0x5a218c7ad04135830a45c41aaed7294df7809318",
@@ -723,7 +1721,7 @@
   "split": "2/4",
   "arrow": "\u2193",
   "fills": [],
-  "id": 25
+  "id": 58
  },
  {
   "a": "0x5a218c7ad04135830a45c41aaed7294df7809318",
@@ -740,14 +1738,14 @@
   "usd": 59.7,
   "shares": 60.0,
   "ts": 1796324729,
-  "held": 60.0,
-  "heldUsd": 59.79,
+  "held": 0.0,
+  "heldUsd": 0.0,
   "peak": 60.0,
-  "chip": "First",
+  "chip": "Exited",
   "split": "",
-  "arrow": "\u2191",
+  "arrow": "",
   "fills": [],
-  "id": 26
+  "id": 59
  },
  {
   "a": "0x5a218c7ad04135830a45c41aaed7294df7809318",
@@ -764,14 +1762,14 @@
   "usd": 43.8,
   "shares": 60.0,
   "ts": 1796324729,
-  "held": 60.0,
-  "heldUsd": 44.1,
+  "held": 0.0,
+  "heldUsd": 0.0,
   "peak": 60.0,
-  "chip": "First",
+  "chip": "Exited",
   "split": "",
-  "arrow": "\u2191",
+  "arrow": "",
   "fills": [],
-  "id": 27
+  "id": 60
  },
  {
   "a": "0x5a218c7ad04135830a45c41aaed7294df7809318",
@@ -788,14 +1786,14 @@
   "usd": 24.14,
   "shares": 60.0,
   "ts": 1796324729,
-  "held": 60.0,
-  "heldUsd": 23.4,
+  "held": 0.0,
+  "heldUsd": 0.0,
   "peak": 60.0,
-  "chip": "First",
+  "chip": "Exited",
   "split": "",
-  "arrow": "\u2191",
+  "arrow": "",
   "fills": [],
-  "id": 28
+  "id": 61
  },
  {
   "a": "0x5a218c7ad04135830a45c41aaed7294df7809318",
@@ -812,14 +1810,14 @@
   "usd": 59.76,
   "shares": 60.0,
   "ts": 1796324729,
-  "held": 60.0,
-  "heldUsd": 59.55,
+  "held": 0.0,
+  "heldUsd": 0.0,
   "peak": 60.0,
-  "chip": "First",
+  "chip": "Exited",
   "split": "",
-  "arrow": "\u2191",
+  "arrow": "",
   "fills": [],
-  "id": 29
+  "id": 62
  },
  {
   "a": "0x6d9fc316c3b8377060a44b852ba664adbfd59790",
@@ -843,7 +1841,7 @@
   "split": "3/4",
   "arrow": "\u2193",
   "fills": [],
-  "id": 30
+  "id": 63
  },
  {
   "a": "0x5a218c7ad04135830a45c41aaed7294df7809318",
@@ -860,14 +1858,14 @@
   "usd": 17.87,
   "shares": 20.0,
   "ts": 1796324651,
-  "held": 20.0,
-  "heldUsd": 10.6,
+  "held": 6.08,
+  "heldUsd": 4.02,
   "peak": 20.0,
   "chip": "Exited",
   "split": "",
   "arrow": "\u2193",
   "fills": [],
-  "id": 31
+  "id": 64
  },
  {
   "a": "0x5a218c7ad04135830a45c41aaed7294df7809318",
@@ -884,14 +1882,14 @@
   "usd": 19.74,
   "shares": 20.0,
   "ts": 1796324651,
-  "held": 20.0,
-  "heldUsd": 19.87,
+  "held": 6.09,
+  "heldUsd": 6.05,
   "peak": 20.0,
   "chip": "Exited",
   "split": "",
   "arrow": "\u2193",
   "fills": [],
-  "id": 32
+  "id": 65
  },
  {
   "a": "0x9ad091ca2e8f1bd69f27662edcb49dceeaa5bf3d",
@@ -909,13 +1907,13 @@
   "shares": 50.0,
   "ts": 1796324612,
   "held": 928.27,
-  "heldUsd": 329.54,
+  "heldUsd": 334.18,
   "peak": 978.27,
   "chip": "Against",
   "split": "1/1",
   "arrow": "",
   "fills": [],
-  "id": 33
+  "id": 66
  },
  {
   "a": "0x5a218c7ad04135830a45c41aaed7294df7809318",
@@ -934,12 +1932,12 @@
   "ts": 1796324608,
   "held": 414.66,
   "heldUsd": 221.84,
-  "peak": 713.37,
+  "peak": 675.66,
   "chip": "Against",
   "split": "3/4",
   "arrow": "\u2193",
   "fills": [],
-  "id": 34
+  "id": 67
  },
  {
   "a": "0x60a92c8620846d81f5ea17b0564e0d4b7c545a71",
@@ -957,13 +1955,13 @@
   "shares": 4688.04,
   "ts": 1796324588,
   "held": 21246.11,
-  "heldUsd": 17251.84,
+  "heldUsd": 17294.33,
   "peak": 21246.11,
   "chip": "With",
   "split": "4/7",
   "arrow": "\u2193",
   "fills": [],
-  "id": 35
+  "id": 68
  },
  {
   "a": "0x401ee31e9ebf9ab9f6315cd95faca5f950436fc9",
@@ -987,7 +1985,7 @@
   "split": "1/2",
   "arrow": "\u2193",
   "fills": [],
-  "id": 36
+  "id": 69
  },
  {
   "a": "0x1f0a343513aa6060488fabe96960e6d1e177f7aa",
@@ -1004,9 +2002,9 @@
   "usd": 54.0,
   "shares": 60.0,
   "ts": 1796324551,
-  "held": 877.02,
-  "heldUsd": 790.63,
-  "peak": 877.02,
+  "held": 922.57,
+  "heldUsd": 831.7,
+  "peak": 922.57,
   "chip": "First",
   "split": "",
   "arrow": "",
@@ -1030,7 +2028,7 @@
     "price": 0.9
    }
   ],
-  "id": 37
+  "id": 70
  },
  {
   "a": "0x5a218c7ad04135830a45c41aaed7294df7809318",
@@ -1047,14 +2045,14 @@
   "usd": 4.65,
   "shares": 5.0,
   "ts": 1796324551,
-  "held": 7.95,
-  "heldUsd": 7.72,
+  "held": 2.95,
+  "heldUsd": 2.87,
   "peak": 9.99,
   "chip": "First",
   "split": "",
   "arrow": "\u2191",
   "fills": [],
-  "id": 38
+  "id": 71
  },
  {
   "a": "0x5a218c7ad04135830a45c41aaed7294df7809318",
@@ -1078,7 +2076,7 @@
   "split": "",
   "arrow": "\u2191",
   "fills": [],
-  "id": 39
+  "id": 72
  },
  {
   "a": "0x5a218c7ad04135830a45c41aaed7294df7809318",
@@ -1095,14 +2093,14 @@
   "usd": 8.31,
   "shares": 49.97,
   "ts": 1796324498,
-  "held": 0.0,
-  "heldUsd": 0.0,
+  "held": 69.97,
+  "heldUsd": 12.94,
   "peak": 69.97,
-  "chip": "Exited",
+  "chip": "First",
   "split": "",
-  "arrow": "",
+  "arrow": "\u2191",
   "fills": [],
-  "id": 40
+  "id": 73
  },
  {
   "a": "0x5a218c7ad04135830a45c41aaed7294df7809318",
@@ -1126,7 +2124,7 @@
   "split": "1/1",
   "arrow": "",
   "fills": [],
-  "id": 41
+  "id": 74
  },
  {
   "a": "0x5a218c7ad04135830a45c41aaed7294df7809318",
@@ -1150,7 +2148,7 @@
   "split": "",
   "arrow": "",
   "fills": [],
-  "id": 42
+  "id": 75
  },
  {
   "a": "0xa8c63f775ddbbe66b56614191747def3021444e8",
@@ -1174,7 +2172,7 @@
   "split": "3/6",
   "arrow": "",
   "fills": [],
-  "id": 43
+  "id": 76
  },
  {
   "a": "0x08458f7e9d2858027de579e4c3ca305475496b6f",
@@ -1191,9 +2189,9 @@
   "usd": 305.02,
   "shares": 2033.47,
   "ts": 1796324339,
-  "held": 21101.6,
-  "heldUsd": 3270.75,
-  "peak": 21101.6,
+  "held": 21102.91,
+  "heldUsd": 3270.95,
+  "peak": 21102.91,
   "chip": "With",
   "split": "4/7",
   "arrow": "\u2193",
@@ -1217,7 +2215,7 @@
     "price": 0.15
    }
   ],
-  "id": 44
+  "id": 77
  },
  {
   "a": "0x401ee31e9ebf9ab9f6315cd95faca5f950436fc9",
@@ -1241,7 +2239,7 @@
   "split": "1/2",
   "arrow": "\u2193",
   "fills": [],
-  "id": 45
+  "id": 78
  },
  {
   "a": "0xed107a85a4585a381e48c7f7ca4144909e7dd2e5",
@@ -1259,7 +2257,7 @@
   "shares": 13706.32,
   "ts": 1796324309,
   "held": 518522.48,
-  "heldUsd": 511522.43,
+  "heldUsd": 512040.95,
   "peak": 518522.48,
   "chip": "With",
   "split": "3/5",
@@ -1290,7 +2288,7 @@
     "price": 0.984
    }
   ],
-  "id": 46
+  "id": 79
  },
  {
   "a": "0x401ee31e9ebf9ab9f6315cd95faca5f950436fc9",
@@ -1333,7 +2331,7 @@
     "price": 0.19
    }
   ],
-  "id": 47
+  "id": 80
  },
  {
   "a": "0x7c3db723f1d4d8cb9c550095203b686cb11e5c6b",
@@ -1357,7 +2355,7 @@
   "split": "",
   "arrow": "",
   "fills": [],
-  "id": 48
+  "id": 81
  },
  {
   "a": "0x5a218c7ad04135830a45c41aaed7294df7809318",
@@ -1381,7 +2379,7 @@
   "split": "",
   "arrow": "",
   "fills": [],
-  "id": 49
+  "id": 82
  },
  {
   "a": "0x9ad091ca2e8f1bd69f27662edcb49dceeaa5bf3d",
@@ -1405,7 +2403,7 @@
   "split": "2/3",
   "arrow": "",
   "fills": [],
-  "id": 50
+  "id": 83
  },
  {
   "a": "0xa8c63f775ddbbe66b56614191747def3021444e8",
@@ -1429,7 +2427,7 @@
   "split": "1/1",
   "arrow": "",
   "fills": [],
-  "id": 51
+  "id": 84
  },
  {
   "a": "0x9d84ce0306f8551e02efef1680475fc0f1dc1344",
@@ -1447,13 +2445,13 @@
   "shares": 557.37,
   "ts": 1796324177,
   "held": 22757.0,
-  "heldUsd": 1399.56,
+  "heldUsd": 1433.69,
   "peak": 22757.0,
   "chip": "Against",
   "split": "6/8",
   "arrow": "\u2191",
   "fills": [],
-  "id": 52
+  "id": 85
  },
  {
   "a": "0x5a218c7ad04135830a45c41aaed7294df7809318",
@@ -1470,14 +2468,14 @@
   "usd": 4.64,
   "shares": 4.99,
   "ts": 1796324095,
-  "held": 7.95,
-  "heldUsd": 7.72,
+  "held": 2.95,
+  "heldUsd": 2.87,
   "peak": 9.99,
   "chip": "First",
   "split": "",
   "arrow": "\u2191",
   "fills": [],
-  "id": 53
+  "id": 86
  },
  {
   "a": "0x5a218c7ad04135830a45c41aaed7294df7809318",
@@ -1514,7 +2512,7 @@
     "price": 0.57
    }
   ],
-  "id": 54
+  "id": 87
  },
  {
   "a": "0x5a218c7ad04135830a45c41aaed7294df7809318",
@@ -1551,7 +2549,7 @@
     "price": 0.96
    }
   ],
-  "id": 55
+  "id": 88
  },
  {
   "a": "0x5a218c7ad04135830a45c41aaed7294df7809318",
@@ -1575,7 +2573,7 @@
   "split": "",
   "arrow": "\u2191",
   "fills": [],
-  "id": 56
+  "id": 89
  },
  {
   "a": "0x5a218c7ad04135830a45c41aaed7294df7809318",
@@ -1599,7 +2597,7 @@
   "split": "",
   "arrow": "\u2191",
   "fills": [],
-  "id": 57
+  "id": 90
  },
  {
   "a": "0x5a218c7ad04135830a45c41aaed7294df7809318",
@@ -1636,7 +2634,7 @@
     "price": 0.9884
    }
   ],
-  "id": 58
+  "id": 91
  },
  {
   "a": "0x1c144e30f405a25f991cbd8baa15d40599090869",
@@ -1660,7 +2658,7 @@
   "split": "3/3",
   "arrow": "",
   "fills": [],
-  "id": 59
+  "id": 92
  },
  {
   "a": "0x7c3db723f1d4d8cb9c550095203b686cb11e5c6b",
@@ -1703,7 +2701,7 @@
     "price": 0.79
    }
   ],
-  "id": 60
+  "id": 93
  },
  {
   "a": "0x5a218c7ad04135830a45c41aaed7294df7809318",
@@ -1721,13 +2719,13 @@
   "shares": 799.99,
   "ts": 1796323747,
   "held": 1175.19,
-  "heldUsd": 223.87,
+  "heldUsd": 218.59,
   "peak": 1175.19,
   "chip": "First",
   "split": "",
   "arrow": "",
   "fills": [],
-  "id": 61
+  "id": 94
  },
  {
   "a": "0x5a218c7ad04135830a45c41aaed7294df7809318",
@@ -1745,7 +2743,7 @@
   "shares": 800.0,
   "ts": 1796323747,
   "held": 1199.23,
-  "heldUsd": 661.38,
+  "heldUsd": 677.57,
   "peak": 1199.23,
   "chip": "First",
   "split": "",
@@ -1764,7 +2762,7 @@
     "price": 0.466
    }
   ],
-  "id": 62
+  "id": 95
  },
  {
   "a": "0x1f0a343513aa6060488fabe96960e6d1e177f7aa",
@@ -1788,7 +2786,7 @@
   "split": "1/2",
   "arrow": "\u2193",
   "fills": [],
-  "id": 63
+  "id": 96
  },
  {
   "a": "0x5a218c7ad04135830a45c41aaed7294df7809318",
@@ -1825,7 +2823,7 @@
     "price": 0.797
    }
   ],
-  "id": 64
+  "id": 97
  },
  {
   "a": "0x5a218c7ad04135830a45c41aaed7294df7809318",
@@ -1849,7 +2847,7 @@
   "split": "",
   "arrow": "",
   "fills": [],
-  "id": 65
+  "id": 98
  },
  {
   "a": "0x0787a58e205a70320db638113fe8da18c8800ca3",
@@ -1873,7 +2871,7 @@
   "split": "",
   "arrow": "\u2191",
   "fills": [],
-  "id": 66
+  "id": 99
  },
  {
   "a": "0x401ee31e9ebf9ab9f6315cd95faca5f950436fc9",
@@ -1897,7 +2895,7 @@
   "split": "1/1",
   "arrow": "\u2191",
   "fills": [],
-  "id": 67
+  "id": 100
  },
  {
   "a": "0x1c144e30f405a25f991cbd8baa15d40599090869",
@@ -1915,13 +2913,13 @@
   "shares": 1837.91,
   "ts": 1796323523,
   "held": 5105.31,
-  "heldUsd": 2680.29,
+  "heldUsd": 2910.03,
   "peak": 8168.49,
   "chip": "Against",
   "split": "5/6",
   "arrow": "",
   "fills": [],
-  "id": 68
+  "id": 101
  },
  {
   "a": "0x0787a58e205a70320db638113fe8da18c8800ca3",
@@ -1945,7 +2943,7 @@
   "split": "2/4",
   "arrow": "",
   "fills": [],
-  "id": 69
+  "id": 102
  },
  {
   "a": "0x5a218c7ad04135830a45c41aaed7294df7809318",
@@ -1969,7 +2967,7 @@
   "split": "",
   "arrow": "",
   "fills": [],
-  "id": 70
+  "id": 103
  },
  {
   "a": "0x5a218c7ad04135830a45c41aaed7294df7809318",
@@ -1993,7 +2991,7 @@
   "split": "",
   "arrow": "",
   "fills": [],
-  "id": 71
+  "id": 104
  },
  {
   "a": "0x401ee31e9ebf9ab9f6315cd95faca5f950436fc9",
@@ -2030,7 +3028,7 @@
     "price": 0.71
    }
   ],
-  "id": 72
+  "id": 105
  },
  {
   "a": "0x5a218c7ad04135830a45c41aaed7294df7809318",
@@ -2048,13 +3046,13 @@
   "shares": 20.0,
   "ts": 1796323306,
   "held": 89.55,
-  "heldUsd": 6.94,
+  "heldUsd": 7.03,
   "peak": 89.55,
   "chip": "Against",
   "split": "8/12",
   "arrow": "\u2191",
   "fills": [],
-  "id": 73
+  "id": 106
  },
  {
   "a": "0x5a218c7ad04135830a45c41aaed7294df7809318",
@@ -2078,7 +3076,7 @@
   "split": "9/10",
   "arrow": "\u2193",
   "fills": [],
-  "id": 74
+  "id": 107
  },
  {
   "a": "0x5a218c7ad04135830a45c41aaed7294df7809318",
@@ -2102,7 +3100,7 @@
   "split": "4/4",
   "arrow": "",
   "fills": [],
-  "id": 75
+  "id": 108
  },
  {
   "a": "0x60a92c8620846d81f5ea17b0564e0d4b7c545a71",
@@ -2126,7 +3124,7 @@
   "split": "9/10",
   "arrow": "\u2193",
   "fills": [],
-  "id": 76
+  "id": 109
  },
  {
   "a": "0x08458f7e9d2858027de579e4c3ca305475496b6f",
@@ -2143,14 +3141,14 @@
   "usd": 1.76,
   "shares": 11.76,
   "ts": 1796323262,
-  "held": 21101.6,
-  "heldUsd": 3270.75,
-  "peak": 21101.6,
+  "held": 21102.91,
+  "heldUsd": 3270.95,
+  "peak": 21102.91,
   "chip": "With",
   "split": "4/7",
   "arrow": "\u2193",
   "fills": [],
-  "id": 77
+  "id": 110
  },
  {
   "a": "0x1ee9a5fc09665909c0cce297c581703bfbb9197f",
@@ -2174,7 +3172,7 @@
   "split": "1/1",
   "arrow": "\u2191",
   "fills": [],
-  "id": 78
+  "id": 111
  },
  {
   "a": "0x0787a58e205a70320db638113fe8da18c8800ca3",
@@ -2192,7 +3190,7 @@
   "shares": 55.99,
   "ts": 1796323112,
   "held": 82.2,
-  "heldUsd": 45.95,
+  "heldUsd": 46.4,
   "peak": 594.1,
   "chip": "Against",
   "split": "3/5",
@@ -2211,7 +3209,7 @@
     "price": 0.471
    }
   ],
-  "id": 79
+  "id": 112
  },
  {
   "a": "0x60a92c8620846d81f5ea17b0564e0d4b7c545a71",
@@ -2235,7 +3233,7 @@
   "split": "",
   "arrow": "\u2191",
   "fills": [],
-  "id": 80
+  "id": 113
  },
  {
   "a": "0x9ad091ca2e8f1bd69f27662edcb49dceeaa5bf3d",
@@ -2259,7 +3257,7 @@
   "split": "5/6",
   "arrow": "\u2191",
   "fills": [],
-  "id": 81
+  "id": 114
  },
  {
   "a": "0x7c3db723f1d4d8cb9c550095203b686cb11e5c6b",
@@ -2277,13 +3275,13 @@
   "shares": 999.99,
   "ts": 1796323085,
   "held": 999.99,
-  "heldUsd": 441.0,
+  "heldUsd": 435.5,
   "peak": 1272.75,
   "chip": "With",
   "split": "3/5",
   "arrow": "\u2191",
   "fills": [],
-  "id": 82
+  "id": 115
  },
  {
   "a": "0x7c3db723f1d4d8cb9c550095203b686cb11e5c6b",
@@ -2301,13 +3299,13 @@
   "shares": 111.54,
   "ts": 1796323046,
   "held": 111.54,
-  "heldUsd": 12.16,
+  "heldUsd": 10.6,
   "peak": 111.54,
   "chip": "Against",
   "split": "1/2",
   "arrow": "\u2193",
   "fills": [],
-  "id": 83
+  "id": 116
  },
  {
   "a": "0x9ad091ca2e8f1bd69f27662edcb49dceeaa5bf3d",
@@ -2325,13 +3323,13 @@
   "shares": 205.0,
   "ts": 1796323033,
   "held": 4904.35,
-  "heldUsd": 171.65,
+  "heldUsd": 154.49,
   "peak": 5171.03,
   "chip": "With",
   "split": "2/3",
   "arrow": "\u2193",
   "fills": [],
-  "id": 84
+  "id": 117
  },
  {
   "a": "0x9ad091ca2e8f1bd69f27662edcb49dceeaa5bf3d",
@@ -2349,13 +3347,13 @@
   "shares": 16.04,
   "ts": 1796323033,
   "held": 227.71,
-  "heldUsd": 219.74,
+  "heldUsd": 220.54,
   "peak": 293.75,
   "chip": "With",
   "split": "2/3",
   "arrow": "\u2193",
   "fills": [],
-  "id": 85
+  "id": 118
  },
  {
   "a": "0x5a218c7ad04135830a45c41aaed7294df7809318",
@@ -2377,881 +3375,6 @@
   "peak": 59.7,
   "chip": "Against",
   "split": "1/1",
-  "arrow": "",
-  "fills": [],
-  "id": 86
- },
- {
-  "a": "0x9ad091ca2e8f1bd69f27662edcb49dceeaa5bf3d",
-  "n": "PaddyAlpha",
-  "avatar": "https://polymarket-upload.s3.us-east-2.amazonaws.com/profile-image-1240150-021c4d43-6f52-420d-a457-6c631c9d922d.gif",
-  "t": "Jensen Huang announced resignation or removal again by December 31, 2026?",
-  "url": "https://polymarket.com/event/jensen-huang-out-as-nvidia-ceo-again-byptptpt/jensen-huang-announced-resignation-or-removal-again-by-december-31-2026",
-  "img": "https://polymarket-upload.s3.us-east-2.amazonaws.com/will-jensen-huang-be-richest-person-on-december-31-iU8eWlv0KU_b.jpg",
-  "cid": "0x602bf4a63f17aaccf05e62a9884f6abd6f01ca41c4ceb657d34957ed22b00179",
-  "slug": "jensen-huang-announced-resignation-or-removal-again-by-december-31-2026",
-  "side": "SELL",
-  "out": "Yes",
-  "price": 0.0696,
-  "usd": 1.04,
-  "shares": 15.0,
-  "ts": 1796322839,
-  "held": 1427.42,
-  "heldUsd": 107.06,
-  "peak": 2432.14,
-  "chip": "With",
-  "split": "5/6",
-  "arrow": "\u2191",
-  "fills": [],
-  "id": 87
- },
- {
-  "a": "0x43440ab002eaac9fede6f9d21bea96d84228f90d",
-  "n": "M888",
-  "avatar": "",
-  "t": "Will a Senate committee vote to subpoena Howard Lutnick before 2028?",
-  "url": "https://polymarket.com/event/who-will-a-senate-committee-vote-to-subpoena-before-2028/will-a-senate-committee-vote-to-subpoena-howard-lutnick-before-2028",
-  "img": "https://polymarket-upload.s3.us-east-2.amazonaws.com/which-party-wins-the-senate-in-the-2026-midterms-OXeDuHUkn3kf.png",
-  "cid": "0x5d5bb6c21288857a8919dc298d3b6bf104bec1482ef082ef09c97ca9615e6bc0",
-  "slug": "will-a-senate-committee-vote-to-subpoena-howard-lutnick-before-2028",
-  "side": "SELL",
-  "out": "Yes",
-  "price": 0.89,
-  "usd": 422.54,
-  "shares": 474.76,
-  "ts": 1796322820,
-  "held": 0.0,
-  "heldUsd": 0.0,
-  "peak": 474.76,
-  "chip": "Exited",
-  "split": "",
-  "arrow": "",
-  "fills": [],
-  "id": 88
- },
- {
-  "a": "0x5a218c7ad04135830a45c41aaed7294df7809318",
-  "n": "balthazar",
-  "avatar": "https://polymarket-upload.s3.us-east-2.amazonaws.com/profile-image-1873784-90701920-ed3d-4d2c-bfee-9129b7f735a0.gif",
-  "t": "Will the price of XRP be above $0.70 on December 4?",
-  "url": "https://polymarket.com/event/xrp-above-on-december-4-2026/xrp-above-0pt7-on-december-4-2026",
-  "img": "https://polymarket-upload.s3.us-east-2.amazonaws.com/XRP-logo.png",
-  "cid": "0xab947033185fe7520a72172514cc76682a166e2d8af44dc775c5d56c762f6004",
-  "slug": "xrp-above-0pt7-on-december-4-2026",
-  "side": "BUY",
-  "out": "Yes",
-  "price": 0.972,
-  "usd": 21.71,
-  "shares": 22.34,
-  "ts": 1796322791,
-  "held": 72.34,
-  "heldUsd": 71.22,
-  "peak": 72.34,
-  "chip": "First",
-  "split": "",
-  "arrow": "\u2191",
-  "fills": [],
-  "id": 89
- },
- {
-  "a": "0x1f0a343513aa6060488fabe96960e6d1e177f7aa",
-  "n": "archaic",
-  "avatar": "https://polymarket-upload.s3.us-east-2.amazonaws.com/d_d_usepic_b134fd85-ac75-4474-b983-d5196b546338_1739983370667.webp",
-  "t": "Israel x Turkey military clash before 2027?",
-  "url": "https://polymarket.com/event/israel-x-turkey-military-clash-before-2027",
-  "img": "https://polymarket-upload.s3.us-east-2.amazonaws.com/israel-x-turkey-military-clash-by-MraP5uAn87e2.jpg",
-  "cid": "0xe34a08b2a8d0f9e5033dc1bc1ee153509e414196c3e8044d5e99b64b974eeea6",
-  "slug": "israel-x-turkey-military-clash-before-2027",
-  "side": "BUY",
-  "out": "No",
-  "price": 0.98,
-  "usd": 177.51,
-  "shares": 181.13,
-  "ts": 1796322733,
-  "held": 2140.54,
-  "heldUsd": 2100.94,
-  "peak": 2140.54,
-  "chip": "With",
-  "split": "6/6",
-  "arrow": "",
-  "fills": [],
-  "id": 90
- },
- {
-  "a": "0x60a92c8620846d81f5ea17b0564e0d4b7c545a71",
-  "n": "paddaa",
-  "avatar": "https://polymarket-upload.s3.us-east-2.amazonaws.com/profile-image-3154451-d1120fcc-6e76-4148-b6a3-3622eebeee2e.jpeg",
-  "t": "Who leaves the Trump administration first: Rubio or Hegseth?",
-  "url": "https://polymarket.com/event/who-leaves-the-trump-administration-first-rubio-or-hegseth",
-  "img": "https://polymarket-upload.s3.us-east-2.amazonaws.com/who-will-leave-trump-administration-in-2025-I6Rk9u0UMDav.jpg",
-  "cid": "0x6d9757071033f308691f7e99a84c69716dd7a74aed4665dba76164f023f8197b",
-  "slug": "who-leaves-the-trump-administration-first-rubio-or-hegseth",
-  "side": "SELL",
-  "out": "Hegseth",
-  "price": 0.7883,
-  "usd": 175.8,
-  "shares": 223.0,
-  "ts": 1796322679,
-  "held": 576.88,
-  "heldUsd": 423.72,
-  "peak": 799.88,
-  "chip": "Against",
-  "split": "2/2",
-  "arrow": "",
-  "fills": [],
-  "id": 91
- },
- {
-  "a": "0x5a218c7ad04135830a45c41aaed7294df7809318",
-  "n": "balthazar",
-  "avatar": "https://polymarket-upload.s3.us-east-2.amazonaws.com/profile-image-1873784-90701920-ed3d-4d2c-bfee-9129b7f735a0.gif",
-  "t": "Will the highest temperature in Warsaw be 2\u00b0C on December 3?",
-  "url": "https://polymarket.com/event/highest-temperature-in-warsaw-on-december-3-2026/highest-temperature-in-warsaw-on-december-3-2026-2c",
-  "img": "https://polymarket-upload.s3.us-east-2.amazonaws.com/warsaw-7f43eebaf6.jpg",
-  "cid": "0x02885d47f19da19d9e89052379a5c4e73e000b00000000000000000000000500",
-  "slug": "highest-temperature-in-warsaw-on-december-3-2026-2c",
-  "side": "BUY",
-  "out": "No",
-  "price": 0.07,
-  "usd": 1.4,
-  "shares": 20.0,
-  "ts": 1796322664,
-  "held": 6.87,
-  "heldUsd": 0.2,
-  "peak": 42.09,
-  "chip": "First",
-  "split": "",
-  "arrow": "\u2191",
-  "fills": [],
-  "id": 92
- },
- {
-  "a": "0x43440ab002eaac9fede6f9d21bea96d84228f90d",
-  "n": "M888",
-  "avatar": "",
-  "t": "Jensen Huang announced resignation or removal again by December 31, 2026?",
-  "url": "https://polymarket.com/event/jensen-huang-out-as-nvidia-ceo-again-byptptpt/jensen-huang-announced-resignation-or-removal-again-by-december-31-2026",
-  "img": "https://polymarket-upload.s3.us-east-2.amazonaws.com/will-jensen-huang-be-richest-person-on-december-31-iU8eWlv0KU_b.jpg",
-  "cid": "0x602bf4a63f17aaccf05e62a9884f6abd6f01ca41c4ceb657d34957ed22b00179",
-  "slug": "jensen-huang-announced-resignation-or-removal-again-by-december-31-2026",
-  "side": "SELL",
-  "out": "Yes",
-  "price": 0.072,
-  "usd": 61.7,
-  "shares": 856.98,
-  "ts": 1796322625,
-  "held": 0.0,
-  "heldUsd": 0.0,
-  "peak": 3333.0,
-  "chip": "With",
-  "split": "5/6",
-  "arrow": "\u2191",
-  "fills": [],
-  "id": 93
- },
- {
-  "a": "0x9ad091ca2e8f1bd69f27662edcb49dceeaa5bf3d",
-  "n": "PaddyAlpha",
-  "avatar": "https://polymarket-upload.s3.us-east-2.amazonaws.com/profile-image-1240150-021c4d43-6f52-420d-a457-6c631c9d922d.gif",
-  "t": "Will the average Ornn H100 rental price in January 2027 be above $3.00?",
-  "url": "https://polymarket.com/event/h100-average-rental-price-in-january-2027/h100-average-rental-price-in-january-2027-above-3pt00",
-  "img": "https://polymarket-upload.s3.us-east-2.amazonaws.com/h100-e59121038c.jpg",
-  "cid": "0x6dfcb9b361853768edfee746361b45aa1df575bac4740151b567bc69634c8a16",
-  "slug": "h100-average-rental-price-in-january-2027-above-3pt00",
-  "side": "BUY",
-  "out": "Yes",
-  "price": 0.47,
-  "usd": 117.5,
-  "shares": 250.0,
-  "ts": 1796322586,
-  "held": 410.0,
-  "heldUsd": 190.65,
-  "peak": 410.0,
-  "chip": "With",
-  "split": "1/2",
-  "arrow": "",
-  "fills": [],
-  "id": 94
- },
- {
-  "a": "0x7c3db723f1d4d8cb9c550095203b686cb11e5c6b",
-  "n": "Car",
-  "avatar": "https://polymarket-upload.s3.us-east-2.amazonaws.com/profile-image-501613-aa434e55-7732-41b1-9650-83a9d1d716ef.png",
-  "t": "Will Dario Amodei be TIME Person of the Year 2026?",
-  "url": "https://polymarket.com/event/time-person-of-the-year-2026/will-dario-amodei-be-time-person-of-the-year-2026",
-  "img": "https://polymarket-upload.s3.us-east-2.amazonaws.com/time-2024-person-of-the-year-opFCUnLfR7Sv.png",
-  "cid": "0x2ec3186c25af8ca0e431db6fee3513489f6eddd7242c42eee59931b483d766ce",
-  "slug": "will-dario-amodei-be-time-person-of-the-year-2026",
-  "side": "BUY",
-  "out": "No",
-  "price": 0.94,
-  "usd": 940.0,
-  "shares": 1000.0,
-  "ts": 1796322535,
-  "held": 1000.0,
-  "heldUsd": 944.5,
-  "peak": 1000.0,
-  "chip": "With",
-  "split": "3/3",
-  "arrow": "\u2191",
-  "fills": [],
-  "id": 95
- },
- {
-  "a": "0x1ee9a5fc09665909c0cce297c581703bfbb9197f",
-  "n": "vinii",
-  "avatar": "https://polymarket-upload.s3.us-east-2.amazonaws.com/profile-image-3182982-b6b5b95b-0f9e-4483-ac26-fd178a3bcfdf.jpeg",
-  "t": "Will the next Claude Opus model (5.6+) debut with an HLE-Diamond score of 70% or higher?",
-  "url": "https://polymarket.com/event/next-claude-opus-model-5pt6-hle-diamond-debut/will-the-next-claude-opus-model-5pt6-debut-with-an-hle-diamond-score-of-70-or-higher",
-  "img": "https://polymarket-upload.s3.us-east-2.amazonaws.com/claude-4pt7-released-by-LSHFPBEUsncm.png",
-  "cid": "0x396d430f7eec0626726b891e12e4536e7a1cc6ac7942e9f51174709039243f77",
-  "slug": "will-the-next-claude-opus-model-5pt6-debut-with-an-hle-diamond-score-of-70-or-higher",
-  "side": "SELL",
-  "out": "Yes",
-  "price": 0.6753,
-  "usd": 372.11,
-  "shares": 551.0,
-  "ts": 1796322487,
-  "held": 0.0,
-  "heldUsd": 0.0,
-  "peak": 551.0,
-  "chip": "Exited",
-  "split": "",
-  "arrow": "\u2193",
-  "fills": [],
-  "id": 96
- },
- {
-  "a": "0x154794795d978c5890b3f69264311f0bd966d066",
-  "n": "PMTraderAdam",
-  "avatar": "https://polymarket-upload.s3.us-east-2.amazonaws.com/profile-image-518067-8aa46ee9-7915-478a-aaf6-d23efd3ac1e9.png",
-  "t": "Will Zohran Mamdani be TIME Person of the Year 2026?",
-  "url": "https://polymarket.com/event/time-person-of-the-year-2026/will-zohran-mamdani-be-time-person-of-the-year-2026",
-  "img": "https://polymarket-upload.s3.us-east-2.amazonaws.com/time-2024-person-of-the-year-opFCUnLfR7Sv.png",
-  "cid": "0x9c08dd09883c33419b3dc35ee73720c0f69c33246c1c8370f9572279707a40d5",
-  "slug": "will-zohran-mamdani-be-time-person-of-the-year-2026",
-  "side": "SELL",
-  "out": "No",
-  "price": 0.85,
-  "usd": 2.99,
-  "shares": 3.52,
-  "ts": 1796322466,
-  "held": 496.48,
-  "heldUsd": 419.53,
-  "peak": 500.0,
-  "chip": "Against",
-  "split": "9/10",
-  "arrow": "\u2191",
-  "fills": [],
-  "id": 97
- },
- {
-  "a": "0x0787a58e205a70320db638113fe8da18c8800ca3",
-  "n": "melonmanm",
-  "avatar": "",
-  "t": "Cloudflare warning revealed as a quantum computing advance by March 31?",
-  "url": "https://polymarket.com/event/cloudflare-ceos-encryption-warning-what-was-found/cloudflare-warning-revealed-as-a-quantum-computing-advance-by-march-31",
-  "img": "https://polymarket-upload.s3.us-east-2.amazonaws.com/another-cloudflare-outage-by-december-31-ZvgP8wCUPojG.png",
-  "cid": "0x0143d60cd9e6ce6c8e8b68b37318fee903000000000000000000000000000000",
-  "slug": "cloudflare-warning-revealed-as-a-quantum-computing-advance-by-march-31",
-  "side": "BUY",
-  "out": "No",
-  "price": 0.88,
-  "usd": 33.44,
-  "shares": 38.0,
-  "ts": 1796322446,
-  "held": 170.6,
-  "heldUsd": 158.66,
-  "peak": 170.6,
-  "chip": "With",
-  "split": "1/1",
-  "arrow": "\u2191",
-  "fills": [],
-  "id": 98
- },
- {
-  "a": "0xc4086b708cd3a50880b7069add1a1a80000f4675",
-  "n": "JJo",
-  "avatar": "https://polymarket-upload.s3.us-east-2.amazonaws.com/profile-image-508207-408334b1-8add-4dd3-96b4-52c69671de6c.png",
-  "t": "Will Marjorie Taylor Greene win the 2028 US Presidential Election?",
-  "url": "https://polymarket.com/event/presidential-election-winner-2028/will-marjorie-taylor-greene-win-the-2028-us-presidential-election",
-  "img": "https://polymarket-upload.s3.us-east-2.amazonaws.com/pres-2028-marjorie-taylor-greene-5cb1b864b7.jpg",
-  "cid": "0x9d99aee560bc009687eda1b67e40dd275a42e1cb782af0fb0db6c8912008615c",
-  "slug": "will-marjorie-taylor-greene-win-the-2028-us-presidential-election",
-  "side": "SELL",
-  "out": "Yes",
-  "price": 0.002,
-  "usd": 7.18,
-  "shares": 3591.61,
-  "ts": 1796322332,
-  "held": 0.0,
-  "heldUsd": 0.0,
-  "peak": 3591.61,
-  "chip": "Against",
-  "split": "6/6",
-  "arrow": "\u2193",
-  "fills": [],
-  "id": 99
- },
- {
-  "a": "0x0787a58e205a70320db638113fe8da18c8800ca3",
-  "n": "melonmanm",
-  "avatar": "",
-  "t": "Cloudflare warning revealed as a quantum computing advance by March 31?",
-  "url": "https://polymarket.com/event/cloudflare-ceos-encryption-warning-what-was-found/cloudflare-warning-revealed-as-a-quantum-computing-advance-by-march-31",
-  "img": "https://polymarket-upload.s3.us-east-2.amazonaws.com/another-cloudflare-outage-by-december-31-ZvgP8wCUPojG.png",
-  "cid": "0x0143d60cd9e6ce6c8e8b68b37318fee903000000000000000000000000000000",
-  "slug": "cloudflare-warning-revealed-as-a-quantum-computing-advance-by-march-31",
-  "side": "BUY",
-  "out": "No",
-  "price": 0.88,
-  "usd": 10.56,
-  "shares": 12.0,
-  "ts": 1796322307,
-  "held": 170.6,
-  "heldUsd": 158.66,
-  "peak": 170.6,
-  "chip": "With",
-  "split": "1/1",
-  "arrow": "\u2191",
-  "fills": [],
-  "id": 100
- },
- {
-  "a": "0x0787a58e205a70320db638113fe8da18c8800ca3",
-  "n": "melonmanm",
-  "avatar": "",
-  "t": "Cloudflare warning revealed as an elliptic-curve weakness by March 31?",
-  "url": "https://polymarket.com/event/cloudflare-ceos-encryption-warning-what-was-found/cloudflare-warning-revealed-as-an-elliptic-curve-weakness-by-march-31",
-  "img": "https://polymarket-upload.s3.us-east-2.amazonaws.com/another-cloudflare-outage-by-december-31-ZvgP8wCUPojG.png",
-  "cid": "0x010147a0f34c1ea2fa5859978cdffe7f37000000000000000000000000000000",
-  "slug": "cloudflare-warning-revealed-as-an-elliptic-curve-weakness-by-march-31",
-  "side": "BUY",
-  "out": "Yes",
-  "price": 0.4232,
-  "usd": 415.96,
-  "shares": 982.85,
-  "ts": 1796322305,
-  "held": 1002.85,
-  "heldUsd": 416.18,
-  "peak": 1052.85,
-  "chip": "With",
-  "split": "1/2",
-  "arrow": "\u2191",
-  "fills": [
-   {
-    "ts": 1796322301,
-    "usd": 368.72,
-    "shares": 882.85,
-    "price": 0.4056
-   },
-   {
-    "ts": 1796322305,
-    "usd": 47.24,
-    "shares": 100.0,
-    "price": 0.46
-   }
-  ],
-  "id": 101
- },
- {
-  "a": "0x1ee9a5fc09665909c0cce297c581703bfbb9197f",
-  "n": "vinii",
-  "avatar": "https://polymarket-upload.s3.us-east-2.amazonaws.com/profile-image-3182982-b6b5b95b-0f9e-4483-ac26-fd178a3bcfdf.jpeg",
-  "t": "Will Oracle default before 2028?",
-  "url": "https://polymarket.com/event/which-ai-companies-default-before-2028/will-oracle-default-before-2028-1",
-  "img": "https://polymarket-upload.s3.us-east-2.amazonaws.com/orcl-quarterly-earnings-nongaap-eps-03-09-2026-1pt71-KUB7vELMhinc.png",
-  "cid": "0x018e3b4ee531651dfd7612dc3756cc5293000000000000000000000000000000",
-  "slug": "will-oracle-default-before-2028-1",
-  "side": "SELL",
-  "out": "No",
-  "price": 0.8747,
-  "usd": 23.94,
-  "shares": 27.37,
-  "ts": 1796322281,
-  "held": 0.0,
-  "heldUsd": 0.0,
-  "peak": 909.32,
-  "chip": "Exited",
-  "split": "",
-  "arrow": "",
-  "fills": [],
-  "id": 102
- },
- {
-  "a": "0x0787a58e205a70320db638113fe8da18c8800ca3",
-  "n": "melonmanm",
-  "avatar": "",
-  "t": "Cloudflare warning revealed as a post-quantum cryptography weakness by March 31?",
-  "url": "https://polymarket.com/event/cloudflare-ceos-encryption-warning-what-was-found/cloudflare-warning-revealed-as-a-post-quantum-cryptography-weakness-by-march-31",
-  "img": "https://polymarket-upload.s3.us-east-2.amazonaws.com/another-cloudflare-outage-by-december-31-ZvgP8wCUPojG.png",
-  "cid": "0x01803a3bd7b1bb2ece48c4b8bf1b667310000000000000000000000000000000",
-  "slug": "cloudflare-warning-revealed-as-a-post-quantum-cryptography-weakness-by-march-31",
-  "side": "BUY",
-  "out": "Yes",
-  "price": 0.08,
-  "usd": 8.0,
-  "shares": 100.0,
-  "ts": 1796322254,
-  "held": 252.61,
-  "heldUsd": 18.95,
-  "peak": 252.61,
-  "chip": "Exited",
-  "split": "",
-  "arrow": "",
-  "fills": [],
-  "id": 103
- },
- {
-  "a": "0x614dc8d3542c12103d2c6a3553fd761e391d1546",
-  "n": "mr.ozi",
-  "avatar": "https://polymarket-upload.s3.us-east-2.amazonaws.com/Capture_2c5e68de-e9d9-41e8-b25d-2dcc67eefc45_1721219990648.PNG",
-  "t": "Russia military action against an EU country by December 31, 2026?",
-  "url": "https://polymarket.com/event/russia-military-action-against-eu-country-byptptpt/russia-military-action-against-eu-country-by-december-31-2026",
-  "img": "https://polymarket-upload.s3.us-east-2.amazonaws.com/will-russia-invade-a-nato-country-in-2025-VY0jfZfvLhyJ.jpg",
-  "cid": "0x575d41dd1659790a3d92bcd3c078d5d6a9f0f5d16c9a828e600cc85d1d08ea37",
-  "slug": "russia-military-action-against-eu-country-by-december-31-2026",
-  "side": "BUY",
-  "out": "Yes",
-  "price": 0.216,
-  "usd": 226.8,
-  "shares": 1050.0,
-  "ts": 1796322248,
-  "held": 1656.44,
-  "heldUsd": 382.64,
-  "peak": 1656.44,
-  "chip": "With",
-  "split": "5/6",
-  "arrow": "\u2191",
-  "fills": [],
-  "id": 104
- },
- {
-  "a": "0xa8c63f775ddbbe66b56614191747def3021444e8",
-  "n": "Tenebrus7",
-  "avatar": "https://polymarket-upload.s3.us-east-2.amazonaws.com/profile-image-561226-af4d2e36-9a46-4216-8305-ab6d8c97d1ce.png",
-  "t": "Will TIME's Person of the Year for 2026 be a woman?",
-  "url": "https://polymarket.com/event/will-times-person-of-the-year-for-2026-be-a-woman",
-  "img": "https://polymarket-upload.s3.us-east-2.amazonaws.com/time-2024-person-of-the-year-opFCUnLfR7Sv.png",
-  "cid": "0x01cdfffc06cbc57b051936498acb4b1f88000000000000000000000000000000",
-  "slug": "will-times-person-of-the-year-for-2026-be-a-woman",
-  "side": "BUY",
-  "out": "Yes",
-  "price": 0.37,
-  "usd": 8.95,
-  "shares": 24.2,
-  "ts": 1796322227,
-  "held": 24.2,
-  "heldUsd": 9.44,
-  "peak": 24.2,
-  "chip": "First",
-  "split": "",
-  "arrow": "\u2191",
-  "fills": [
-   {
-    "ts": 1796322214,
-    "usd": 1.55,
-    "shares": 4.2,
-    "price": 0.37
-   },
-   {
-    "ts": 1796322227,
-    "usd": 7.4,
-    "shares": 20.0,
-    "price": 0.37
-   }
-  ],
-  "id": 105
- },
- {
-  "a": "0x5a218c7ad04135830a45c41aaed7294df7809318",
-  "n": "balthazar",
-  "avatar": "https://polymarket-upload.s3.us-east-2.amazonaws.com/profile-image-1873784-90701920-ed3d-4d2c-bfee-9129b7f735a0.gif",
-  "t": "Tesla and SpaceX merger officially announced by February 28, 2027?",
-  "url": "https://polymarket.com/event/tesla-and-spacex-merger-officially-announced-by-june-30/tesla-and-spacex-merger-officially-announced-by-february-28-2027",
-  "img": "https://polymarket-upload.s3.us-east-2.amazonaws.com/tesla-and-spacex-merger-officially-announced-by-june-30-iEcHeObGGIJl.jpg",
-  "cid": "0xb817da457dae6a61243545179b07b247ff68da8d9b491d186423e9e7ec8f8445",
-  "slug": "tesla-and-spacex-merger-officially-announced-by-february-28-2027",
-  "side": "SELL",
-  "out": "No",
-  "price": 0.0811,
-  "usd": 8.28,
-  "shares": 102.11,
-  "ts": 1796322154,
-  "held": 339.3,
-  "heldUsd": 42.41,
-  "peak": 500.0,
-  "chip": "With",
-  "split": "2/4",
-  "arrow": "\u2193",
-  "fills": [
-   {
-    "ts": 1796322136,
-    "usd": 7.28,
-    "shares": 91.0,
-    "price": 0.08
-   },
-   {
-    "ts": 1796322154,
-    "usd": 1.0,
-    "shares": 11.11,
-    "price": 0.09
-   }
-  ],
-  "id": 106
- },
- {
-  "a": "0x1ee9a5fc09665909c0cce297c581703bfbb9197f",
-  "n": "vinii",
-  "avatar": "https://polymarket-upload.s3.us-east-2.amazonaws.com/profile-image-3182982-b6b5b95b-0f9e-4483-ac26-fd178a3bcfdf.jpeg",
-  "t": "Tesla and SpaceX merger officially announced by February 28, 2027?",
-  "url": "https://polymarket.com/event/tesla-and-spacex-merger-officially-announced-by-june-30/tesla-and-spacex-merger-officially-announced-by-february-28-2027",
-  "img": "https://polymarket-upload.s3.us-east-2.amazonaws.com/tesla-and-spacex-merger-officially-announced-by-june-30-iEcHeObGGIJl.jpg",
-  "cid": "0xb817da457dae6a61243545179b07b247ff68da8d9b491d186423e9e7ec8f8445",
-  "slug": "tesla-and-spacex-merger-officially-announced-by-february-28-2027",
-  "side": "BUY",
-  "out": "No",
-  "price": 0.0837,
-  "usd": 10.96,
-  "shares": 131.0,
-  "ts": 1796322136,
-  "held": 131.0,
-  "heldUsd": 16.38,
-  "peak": 131.0,
-  "chip": "Against",
-  "split": "2/4",
-  "arrow": "\u2193",
-  "fills": [],
-  "id": 107
- },
- {
-  "a": "0x0787a58e205a70320db638113fe8da18c8800ca3",
-  "n": "melonmanm",
-  "avatar": "",
-  "t": "Cloudflare warning revealed as a post-quantum cryptography weakness by March 31?",
-  "url": "https://polymarket.com/event/cloudflare-ceos-encryption-warning-what-was-found/cloudflare-warning-revealed-as-a-post-quantum-cryptography-weakness-by-march-31",
-  "img": "https://polymarket-upload.s3.us-east-2.amazonaws.com/another-cloudflare-outage-by-december-31-ZvgP8wCUPojG.png",
-  "cid": "0x01803a3bd7b1bb2ece48c4b8bf1b667310000000000000000000000000000000",
-  "slug": "cloudflare-warning-revealed-as-a-post-quantum-cryptography-weakness-by-march-31",
-  "side": "BUY",
-  "out": "Yes",
-  "price": 0.08,
-  "usd": 9.6,
-  "shares": 120.0,
-  "ts": 1796322049,
-  "held": 252.61,
-  "heldUsd": 18.95,
-  "peak": 252.61,
-  "chip": "Exited",
-  "split": "",
-  "arrow": "",
-  "fills": [
-   {
-    "ts": 1796321906,
-    "usd": 2.4,
-    "shares": 30.0,
-    "price": 0.08
-   },
-   {
-    "ts": 1796321968,
-    "usd": 1.6,
-    "shares": 20.0,
-    "price": 0.08
-   },
-   {
-    "ts": 1796322049,
-    "usd": 5.6,
-    "shares": 70.0,
-    "price": 0.08
-   }
-  ],
-  "id": 108
- },
- {
-  "a": "0x5a218c7ad04135830a45c41aaed7294df7809318",
-  "n": "balthazar",
-  "avatar": "https://polymarket-upload.s3.us-east-2.amazonaws.com/profile-image-1873784-90701920-ed3d-4d2c-bfee-9129b7f735a0.gif",
-  "t": "Will the price of Solana be between $70 and $80 on December 4?",
-  "url": "https://polymarket.com/event/solana-price-on-december-4-2026/will-the-price-of-solana-be-between-70-80-on-december-4-2026",
-  "img": "https://polymarket-upload.s3.us-east-2.amazonaws.com/SOL-logo.png",
-  "cid": "0x222ef2bd07039a3d89089edf6e3dc817349f7fc3f38adf89f03153b115f8d301",
-  "slug": "will-the-price-of-solana-be-between-70-80-on-december-4-2026",
-  "side": "BUY",
-  "out": "No",
-  "price": 0.8314,
-  "usd": 8.3,
-  "shares": 9.99,
-  "ts": 1796322025,
-  "held": 139.99,
-  "heldUsd": 111.29,
-  "peak": 139.99,
-  "chip": "First",
-  "split": "",
-  "arrow": "",
-  "fills": [],
-  "id": 109
- },
- {
-  "a": "0x5a218c7ad04135830a45c41aaed7294df7809318",
-  "n": "balthazar",
-  "avatar": "https://polymarket-upload.s3.us-east-2.amazonaws.com/profile-image-1873784-90701920-ed3d-4d2c-bfee-9129b7f735a0.gif",
-  "t": "Will the price of Solana be above $70 on December 4?",
-  "url": "https://polymarket.com/event/solana-above-on-december-4-2026/solana-above-70-on-december-4-2026",
-  "img": "https://polymarket-upload.s3.us-east-2.amazonaws.com/SOL-logo.png",
-  "cid": "0xabdb679f65e30ab3ce40a7f97cc0cd4f803cd1f5fc563398aedc377db51fb031",
-  "slug": "solana-above-70-on-december-4-2026",
-  "side": "BUY",
-  "out": "Yes",
-  "price": 0.16,
-  "usd": 1.6,
-  "shares": 10.0,
-  "ts": 1796322025,
-  "held": 186.53,
-  "heldUsd": 36.37,
-  "peak": 186.53,
-  "chip": "First",
-  "split": "",
-  "arrow": "",
-  "fills": [],
-  "id": 110
- },
- {
-  "a": "0x5a218c7ad04135830a45c41aaed7294df7809318",
-  "n": "balthazar",
-  "avatar": "https://polymarket-upload.s3.us-east-2.amazonaws.com/profile-image-1873784-90701920-ed3d-4d2c-bfee-9129b7f735a0.gif",
-  "t": "Will the price of Ethereum be above $1,400 on December 4?",
-  "url": "https://polymarket.com/event/ethereum-above-on-december-4-2026/ethereum-above-1400-on-december-4-2026",
-  "img": "https://polymarket-upload.s3.us-east-2.amazonaws.com/ETH+fullsize.jpg",
-  "cid": "0x1d7d7a6a033c1426e4e73e40eb889448f50ff8e3b9260b5dd7584aa245b53fce",
-  "slug": "ethereum-above-1400-on-december-4-2026",
-  "side": "BUY",
-  "out": "Yes",
-  "price": 0.956,
-  "usd": 28.68,
-  "shares": 30.0,
-  "ts": 1796322019,
-  "held": 40.58,
-  "heldUsd": 39.0,
-  "peak": 40.58,
-  "chip": "First",
-  "split": "",
-  "arrow": "",
-  "fills": [],
-  "id": 111
- },
- {
-  "a": "0x9ad091ca2e8f1bd69f27662edcb49dceeaa5bf3d",
-  "n": "PaddyAlpha",
-  "avatar": "https://polymarket-upload.s3.us-east-2.amazonaws.com/profile-image-1240150-021c4d43-6f52-420d-a457-6c631c9d922d.gif",
-  "t": "US announces end of Iranian blockade by December 31, 2026?",
-  "url": "https://polymarket.com/event/us-announces-end-of-iranian-blockade-byptptpt-20260713152715080/us-announces-end-of-iranian-blockade-by-december-31-2026-20260727171803489-375-949-645-919-269-157-255-857",
-  "img": "https://polymarket-upload.s3.us-east-2.amazonaws.com/us-announces-blockade-on-iran-byptptpt-20260622191049039-hE3ZTZ51JJy3.jpg",
-  "cid": "0x46ca741da4abd7ffa993f59ac65bfe83de43ae027accac71d263a493e44064e7",
-  "slug": "us-announces-end-of-iranian-blockade-by-december-31-2026-20260727171803489-375-949-645-919-269-157-255-857",
-  "side": "BUY",
-  "out": "Yes",
-  "price": 0.07,
-  "usd": 13.69,
-  "shares": 195.57,
-  "ts": 1796321972,
-  "held": 7806.91,
-  "heldUsd": 542.58,
-  "peak": 8440.4,
-  "chip": "Against",
-  "split": "7/13",
-  "arrow": "\u2193",
-  "fills": [],
-  "id": 112
- },
- {
-  "a": "0x9ad091ca2e8f1bd69f27662edcb49dceeaa5bf3d",
-  "n": "PaddyAlpha",
-  "avatar": "https://polymarket-upload.s3.us-east-2.amazonaws.com/profile-image-1240150-021c4d43-6f52-420d-a457-6c631c9d922d.gif",
-  "t": "Will Trump speak to Ursula von der Leyen by December 31?",
-  "url": "https://polymarket.com/event/who-will-trump-speak-to-by-december-31-2026/will-trump-speak-to-ursula-von-der-leyen-by-december-31-2026",
-  "img": "https://polymarket-upload.s3.us-east-2.amazonaws.com/will-trump-talk-to-ursula-von-der-leyen-in-february-5e38CuphRam-.jpg",
-  "cid": "0x853fcab854d60d1d455fdc1adb974158f8f22fb3564da6af41fe994c72e5fca1",
-  "slug": "will-trump-speak-to-ursula-von-der-leyen-by-december-31-2026",
-  "side": "BUY",
-  "out": "No",
-  "price": 0.06,
-  "usd": 3.3,
-  "shares": 55.0,
-  "ts": 1796321929,
-  "held": 293.02,
-  "heldUsd": 16.12,
-  "peak": 293.02,
-  "chip": "Exited",
-  "split": "",
-  "arrow": "",
-  "fills": [],
-  "id": 113
- },
- {
-  "a": "0x0787a58e205a70320db638113fe8da18c8800ca3",
-  "n": "melonmanm",
-  "avatar": "",
-  "t": "Cloudflare warning revealed as an implementation flaw by March 31?",
-  "url": "https://polymarket.com/event/cloudflare-ceos-encryption-warning-what-was-found/cloudflare-warning-revealed-as-an-implementation-flaw-by-march-31",
-  "img": "https://polymarket-upload.s3.us-east-2.amazonaws.com/another-cloudflare-outage-by-december-31-ZvgP8wCUPojG.png",
-  "cid": "0x013506abac98ad5bd58f3d74ed619a9282000000000000000000000000000000",
-  "slug": "cloudflare-warning-revealed-as-an-implementation-flaw-by-march-31",
-  "side": "BUY",
-  "out": "No",
-  "price": 0.84,
-  "usd": 57.51,
-  "shares": 68.47,
-  "ts": 1796321908,
-  "held": 568.47,
-  "heldUsd": 497.41,
-  "peak": 568.47,
-  "chip": "Against",
-  "split": "1/1",
-  "arrow": "\u2191",
-  "fills": [],
-  "id": 114
- },
- {
-  "a": "0x9ad091ca2e8f1bd69f27662edcb49dceeaa5bf3d",
-  "n": "PaddyAlpha",
-  "avatar": "https://polymarket-upload.s3.us-east-2.amazonaws.com/profile-image-1240150-021c4d43-6f52-420d-a457-6c631c9d922d.gif",
-  "t": "Will Trump speak to Luiz In\u00e1cio Lula da Silva by December 31?",
-  "url": "https://polymarket.com/event/who-will-trump-speak-to-by-december-31-2026/will-trump-speak-to-luiz-inacio-lula-da-silva-by-december-31-2026",
-  "img": "https://polymarket-upload.s3.us-east-2.amazonaws.com/will-trump-talk-to-luiz-incio-lula-da-silva-in-april--GAro3dOd-PI.jpg",
-  "cid": "0xff45297347edec722f65c312b2cb16fb9807ce6a68f5c88526c036857cac2908",
-  "slug": "will-trump-speak-to-luiz-inacio-lula-da-silva-by-december-31-2026",
-  "side": "BUY",
-  "out": "No",
-  "price": 0.06,
-  "usd": 1.06,
-  "shares": 17.73,
-  "ts": 1796321905,
-  "held": 351.63,
-  "heldUsd": 19.34,
-  "peak": 351.63,
-  "chip": "First",
-  "split": "",
-  "arrow": "",
-  "fills": [],
-  "id": 115
- },
- {
-  "a": "0x1ee9a5fc09665909c0cce297c581703bfbb9197f",
-  "n": "vinii",
-  "avatar": "https://polymarket-upload.s3.us-east-2.amazonaws.com/profile-image-3182982-b6b5b95b-0f9e-4483-ac26-fd178a3bcfdf.jpeg",
-  "t": "Will Juan Bravo be the next Spanish Minister of Finance?",
-  "url": "https://polymarket.com/event/next-spanish-minister-of-finance/will-juan-bravo-be-the-next-spanish-minister-of-finance",
-  "img": "https://polymarket-upload.s3.us-east-2.amazonaws.com/es26-min-juan-bravo-7077fbd0fe.jpg",
-  "cid": "0x0296ed09a4b82db578cbfbf8cd65f456cc008000000000000000000000000000",
-  "slug": "will-juan-bravo-be-the-next-spanish-minister-of-finance",
-  "side": "BUY",
-  "out": "No",
-  "price": 0.2849,
-  "usd": 68.07,
-  "shares": 238.9,
-  "ts": 1796321854,
-  "held": 238.9,
-  "heldUsd": 82.42,
-  "peak": 238.9,
-  "chip": "First",
-  "split": "",
-  "arrow": "\u2191",
-  "fills": [],
-  "id": 116
- },
- {
-  "a": "0x0787a58e205a70320db638113fe8da18c8800ca3",
-  "n": "melonmanm",
-  "avatar": "",
-  "t": "Cloudflare warning revealed as an implementation flaw by March 31?",
-  "url": "https://polymarket.com/event/cloudflare-ceos-encryption-warning-what-was-found/cloudflare-warning-revealed-as-an-implementation-flaw-by-march-31",
-  "img": "https://polymarket-upload.s3.us-east-2.amazonaws.com/another-cloudflare-outage-by-december-31-ZvgP8wCUPojG.png",
-  "cid": "0x013506abac98ad5bd58f3d74ed619a9282000000000000000000000000000000",
-  "slug": "cloudflare-warning-revealed-as-an-implementation-flaw-by-march-31",
-  "side": "BUY",
-  "out": "Yes",
-  "price": 0.12,
-  "usd": 60.0,
-  "shares": 500.0,
-  "ts": 1796321836,
-  "held": 500.0,
-  "heldUsd": 62.5,
-  "peak": 500.0,
-  "chip": "With",
-  "split": "1/1",
-  "arrow": "\u2191",
-  "fills": [
-   {
-    "ts": 1796321834,
-    "usd": 34.8,
-    "shares": 289.97,
-    "price": 0.12
-   },
-   {
-    "ts": 1796321836,
-    "usd": 10.52,
-    "shares": 87.66,
-    "price": 0.12
-   },
-   {
-    "ts": 1796321836,
-    "usd": 2.4,
-    "shares": 20.0,
-    "price": 0.12
-   },
-   {
-    "ts": 1796321836,
-    "usd": 12.28,
-    "shares": 102.37,
-    "price": 0.12
-   }
-  ],
-  "id": 117
- },
- {
-  "a": "0x9ad091ca2e8f1bd69f27662edcb49dceeaa5bf3d",
-  "n": "PaddyAlpha",
-  "avatar": "https://polymarket-upload.s3.us-east-2.amazonaws.com/profile-image-1240150-021c4d43-6f52-420d-a457-6c631c9d922d.gif",
-  "t": "Cloudflare warning revealed as an implementation flaw by March 31?",
-  "url": "https://polymarket.com/event/cloudflare-ceos-encryption-warning-what-was-found/cloudflare-warning-revealed-as-an-implementation-flaw-by-march-31",
-  "img": "https://polymarket-upload.s3.us-east-2.amazonaws.com/another-cloudflare-outage-by-december-31-ZvgP8wCUPojG.png",
-  "cid": "0x013506abac98ad5bd58f3d74ed619a9282000000000000000000000000000000",
-  "slug": "cloudflare-warning-revealed-as-an-implementation-flaw-by-march-31",
-  "side": "BUY",
-  "out": "Yes",
-  "price": 0.11,
-  "usd": 1.21,
-  "shares": 11.03,
-  "ts": 1796321836,
-  "held": 11.03,
-  "heldUsd": 1.38,
-  "peak": 11.03,
-  "chip": "First",
-  "split": "",
-  "arrow": "\u2191",
-  "fills": [],
-  "id": 118
- },
- {
-  "a": "0x43440ab002eaac9fede6f9d21bea96d84228f90d",
-  "n": "M888",
-  "avatar": "",
-  "t": "Will a Senate committee vote to subpoena Howard Lutnick before 2028?",
-  "url": "https://polymarket.com/event/who-will-a-senate-committee-vote-to-subpoena-before-2028/will-a-senate-committee-vote-to-subpoena-howard-lutnick-before-2028",
-  "img": "https://polymarket-upload.s3.us-east-2.amazonaws.com/which-party-wins-the-senate-in-the-2026-midterms-OXeDuHUkn3kf.png",
-  "cid": "0x5d5bb6c21288857a8919dc298d3b6bf104bec1482ef082ef09c97ca9615e6bc0",
-  "slug": "will-a-senate-committee-vote-to-subpoena-howard-lutnick-before-2028",
-  "side": "BUY",
-  "out": "Yes",
-  "price": 0.7773,
-  "usd": 223.8,
-  "shares": 287.9,
-  "ts": 1796321825,
-  "held": 0.0,
-  "heldUsd": 0.0,
-  "peak": 474.76,
-  "chip": "Exited",
-  "split": "",
   "arrow": "",
   "fills": [],
   "id": 119
