@@ -1,5 +1,1520 @@
 [
  {
+  "a": "0x7c3db723f1d4d8cb9c550095203b686cb11e5c6b",
+  "n": "Car",
+  "avatar": "https://polymarket-upload.s3.us-east-2.amazonaws.com/profile-image-501613-aa434e55-7732-41b1-9650-83a9d1d716ef.png",
+  "t": "Bitcoin Up or Down - December 4, 6:30PM-6:45PM ET",
+  "url": "https://polymarket.com/event/btc-updown-15m-1796427000",
+  "img": "https://polymarket-upload.s3.us-east-2.amazonaws.com/BTC+fullsize.png",
+  "cid": "0x01ed59d1963ee12f1b97141da3c351544e000000000000000000000000000000",
+  "slug": "btc-updown-15m-1796427000",
+  "side": "BUY",
+  "out": "Down",
+  "price": 0.5,
+  "usd": 173.03,
+  "shares": 346.07,
+  "ts": 1796426953,
+  "held": 346.07,
+  "heldUsd": 174.77,
+  "peak": 346.07,
+  "chip": "First",
+  "split": "",
+  "arrow": "\u2191",
+  "fills": [
+   {
+    "ts": 1796426921,
+    "usd": 7.75,
+    "shares": 15.49,
+    "price": 0.5
+   },
+   {
+    "ts": 1796426933,
+    "usd": 10.0,
+    "shares": 20.0,
+    "price": 0.5
+   },
+   {
+    "ts": 1796426942,
+    "usd": 2.9,
+    "shares": 5.8,
+    "price": 0.5
+   },
+   {
+    "ts": 1796426942,
+    "usd": 15.03,
+    "shares": 30.06,
+    "price": 0.5
+   },
+   {
+    "ts": 1796426942,
+    "usd": 15.0,
+    "shares": 30.0,
+    "price": 0.5
+   },
+   {
+    "ts": 1796426942,
+    "usd": 15.0,
+    "shares": 30.0,
+    "price": 0.5
+   },
+   {
+    "ts": 1796426942,
+    "usd": 15.0,
+    "shares": 30.0,
+    "price": 0.5
+   },
+   {
+    "ts": 1796426942,
+    "usd": 12.5,
+    "shares": 25.0,
+    "price": 0.5
+   },
+   {
+    "ts": 1796426944,
+    "usd": 9.8,
+    "shares": 19.6,
+    "price": 0.5
+   },
+   {
+    "ts": 1796426948,
+    "usd": 10.0,
+    "shares": 20.0,
+    "price": 0.5
+   },
+   {
+    "ts": 1796426953,
+    "usd": 15.03,
+    "shares": 30.06,
+    "price": 0.5
+   },
+   {
+    "ts": 1796426953,
+    "usd": 15.0,
+    "shares": 30.0,
+    "price": 0.5
+   },
+   {
+    "ts": 1796426953,
+    "usd": 15.0,
+    "shares": 30.0,
+    "price": 0.5
+   },
+   {
+    "ts": 1796426953,
+    "usd": 15.03,
+    "shares": 30.06,
+    "price": 0.5
+   }
+  ],
+  "id": 0
+ },
+ {
+  "a": "0x5a218c7ad04135830a45c41aaed7294df7809318",
+  "n": "balthazar",
+  "avatar": "https://polymarket-upload.s3.us-east-2.amazonaws.com/profile-image-1873784-90701920-ed3d-4d2c-bfee-9129b7f735a0.gif",
+  "t": "Will Vesna Spasojevi\u0107 Brki\u0107 be the next Prime Minister of Serbia?",
+  "url": "https://polymarket.com/event/next-prime-minister-of-serbia-20260629223938642/will-vesna-spasojevic-brkic-be-the-next-prime-minister-of-serbia-20260629223938659",
+  "img": "https://polymarket-upload.s3.us-east-2.amazonaws.com/serbia-pm-vesna-spasojevic-brkic-99d90d9b6a.jpg",
+  "cid": "0xfaa4ebb4d59570d553b9bf42fe48bde93db3bcda30e19308235e743f2e9d0636",
+  "slug": "will-vesna-spasojevic-brkic-be-the-next-prime-minister-of-serbia-20260629223938659",
+  "side": "BUY",
+  "out": "No",
+  "price": 0.801,
+  "usd": 16.02,
+  "shares": 20.0,
+  "ts": 1796426938,
+  "held": 20.0,
+  "heldUsd": 15.74,
+  "peak": 40.0,
+  "chip": "Exited",
+  "split": "",
+  "arrow": "\u2193",
+  "fills": [],
+  "id": 1
+ },
+ {
+  "a": "0x5a218c7ad04135830a45c41aaed7294df7809318",
+  "n": "balthazar",
+  "avatar": "https://polymarket-upload.s3.us-east-2.amazonaws.com/profile-image-1873784-90701920-ed3d-4d2c-bfee-9129b7f735a0.gif",
+  "t": "Will Bitcoin dip to $15,000 by December 31, 2026?",
+  "url": "https://polymarket.com/event/what-price-will-bitcoin-hit-before-2027/will-bitcoin-dip-to-15000-by-december-31-2026-416-954-417-853-885-363-335-458-585-275-615-269-479-379-516-218-918-374-598-429-212",
+  "img": "https://polymarket-upload.s3.us-east-2.amazonaws.com/BTC+fullsize.png",
+  "cid": "0xa885bfe10688056a9d0f4e9a1523bfa18f66fda065f0400d714ba54776083713",
+  "slug": "will-bitcoin-dip-to-15000-by-december-31-2026-416-954-417-853-885-363-335-458-585-275-615-269-479-379-516-218-918-374-598-429-212",
+  "side": "BUY",
+  "out": "Yes",
+  "price": 0.0404,
+  "usd": 40.41,
+  "shares": 999.82,
+  "ts": 1796426894,
+  "held": 0.0,
+  "heldUsd": 0.0,
+  "peak": 999.82,
+  "chip": "First",
+  "split": "",
+  "arrow": "",
+  "fills": [],
+  "id": 2
+ },
+ {
+  "a": "0x5a218c7ad04135830a45c41aaed7294df7809318",
+  "n": "balthazar",
+  "avatar": "https://polymarket-upload.s3.us-east-2.amazonaws.com/profile-image-1873784-90701920-ed3d-4d2c-bfee-9129b7f735a0.gif",
+  "t": "Will Bitcoin dip to $10,000 by December 31, 2026?",
+  "url": "https://polymarket.com/event/what-price-will-bitcoin-hit-before-2027/will-bitcoin-dip-to-10000-by-december-31-2026-888-644-567-258-946-853-325-494-356-991",
+  "img": "https://polymarket-upload.s3.us-east-2.amazonaws.com/BTC+fullsize.png",
+  "cid": "0xd8a5843555ba95455a28d895660c07c59b615184bf4ae64893992f3504797d29",
+  "slug": "will-bitcoin-dip-to-10000-by-december-31-2026-888-644-567-258-946-853-325-494-356-991",
+  "side": "BUY",
+  "out": "No",
+  "price": 0.922,
+  "usd": 922.0,
+  "shares": 1000.0,
+  "ts": 1796426893,
+  "held": 1611.54,
+  "heldUsd": 1534.18,
+  "peak": 1611.54,
+  "chip": "With",
+  "split": "2/2",
+  "arrow": "",
+  "fills": [],
+  "id": 3
+ },
+ {
+  "a": "0x5a218c7ad04135830a45c41aaed7294df7809318",
+  "n": "balthazar",
+  "avatar": "https://polymarket-upload.s3.us-east-2.amazonaws.com/profile-image-1873784-90701920-ed3d-4d2c-bfee-9129b7f735a0.gif",
+  "t": "Will David Lisnard win the most votes in the first round of the 2027 French presidential election?",
+  "url": "https://polymarket.com/event/french-presidential-election-first-round-winner/will-david-lisnard-win-the-most-votes-in-the-first-round-of-the-2027-french-presidential-election",
+  "img": "https://polymarket-upload.s3.us-east-2.amazonaws.com/pf26f-david-lisnard-v2-e72dc40e9e.jpg",
+  "cid": "0x1b354c79b48e11b6eee7cf298f62e24211d343d4e36ea01ce1153fe78772e10f",
+  "slug": "will-david-lisnard-win-the-most-votes-in-the-first-round-of-the-2027-french-presidential-election",
+  "side": "BUY",
+  "out": "No",
+  "price": 0.88,
+  "usd": 8.89,
+  "shares": 10.1,
+  "ts": 1796426890,
+  "held": 10.1,
+  "heldUsd": 8.92,
+  "peak": 10.1,
+  "chip": "Exited",
+  "split": "",
+  "arrow": "\u2193",
+  "fills": [],
+  "id": 4
+ },
+ {
+  "a": "0xa8c63f775ddbbe66b56614191747def3021444e8",
+  "n": "Tenebrus7",
+  "avatar": "https://polymarket-upload.s3.us-east-2.amazonaws.com/profile-image-561226-af4d2e36-9a46-4216-8305-ab6d8c97d1ce.png",
+  "t": "Will David Lisnard win the 2027 French presidential election?",
+  "url": "https://polymarket.com/event/next-french-presidential-election/will-david-lisnard-win-the-2027-french-presidential-election",
+  "img": "https://polymarket-upload.s3.us-east-2.amazonaws.com/pf26f-david-lisnard-v2-e72dc40e9e.jpg",
+  "cid": "0xce610556ec78cfd7894f4169d91fe70e31c2fb49f927fffd7fe7d06530f88d56",
+  "slug": "will-david-lisnard-win-the-2027-french-presidential-election",
+  "side": "BUY",
+  "out": "No",
+  "price": 0.711,
+  "usd": 112.71,
+  "shares": 158.52,
+  "ts": 1796426888,
+  "held": 20748.95,
+  "heldUsd": 14887.37,
+  "peak": 20748.95,
+  "chip": "With",
+  "split": "4/5",
+  "arrow": "",
+  "fills": [
+   {
+    "ts": 1796426840,
+    "usd": 102.16,
+    "shares": 143.69,
+    "price": 0.711
+   },
+   {
+    "ts": 1796426888,
+    "usd": 10.54,
+    "shares": 14.83,
+    "price": 0.711
+   }
+  ],
+  "id": 5
+ },
+ {
+  "a": "0x7c3db723f1d4d8cb9c550095203b686cb11e5c6b",
+  "n": "Car",
+  "avatar": "https://polymarket-upload.s3.us-east-2.amazonaws.com/profile-image-501613-aa434e55-7732-41b1-9650-83a9d1d716ef.png",
+  "t": "US x Iran Effective Ceasefire by November 22?",
+  "url": "https://polymarket.com/event/us-x-iran-effective-ceasefire-begins-by-2-week-pause-20261108/us-x-iran-effective-ceasefire-by-november-22-20261108",
+  "img": "https://polymarket-upload.s3.us-east-2.amazonaws.com/us-strikes-iran-by-october-3-2sVnIHq3sjqF.jpg",
+  "cid": "0x3c7507dd1bc657badd37831e75cfe4865eba54f0f237129b22698791b9383f53",
+  "slug": "us-x-iran-effective-ceasefire-by-november-22-20261108",
+  "side": "SELL",
+  "out": "No",
+  "price": 0.998,
+  "usd": 8534.85,
+  "shares": 8551.95,
+  "ts": 1796426887,
+  "held": 0.0,
+  "heldUsd": 0.0,
+  "peak": 8551.95,
+  "chip": "Against",
+  "split": "5/5",
+  "arrow": "\u2193",
+  "fills": [],
+  "id": 6
+ },
+ {
+  "a": "0xc4086b708cd3a50880b7069add1a1a80000f4675",
+  "n": "JJo",
+  "avatar": "https://polymarket-upload.s3.us-east-2.amazonaws.com/profile-image-508207-408334b1-8add-4dd3-96b4-52c69671de6c.png",
+  "t": "Will the Iranian regime fall before 2027?",
+  "url": "https://polymarket.com/event/will-the-iranian-regime-fall-by-the-end-of-2026",
+  "img": "https://polymarket-upload.s3.us-east-2.amazonaws.com/will-the-iranian-regime-fall-in-2025-YLXIniTmQs4q.png",
+  "cid": "0xbb4d51e6364066d92eb6f9b8413dd7193de70966736044463b205834805a1f3b",
+  "slug": "will-the-iranian-regime-fall-by-the-end-of-2026",
+  "side": "BUY",
+  "out": "No",
+  "price": 0.978,
+  "usd": 4875.02,
+  "shares": 4984.68,
+  "ts": 1796426870,
+  "held": 19984.69,
+  "heldUsd": 19585.0,
+  "peak": 19984.69,
+  "chip": "With",
+  "split": "13/15",
+  "arrow": "",
+  "fills": [],
+  "id": 7
+ },
+ {
+  "a": "0x1f0a343513aa6060488fabe96960e6d1e177f7aa",
+  "n": "archaic",
+  "avatar": "https://polymarket-upload.s3.us-east-2.amazonaws.com/d_d_usepic_b134fd85-ac75-4474-b983-d5196b546338_1739983370667.webp",
+  "t": "Putin out as President of Russia by June 30, 2027?",
+  "url": "https://polymarket.com/event/putin-out-before-2027/putin-out-as-president-of-russia-by-june-30-2027",
+  "img": "https://polymarket-upload.s3.us-east-2.amazonaws.com/putin-out-as-president-of-russia-in-2025-nWuurkC8qfbi.jpg",
+  "cid": "0xcbac06e53a332298ba921cac34bf293bc9bdfd0aeccb37e6f7f1d100956fbe3c",
+  "slug": "putin-out-as-president-of-russia-by-june-30-2027",
+  "side": "SELL",
+  "out": "No",
+  "price": 0.92,
+  "usd": 92.0,
+  "shares": 100.0,
+  "ts": 1796426863,
+  "held": 161.0,
+  "heldUsd": 147.32,
+  "peak": 261.0,
+  "chip": "Against",
+  "split": "1/1",
+  "arrow": "",
+  "fills": [],
+  "id": 8
+ },
+ {
+  "a": "0x0787a58e205a70320db638113fe8da18c8800ca3",
+  "n": "melonmanm",
+  "avatar": "",
+  "t": "Will the average Ornn B200 rental price in February 2027 be above $8.00?",
+  "url": "https://polymarket.com/event/b200-average-rental-price-in-february-2027/b200-average-rental-price-in-february-2027-above-8pt00",
+  "img": "https://polymarket-upload.s3.us-east-2.amazonaws.com/B200-d60f23acf1.jpg",
+  "cid": "0x1489563136830118020c72b7673785937a08f28ffc850dc1b71440c78bbf6e6c",
+  "slug": "b200-average-rental-price-in-february-2027-above-8pt00",
+  "side": "BUY",
+  "out": "No",
+  "price": 0.29,
+  "usd": 2.68,
+  "shares": 9.23,
+  "ts": 1796426848,
+  "held": 9.23,
+  "heldUsd": 2.91,
+  "peak": 9.23,
+  "chip": "Against",
+  "split": "1/1",
+  "arrow": "\u2193",
+  "fills": [],
+  "id": 9
+ },
+ {
+  "a": "0x1f0a343513aa6060488fabe96960e6d1e177f7aa",
+  "n": "archaic",
+  "avatar": "https://polymarket-upload.s3.us-east-2.amazonaws.com/d_d_usepic_b134fd85-ac75-4474-b983-d5196b546338_1739983370667.webp",
+  "t": "Will Mohammed bin Salman cease to be the de facto leader of Saudi Arabia by December 31, 2026?",
+  "url": "https://polymarket.com/event/mohammed-bin-salman-out-as-leader-of-saudi-arabia-by/will-mohammed-bin-salman-cease-to-be-the-de-facto-leader-of-saudi-arabia-by-december-31-2026",
+  "img": "https://polymarket-upload.s3.us-east-2.amazonaws.com/mohammed-bin-salman-out-as-leader-of-saudi-arabia-by-Rld994SEqasO.jpg",
+  "cid": "0xb75da764f8b8363d534eba91c4fb19ceb666272f6fb1aa4ef66bdf7ae3e34b30",
+  "slug": "will-mohammed-bin-salman-cease-to-be-the-de-facto-leader-of-saudi-arabia-by-december-31-2026",
+  "side": "BUY",
+  "out": "No",
+  "price": 0.977,
+  "usd": 452.45,
+  "shares": 463.1,
+  "ts": 1796426834,
+  "held": 5926.41,
+  "heldUsd": 5751.58,
+  "peak": 5926.41,
+  "chip": "First",
+  "split": "",
+  "arrow": "",
+  "fills": [],
+  "id": 10
+ },
+ {
+  "a": "0x5a218c7ad04135830a45c41aaed7294df7809318",
+  "n": "balthazar",
+  "avatar": "https://polymarket-upload.s3.us-east-2.amazonaws.com/profile-image-1873784-90701920-ed3d-4d2c-bfee-9129b7f735a0.gif",
+  "t": "Will Bitcoin dip to $40,000 in December?",
+  "url": "https://polymarket.com/event/what-price-will-bitcoin-hit-in-december-2026/will-bitcoin-dip-to-40k-in-december-2026",
+  "img": "https://polymarket-upload.s3.us-east-2.amazonaws.com/BTC+fullsize.png",
+  "cid": "0x01b6d7316273dc8d1b6bdd7fa005f2bc7e000000000000000000000000000000",
+  "slug": "will-bitcoin-dip-to-40k-in-december-2026",
+  "side": "BUY",
+  "out": "Yes",
+  "price": 0.583,
+  "usd": 9.74,
+  "shares": 16.71,
+  "ts": 1796426785,
+  "held": 16.71,
+  "heldUsd": 10.4,
+  "peak": 66.71,
+  "chip": "With",
+  "split": "1/1",
+  "arrow": "\u2191",
+  "fills": [
+   {
+    "ts": 1796426785,
+    "usd": 6.83,
+    "shares": 11.71,
+    "price": 0.583
+   },
+   {
+    "ts": 1796426785,
+    "usd": 2.92,
+    "shares": 5.0,
+    "price": 0.583
+   }
+  ],
+  "id": 11
+ },
+ {
+  "a": "0xa8c63f775ddbbe66b56614191747def3021444e8",
+  "n": "Tenebrus7",
+  "avatar": "https://polymarket-upload.s3.us-east-2.amazonaws.com/profile-image-561226-af4d2e36-9a46-4216-8305-ab6d8c97d1ce.png",
+  "t": "Next US-Iran senior diplomatic meeting by December 31, 2026?",
+  "url": "https://polymarket.com/event/next-us-iran-senior-diplomatic-meeting-byptptpt/us-x-iran-diplomatic-meeting-by-december-31-2026-20260922",
+  "img": "https://polymarket-upload.s3.us-east-2.amazonaws.com/us-x-iran-meeting-by-9btZGbUg-ikA.jpg",
+  "cid": "0xbac0af08637f25aae0d661b4f270626a57b2a3a65f81a26c2e4d6deee89edf51",
+  "slug": "us-x-iran-diplomatic-meeting-by-december-31-2026-20260922",
+  "side": "BUY",
+  "out": "No",
+  "price": 0.9,
+  "usd": 160.55,
+  "shares": 178.39,
+  "ts": 1796426783,
+  "held": 1158.62,
+  "heldUsd": 1054.35,
+  "peak": 1158.62,
+  "chip": "Against",
+  "split": "4/7",
+  "arrow": "",
+  "fills": [],
+  "id": 12
+ },
+ {
+  "a": "0x5a218c7ad04135830a45c41aaed7294df7809318",
+  "n": "balthazar",
+  "avatar": "https://polymarket-upload.s3.us-east-2.amazonaws.com/profile-image-1873784-90701920-ed3d-4d2c-bfee-9129b7f735a0.gif",
+  "t": "Will Bitcoin dip to $40,000 by December 31, 2026?",
+  "url": "https://polymarket.com/event/what-price-will-bitcoin-hit-before-2027/will-bitcoin-dip-to-40000-by-december-31-2026-593-522-842-874-931-776-991-167-531-959",
+  "img": "https://polymarket-upload.s3.us-east-2.amazonaws.com/BTC+fullsize.png",
+  "cid": "0x1e5564c1a2a6839cc2780a889437c63786a2c2ec5e95569b710ee659a3e8baa2",
+  "slug": "will-bitcoin-dip-to-40000-by-december-31-2026-593-522-842-874-931-776-991-167-531-959",
+  "side": "BUY",
+  "out": "Yes",
+  "price": 0.583,
+  "usd": 29.15,
+  "shares": 50.0,
+  "ts": 1796426774,
+  "held": 100.0,
+  "heldUsd": 58.6,
+  "peak": 7602.96,
+  "chip": "With",
+  "split": "1/1",
+  "arrow": "\u2191",
+  "fills": [],
+  "id": 13
+ },
+ {
+  "a": "0xed107a85a4585a381e48c7f7ca4144909e7dd2e5",
+  "n": "elmcap2",
+  "avatar": "https://polymarket-upload.s3.us-east-2.amazonaws.com/profile-image-117964-8791146f-a44b-45e3-8e93-466d533a616f.png",
+  "t": "Will there be no change in Fed interest rates after the December 2026 meeting?",
+  "url": "https://polymarket.com/event/fed-decision-in-december-20260729232808632/will-there-be-no-change-in-fed-interest-rates-after-the-december-2026-meeting-20260729232808635",
+  "img": "https://polymarket-upload.s3.us-east-2.amazonaws.com/fed-decision-in-september-762-c4RyWuxRPo1L.jpg",
+  "cid": "0x723822eb2b143cee54c0bd7c1efba322b21f0051984c266df8879c394f1011c0",
+  "slug": "will-there-be-no-change-in-fed-interest-rates-after-the-december-2026-meeting-20260729232808635",
+  "side": "BUY",
+  "out": "No",
+  "price": 0.982,
+  "usd": 163.67,
+  "shares": 166.67,
+  "ts": 1796426764,
+  "held": 1140618.12,
+  "heldUsd": 1120657.3,
+  "peak": 1140618.12,
+  "chip": "Against",
+  "split": "3/6",
+  "arrow": "\u2193",
+  "fills": [],
+  "id": 14
+ },
+ {
+  "a": "0x7c3db723f1d4d8cb9c550095203b686cb11e5c6b",
+  "n": "Car",
+  "avatar": "https://polymarket-upload.s3.us-east-2.amazonaws.com/profile-image-501613-aa434e55-7732-41b1-9650-83a9d1d716ef.png",
+  "t": "Bitcoin Up or Down - December 4, 6:15PM-6:30PM ET",
+  "url": "https://polymarket.com/event/btc-updown-15m-1796426100",
+  "img": "https://polymarket-upload.s3.us-east-2.amazonaws.com/BTC+fullsize.png",
+  "cid": "0x0129267e48f4dc1f0a6b9755fcd79640b8000000000000000000000000000000",
+  "slug": "btc-updown-15m-1796426100",
+  "side": "BUY",
+  "out": "Down",
+  "price": 0.1031,
+  "usd": 319.61,
+  "shares": 3099.32,
+  "ts": 1796426740,
+  "held": 3132.36,
+  "heldUsd": 1.57,
+  "peak": 3132.36,
+  "chip": "First",
+  "split": "",
+  "arrow": "",
+  "fills": [
+   {
+    "ts": 1796426594,
+    "usd": 7.58,
+    "shares": 50.51,
+    "price": 0.15
+   },
+   {
+    "ts": 1796426594,
+    "usd": 49.4,
+    "shares": 300.0,
+    "price": 0.158
+   },
+   {
+    "ts": 1796426597,
+    "usd": 13.87,
+    "shares": 92.49,
+    "price": 0.15
+   },
+   {
+    "ts": 1796426597,
+    "usd": 42.0,
+    "shares": 300.0,
+    "price": 0.14
+   },
+   {
+    "ts": 1796426597,
+    "usd": 19.05,
+    "shares": 127.0,
+    "price": 0.15
+   },
+   {
+    "ts": 1796426597,
+    "usd": 4.5,
+    "shares": 30.0,
+    "price": 0.15
+   },
+   {
+    "ts": 1796426603,
+    "usd": 3.0,
+    "shares": 25.0,
+    "price": 0.12
+   },
+   {
+    "ts": 1796426603,
+    "usd": 23.64,
+    "shares": 197.0,
+    "price": 0.12
+   },
+   {
+    "ts": 1796426605,
+    "usd": 1.88,
+    "shares": 17.06,
+    "price": 0.11
+   },
+   {
+    "ts": 1796426605,
+    "usd": 4.46,
+    "shares": 40.51,
+    "price": 0.11
+   },
+   {
+    "ts": 1796426605,
+    "usd": 9.36,
+    "shares": 78.0,
+    "price": 0.12
+   },
+   {
+    "ts": 1796426606,
+    "usd": 2.0,
+    "shares": 20.0,
+    "price": 0.1
+   },
+   {
+    "ts": 1796426606,
+    "usd": 26.67,
+    "shares": 242.43,
+    "price": 0.11
+   },
+   {
+    "ts": 1796426608,
+    "usd": 28.0,
+    "shares": 280.0,
+    "price": 0.1
+   },
+   {
+    "ts": 1796426621,
+    "usd": 16.92,
+    "shares": 282.0,
+    "price": 0.06
+   },
+   {
+    "ts": 1796426621,
+    "usd": 25.1,
+    "shares": 300.0,
+    "price": 0.08
+   },
+   {
+    "ts": 1796426621,
+    "usd": 1.08,
+    "shares": 18.0,
+    "price": 0.06
+   },
+   {
+    "ts": 1796426623,
+    "usd": 25.1,
+    "shares": 300.0,
+    "price": 0.08
+   },
+   {
+    "ts": 1796426624,
+    "usd": 1.2,
+    "shares": 24.0,
+    "price": 0.05
+   },
+   {
+    "ts": 1796426626,
+    "usd": 3.0,
+    "shares": 60.0,
+    "price": 0.05
+   },
+   {
+    "ts": 1796426632,
+    "usd": 3.0,
+    "shares": 60.0,
+    "price": 0.05
+   },
+   {
+    "ts": 1796426639,
+    "usd": 3.0,
+    "shares": 60.0,
+    "price": 0.05
+   },
+   {
+    "ts": 1796426641,
+    "usd": 4.62,
+    "shares": 92.32,
+    "price": 0.05
+   },
+   {
+    "ts": 1796426740,
+    "usd": 1.19,
+    "shares": 103.0,
+    "price": 0.011
+   }
+  ],
+  "id": 15
+ },
+ {
+  "a": "0xed107a85a4585a381e48c7f7ca4144909e7dd2e5",
+  "n": "elmcap2",
+  "avatar": "https://polymarket-upload.s3.us-east-2.amazonaws.com/profile-image-117964-8791146f-a44b-45e3-8e93-466d533a616f.png",
+  "t": "Will the Fed increase interest rates by 25 bps after the December 2026 meeting?",
+  "url": "https://polymarket.com/event/fed-decision-in-december-20260729232808632/will-the-fed-increase-interest-rates-by-25-bps-after-the-december-2026-meeting-20260729232808636",
+  "img": "https://polymarket-upload.s3.us-east-2.amazonaws.com/fed-decision-in-september-762-c4RyWuxRPo1L.jpg",
+  "cid": "0x8a4196617dcb703e49d9bb36d3847bf6a75fd364dbd19f8d408ac944bf1a03d8",
+  "slug": "will-the-fed-increase-interest-rates-by-25-bps-after-the-december-2026-meeting-20260729232808636",
+  "side": "BUY",
+  "out": "Yes",
+  "price": 0.964,
+  "usd": 15520.4,
+  "shares": 16100.0,
+  "ts": 1796426740,
+  "held": 534690.25,
+  "heldUsd": 515708.75,
+  "peak": 534690.25,
+  "chip": "With",
+  "split": "11/14",
+  "arrow": "\u2191",
+  "fills": [],
+  "id": 16
+ },
+ {
+  "a": "0x5a218c7ad04135830a45c41aaed7294df7809318",
+  "n": "balthazar",
+  "avatar": "https://polymarket-upload.s3.us-east-2.amazonaws.com/profile-image-1873784-90701920-ed3d-4d2c-bfee-9129b7f735a0.gif",
+  "t": "Will Sanja Fric be the next Prime Minister of Serbia?",
+  "url": "https://polymarket.com/event/next-prime-minister-of-serbia-20260629223938642/will-sanja-fric-be-the-next-prime-minister-of-serbia-20260629223938667",
+  "img": "https://polymarket-upload.s3.us-east-2.amazonaws.com/serbia-pm-sanja-fric-84dc99a91f.jpg",
+  "cid": "0x4262f28fc26e0ed0a6c75095928f510eeed96918e9ab3f1d7bdbe50336dab01e",
+  "slug": "will-sanja-fric-be-the-next-prime-minister-of-serbia-20260629223938667",
+  "side": "BUY",
+  "out": "No",
+  "price": 0.771,
+  "usd": 15.42,
+  "shares": 20.0,
+  "ts": 1796426737,
+  "held": 20.0,
+  "heldUsd": 15.62,
+  "peak": 100.0,
+  "chip": "Exited",
+  "split": "",
+  "arrow": "\u2193",
+  "fills": [],
+  "id": 17
+ },
+ {
+  "a": "0x60a92c8620846d81f5ea17b0564e0d4b7c545a71",
+  "n": "paddaa",
+  "avatar": "https://polymarket-upload.s3.us-east-2.amazonaws.com/profile-image-3154451-d1120fcc-6e76-4148-b6a3-3622eebeee2e.jpeg",
+  "t": "Jensen Huang announced resignation or removal again by March 31, 2027?",
+  "url": "https://polymarket.com/event/jensen-huang-out-as-nvidia-ceo-again-byptptpt/jensen-huang-announced-resignation-or-removal-again-by-march-31-2027",
+  "img": "https://polymarket-upload.s3.us-east-2.amazonaws.com/will-jensen-huang-be-richest-person-on-december-31-iU8eWlv0KU_b.jpg",
+  "cid": "0x128e8e725fff25f7ab942cbdae8eca9ed287ea8efc6cfa1cc9b1230f2fca2162",
+  "slug": "jensen-huang-announced-resignation-or-removal-again-by-march-31-2027",
+  "side": "BUY",
+  "out": "Yes",
+  "price": 0.3803,
+  "usd": 2063.14,
+  "shares": 5425.62,
+  "ts": 1796426723,
+  "held": 8034.81,
+  "heldUsd": 2972.88,
+  "peak": 31323.08,
+  "chip": "With",
+  "split": "3/5",
+  "arrow": "",
+  "fills": [],
+  "id": 18
+ },
+ {
+  "a": "0x7c3db723f1d4d8cb9c550095203b686cb11e5c6b",
+  "n": "Car",
+  "avatar": "https://polymarket-upload.s3.us-east-2.amazonaws.com/profile-image-501613-aa434e55-7732-41b1-9650-83a9d1d716ef.png",
+  "t": "Jensen Huang announced resignation or removal again by March 31, 2027?",
+  "url": "https://polymarket.com/event/jensen-huang-out-as-nvidia-ceo-again-byptptpt/jensen-huang-announced-resignation-or-removal-again-by-march-31-2027",
+  "img": "https://polymarket-upload.s3.us-east-2.amazonaws.com/will-jensen-huang-be-richest-person-on-december-31-iU8eWlv0KU_b.jpg",
+  "cid": "0x128e8e725fff25f7ab942cbdae8eca9ed287ea8efc6cfa1cc9b1230f2fca2162",
+  "slug": "jensen-huang-announced-resignation-or-removal-again-by-march-31-2027",
+  "side": "SELL",
+  "out": "Yes",
+  "price": 0.37,
+  "usd": 1610.65,
+  "shares": 4353.1,
+  "ts": 1796426723,
+  "held": 0.0,
+  "heldUsd": 0.0,
+  "peak": 4353.1,
+  "chip": "Against",
+  "split": "3/5",
+  "arrow": "",
+  "fills": [],
+  "id": 19
+ },
+ {
+  "a": "0x401ee31e9ebf9ab9f6315cd95faca5f950436fc9",
+  "n": "Lolakis",
+  "avatar": "https://polymarket-upload.s3.us-east-2.amazonaws.com/profile-image-4635510-1e9cb6ca-f3b8-4d22-b821-f3f350790ef4.png",
+  "t": "Jensen Huang announced resignation or removal again by December 31, 2026?",
+  "url": "https://polymarket.com/event/jensen-huang-out-as-nvidia-ceo-again-byptptpt/jensen-huang-announced-resignation-or-removal-again-by-december-31-2026",
+  "img": "https://polymarket-upload.s3.us-east-2.amazonaws.com/will-jensen-huang-be-richest-person-on-december-31-iU8eWlv0KU_b.jpg",
+  "cid": "0x602bf4a63f17aaccf05e62a9884f6abd6f01ca41c4ceb657d34957ed22b00179",
+  "slug": "jensen-huang-announced-resignation-or-removal-again-by-december-31-2026",
+  "side": "BUY",
+  "out": "No",
+  "price": 0.82,
+  "usd": 1230.0,
+  "shares": 1500.0,
+  "ts": 1796426713,
+  "held": 1548.01,
+  "heldUsd": 1265.5,
+  "peak": 1548.01,
+  "chip": "With",
+  "split": "4/7",
+  "arrow": "",
+  "fills": [],
+  "id": 20
+ },
+ {
+  "a": "0x60a92c8620846d81f5ea17b0564e0d4b7c545a71",
+  "n": "paddaa",
+  "avatar": "https://polymarket-upload.s3.us-east-2.amazonaws.com/profile-image-3154451-d1120fcc-6e76-4148-b6a3-3622eebeee2e.jpeg",
+  "t": "Jensen Huang announced resignation or removal again by December 31, 2026?",
+  "url": "https://polymarket.com/event/jensen-huang-out-as-nvidia-ceo-again-byptptpt/jensen-huang-announced-resignation-or-removal-again-by-december-31-2026",
+  "img": "https://polymarket-upload.s3.us-east-2.amazonaws.com/will-jensen-huang-be-richest-person-on-december-31-iU8eWlv0KU_b.jpg",
+  "cid": "0x602bf4a63f17aaccf05e62a9884f6abd6f01ca41c4ceb657d34957ed22b00179",
+  "slug": "jensen-huang-announced-resignation-or-removal-again-by-december-31-2026",
+  "side": "BUY",
+  "out": "Yes",
+  "price": 0.1826,
+  "usd": 728.86,
+  "shares": 3991.53,
+  "ts": 1796426713,
+  "held": 3991.53,
+  "heldUsd": 728.45,
+  "peak": 6382.99,
+  "chip": "Against",
+  "split": "4/7",
+  "arrow": "",
+  "fills": [],
+  "id": 21
+ },
+ {
+  "a": "0x7c3db723f1d4d8cb9c550095203b686cb11e5c6b",
+  "n": "Car",
+  "avatar": "https://polymarket-upload.s3.us-east-2.amazonaws.com/profile-image-501613-aa434e55-7732-41b1-9650-83a9d1d716ef.png",
+  "t": "US announces end of Iranian blockade by December 31, 2026?",
+  "url": "https://polymarket.com/event/us-announces-end-of-iranian-blockade-byptptpt-20260713152715080/us-announces-end-of-iranian-blockade-by-december-31-2026-20260727171803489-375-949-645-919-269-157-255-857",
+  "img": "https://polymarket-upload.s3.us-east-2.amazonaws.com/us-announces-blockade-on-iran-byptptpt-20260622191049039-hE3ZTZ51JJy3.jpg",
+  "cid": "0x46ca741da4abd7ffa993f59ac65bfe83de43ae027accac71d263a493e44064e7",
+  "slug": "us-announces-end-of-iranian-blockade-by-december-31-2026-20260727171803489-375-949-645-919-269-157-255-857",
+  "side": "SELL",
+  "out": "Yes",
+  "price": 0.079,
+  "usd": 7.23,
+  "shares": 91.58,
+  "ts": 1796426690,
+  "held": 10998.98,
+  "heldUsd": 852.42,
+  "peak": 11090.56,
+  "chip": "With",
+  "split": "7/13",
+  "arrow": "",
+  "fills": [],
+  "id": 22
+ },
+ {
+  "a": "0x5a218c7ad04135830a45c41aaed7294df7809318",
+  "n": "balthazar",
+  "avatar": "https://polymarket-upload.s3.us-east-2.amazonaws.com/profile-image-1873784-90701920-ed3d-4d2c-bfee-9129b7f735a0.gif",
+  "t": "Will Take-Two report between 45 million and 48 million GTA VI units sold before 2027?",
+  "url": "https://polymarket.com/event/how-many-gta-vi-units-sold-reported-before-2027/how-many-gta-vi-units-sold-reported-before-2027-45m-to-48m",
+  "img": "https://polymarket-upload.s3.us-east-2.amazonaws.com/gta-vi-released-before-june-2026-igCgZsDMejF1.jpg",
+  "cid": "0x13e93e52feb8ba83bcd2cedfc32b4242b3a36d5bb220970ff9cdfde6b1e78ea9",
+  "slug": "how-many-gta-vi-units-sold-reported-before-2027-45m-to-48m",
+  "side": "BUY",
+  "out": "No",
+  "price": 0.997,
+  "usd": 109.67,
+  "shares": 110.0,
+  "ts": 1796426683,
+  "held": 110.0,
+  "heldUsd": 109.28,
+  "peak": 110.0,
+  "chip": "Exited",
+  "split": "",
+  "arrow": "\u2193",
+  "fills": [],
+  "id": 23
+ },
+ {
+  "a": "0x5a218c7ad04135830a45c41aaed7294df7809318",
+  "n": "balthazar",
+  "avatar": "https://polymarket-upload.s3.us-east-2.amazonaws.com/profile-image-1873784-90701920-ed3d-4d2c-bfee-9129b7f735a0.gif",
+  "t": "Will Take-Two report between 39 million and 42 million GTA VI units sold before 2027?",
+  "url": "https://polymarket.com/event/how-many-gta-vi-units-sold-reported-before-2027/how-many-gta-vi-units-sold-reported-before-2027-39m-to-42m",
+  "img": "https://polymarket-upload.s3.us-east-2.amazonaws.com/gta-vi-released-before-june-2026-igCgZsDMejF1.jpg",
+  "cid": "0x1f3709f37c87d48e8238bb4491f2b63c65b8bfc25ea5960d1a91d91ef33add63",
+  "slug": "how-many-gta-vi-units-sold-reported-before-2027-39m-to-42m",
+  "side": "BUY",
+  "out": "No",
+  "price": 0.9915,
+  "usd": 109.05,
+  "shares": 109.98,
+  "ts": 1796426683,
+  "held": 110.1,
+  "heldUsd": 109.17,
+  "peak": 110.1,
+  "chip": "First",
+  "split": "",
+  "arrow": "",
+  "fills": [],
+  "id": 24
+ },
+ {
+  "a": "0x5a218c7ad04135830a45c41aaed7294df7809318",
+  "n": "balthazar",
+  "avatar": "https://polymarket-upload.s3.us-east-2.amazonaws.com/profile-image-1873784-90701920-ed3d-4d2c-bfee-9129b7f735a0.gif",
+  "t": "Will Take-Two report between 27 million and 30 million GTA VI units sold before 2027?",
+  "url": "https://polymarket.com/event/how-many-gta-vi-units-sold-reported-before-2027/how-many-gta-vi-units-sold-reported-before-2027-27m-to-30m",
+  "img": "https://polymarket-upload.s3.us-east-2.amazonaws.com/gta-vi-released-before-june-2026-igCgZsDMejF1.jpg",
+  "cid": "0x35df701e7799d38676c7a1350debe4a97f56194e848f2b9c09d1656361f3d3af",
+  "slug": "how-many-gta-vi-units-sold-reported-before-2027-27m-to-30m",
+  "side": "BUY",
+  "out": "No",
+  "price": 0.9941,
+  "usd": 109.35,
+  "shares": 110.0,
+  "ts": 1796426683,
+  "held": 110.0,
+  "heldUsd": 109.56,
+  "peak": 110.0,
+  "chip": "Exited",
+  "split": "",
+  "arrow": "\u2193",
+  "fills": [],
+  "id": 25
+ },
+ {
+  "a": "0x5a218c7ad04135830a45c41aaed7294df7809318",
+  "n": "balthazar",
+  "avatar": "https://polymarket-upload.s3.us-east-2.amazonaws.com/profile-image-1873784-90701920-ed3d-4d2c-bfee-9129b7f735a0.gif",
+  "t": "Will Take-Two report between 18 million and 21 million GTA VI units sold before 2027?",
+  "url": "https://polymarket.com/event/how-many-gta-vi-units-sold-reported-before-2027/how-many-gta-vi-units-sold-reported-before-2027-18m-to-21m",
+  "img": "https://polymarket-upload.s3.us-east-2.amazonaws.com/gta-vi-released-before-june-2026-igCgZsDMejF1.jpg",
+  "cid": "0x4bafccf5f922932f6d7103f9062709e4dd26c60f0f5f3c781a1dfdae78b1a53f",
+  "slug": "how-many-gta-vi-units-sold-reported-before-2027-18m-to-21m",
+  "side": "BUY",
+  "out": "No",
+  "price": 0.998,
+  "usd": 65.03,
+  "shares": 65.16,
+  "ts": 1796426683,
+  "held": 65.16,
+  "heldUsd": 65.03,
+  "peak": 65.16,
+  "chip": "Exited",
+  "split": "",
+  "arrow": "\u2193",
+  "fills": [],
+  "id": 26
+ },
+ {
+  "a": "0x5a218c7ad04135830a45c41aaed7294df7809318",
+  "n": "balthazar",
+  "avatar": "https://polymarket-upload.s3.us-east-2.amazonaws.com/profile-image-1873784-90701920-ed3d-4d2c-bfee-9129b7f735a0.gif",
+  "t": "Will Take-Two report between 24 million and 27 million GTA VI units sold before 2027?",
+  "url": "https://polymarket.com/event/how-many-gta-vi-units-sold-reported-before-2027/how-many-gta-vi-units-sold-reported-before-2027-24m-to-27m",
+  "img": "https://polymarket-upload.s3.us-east-2.amazonaws.com/gta-vi-released-before-june-2026-igCgZsDMejF1.jpg",
+  "cid": "0x6e9b307423e8c88f59efe1364274fda2b37bf1c263cbb97f9436434bc0aa5749",
+  "slug": "how-many-gta-vi-units-sold-reported-before-2027-24m-to-27m",
+  "side": "BUY",
+  "out": "No",
+  "price": 0.995,
+  "usd": 109.46,
+  "shares": 110.0,
+  "ts": 1796426683,
+  "held": 110.0,
+  "heldUsd": 109.56,
+  "peak": 110.0,
+  "chip": "Exited",
+  "split": "",
+  "arrow": "\u2193",
+  "fills": [],
+  "id": 27
+ },
+ {
+  "a": "0x5a218c7ad04135830a45c41aaed7294df7809318",
+  "n": "balthazar",
+  "avatar": "https://polymarket-upload.s3.us-east-2.amazonaws.com/profile-image-1873784-90701920-ed3d-4d2c-bfee-9129b7f735a0.gif",
+  "t": "Will Take-Two report between 42 million and 45 million GTA VI units sold before 2027?",
+  "url": "https://polymarket.com/event/how-many-gta-vi-units-sold-reported-before-2027/how-many-gta-vi-units-sold-reported-before-2027-42m-to-45m",
+  "img": "https://polymarket-upload.s3.us-east-2.amazonaws.com/gta-vi-released-before-june-2026-igCgZsDMejF1.jpg",
+  "cid": "0x8ed16c51372a99d50b2f326ebb56635b413b1151f772242a4c963ea264830f62",
+  "slug": "how-many-gta-vi-units-sold-reported-before-2027-42m-to-45m",
+  "side": "BUY",
+  "out": "No",
+  "price": 0.995,
+  "usd": 109.46,
+  "shares": 110.0,
+  "ts": 1796426683,
+  "held": 110.13,
+  "heldUsd": 109.19,
+  "peak": 110.13,
+  "chip": "First",
+  "split": "",
+  "arrow": "",
+  "fills": [],
+  "id": 28
+ },
+ {
+  "a": "0x5a218c7ad04135830a45c41aaed7294df7809318",
+  "n": "balthazar",
+  "avatar": "https://polymarket-upload.s3.us-east-2.amazonaws.com/profile-image-1873784-90701920-ed3d-4d2c-bfee-9129b7f735a0.gif",
+  "t": "Will Take-Two report between 36 million and 39 million GTA VI units sold before 2027?",
+  "url": "https://polymarket.com/event/how-many-gta-vi-units-sold-reported-before-2027/how-many-gta-vi-units-sold-reported-before-2027-36m-to-39m",
+  "img": "https://polymarket-upload.s3.us-east-2.amazonaws.com/gta-vi-released-before-june-2026-igCgZsDMejF1.jpg",
+  "cid": "0x9b867fdf6e788d7a2fcf7bcba709695ceb76b0196e71ba205566dda2913743e4",
+  "slug": "how-many-gta-vi-units-sold-reported-before-2027-36m-to-39m",
+  "side": "BUY",
+  "out": "No",
+  "price": 0.9902,
+  "usd": 108.9,
+  "shares": 109.97,
+  "ts": 1796426683,
+  "held": 109.97,
+  "heldUsd": 107.66,
+  "peak": 109.97,
+  "chip": "First",
+  "split": "",
+  "arrow": "\u2191",
+  "fills": [],
+  "id": 29
+ },
+ {
+  "a": "0x5a218c7ad04135830a45c41aaed7294df7809318",
+  "n": "balthazar",
+  "avatar": "https://polymarket-upload.s3.us-east-2.amazonaws.com/profile-image-1873784-90701920-ed3d-4d2c-bfee-9129b7f735a0.gif",
+  "t": "Will Take-Two report between 30 million and 33 million GTA VI units sold before 2027?",
+  "url": "https://polymarket.com/event/how-many-gta-vi-units-sold-reported-before-2027/how-many-gta-vi-units-sold-reported-before-2027-30m-to-33m",
+  "img": "https://polymarket-upload.s3.us-east-2.amazonaws.com/gta-vi-released-before-june-2026-igCgZsDMejF1.jpg",
+  "cid": "0xb518a8d5722d07362a4aceb033cbccdfa8aa2d1ea9aa029d5681dd496de2ecc8",
+  "slug": "how-many-gta-vi-units-sold-reported-before-2027-30m-to-33m",
+  "side": "BUY",
+  "out": "No",
+  "price": 0.365,
+  "usd": 40.15,
+  "shares": 110.0,
+  "ts": 1796426683,
+  "held": 110.0,
+  "heldUsd": 43.23,
+  "peak": 110.0,
+  "chip": "Exited",
+  "split": "",
+  "arrow": "\u2193",
+  "fills": [],
+  "id": 30
+ },
+ {
+  "a": "0x5a218c7ad04135830a45c41aaed7294df7809318",
+  "n": "balthazar",
+  "avatar": "https://polymarket-upload.s3.us-east-2.amazonaws.com/profile-image-1873784-90701920-ed3d-4d2c-bfee-9129b7f735a0.gif",
+  "t": "Will Take-Two report less than 9 million GTA VI units sold before 2027?",
+  "url": "https://polymarket.com/event/how-many-gta-vi-units-sold-reported-before-2027/how-many-gta-vi-units-sold-reported-before-2027-less-than-9m",
+  "img": "https://polymarket-upload.s3.us-east-2.amazonaws.com/gta-vi-released-before-june-2026-igCgZsDMejF1.jpg",
+  "cid": "0xc72774d94c071c0354104363c380f3fac92baec02f6b567479f3551c2acdfe4b",
+  "slug": "how-many-gta-vi-units-sold-reported-before-2027-less-than-9m",
+  "side": "BUY",
+  "out": "No",
+  "price": 0.9209,
+  "usd": 101.24,
+  "shares": 109.93,
+  "ts": 1796426683,
+  "held": 110.1,
+  "heldUsd": 98.6,
+  "peak": 110.1,
+  "chip": "Against",
+  "split": "1/2",
+  "arrow": "",
+  "fills": [],
+  "id": 31
+ },
+ {
+  "a": "0x5a218c7ad04135830a45c41aaed7294df7809318",
+  "n": "balthazar",
+  "avatar": "https://polymarket-upload.s3.us-east-2.amazonaws.com/profile-image-1873784-90701920-ed3d-4d2c-bfee-9129b7f735a0.gif",
+  "t": "Netanyahu out by June 30, 2027?",
+  "url": "https://polymarket.com/event/netanyahu-out-before-2027/netanyahu-out-by-june-30-2027",
+  "img": "https://polymarket-upload.s3.us-east-2.amazonaws.com/netanyahu-out-in-2025-Vc7bE4GtiJzM.jpg",
+  "cid": "0x279f420392e22945176a777b42d99b289092c48d7d1b1f2a9d2243a84c45413a",
+  "slug": "netanyahu-out-by-june-30-2027",
+  "side": "BUY",
+  "out": "Yes",
+  "price": 0.904,
+  "usd": 456.67,
+  "shares": 505.17,
+  "ts": 1796426660,
+  "held": 506.14,
+  "heldUsd": 463.87,
+  "peak": 506.14,
+  "chip": "With",
+  "split": "2/3",
+  "arrow": "",
+  "fills": [
+   {
+    "ts": 1796426660,
+    "usd": 357.14,
+    "shares": 395.06,
+    "price": 0.904
+   },
+   {
+    "ts": 1796426660,
+    "usd": 99.53,
+    "shares": 110.1,
+    "price": 0.904
+   }
+  ],
+  "id": 32
+ },
+ {
+  "a": "0x5a218c7ad04135830a45c41aaed7294df7809318",
+  "n": "balthazar",
+  "avatar": "https://polymarket-upload.s3.us-east-2.amazonaws.com/profile-image-1873784-90701920-ed3d-4d2c-bfee-9129b7f735a0.gif",
+  "t": "Netanyahu out by March 31, 2027?",
+  "url": "https://polymarket.com/event/netanyahu-out-before-2027/netanyahu-out-by-march-31-2027",
+  "img": "https://polymarket-upload.s3.us-east-2.amazonaws.com/netanyahu-out-in-2025-Vc7bE4GtiJzM.jpg",
+  "cid": "0x617291b57122421aa1e468a11fe03c9726a1d5ff5213b15cb7ac3c6cd8d6e9da",
+  "slug": "netanyahu-out-by-march-31-2027",
+  "side": "BUY",
+  "out": "No",
+  "price": 0.0965,
+  "usd": 46.82,
+  "shares": 485.29,
+  "ts": 1796426660,
+  "held": 485.29,
+  "heldUsd": 43.68,
+  "peak": 485.29,
+  "chip": "Against",
+  "split": "2/3",
+  "arrow": "\u2193",
+  "fills": [
+   {
+    "ts": 1796426660,
+    "usd": 36.92,
+    "shares": 375.29,
+    "price": 0.0984
+   },
+   {
+    "ts": 1796426660,
+    "usd": 9.9,
+    "shares": 110.0,
+    "price": 0.09
+   }
+  ],
+  "id": 33
+ },
+ {
+  "a": "0x9ad091ca2e8f1bd69f27662edcb49dceeaa5bf3d",
+  "n": "PaddyAlpha",
+  "avatar": "https://polymarket-upload.s3.us-east-2.amazonaws.com/profile-image-1240150-021c4d43-6f52-420d-a457-6c631c9d922d.gif",
+  "t": "Will Zcash reach $2000 by December 31, 2026?",
+  "url": "https://polymarket.com/event/what-price-will-zcash-hit-before-2027/will-zcash-reach-2000-by-december-31-2026",
+  "img": "https://polymarket-upload.s3.us-east-2.amazonaws.com/will-zcash-flip-monero-by-december-31-Kgi4nfki8s9A.png",
+  "cid": "0xa83397e8d3220c49e2b3a97b7e7f7078e880f06e796185dd5a3afd1f54495c7c",
+  "slug": "will-zcash-reach-2000-by-december-31-2026",
+  "side": "SELL",
+  "out": "Yes",
+  "price": 0.097,
+  "usd": 12.47,
+  "shares": 128.52,
+  "ts": 1796426660,
+  "held": 65.01,
+  "heldUsd": 5.14,
+  "peak": 265.0,
+  "chip": "Exited",
+  "split": "",
+  "arrow": "",
+  "fills": [],
+  "id": 34
+ },
+ {
+  "a": "0x5a218c7ad04135830a45c41aaed7294df7809318",
+  "n": "balthazar",
+  "avatar": "https://polymarket-upload.s3.us-east-2.amazonaws.com/profile-image-1873784-90701920-ed3d-4d2c-bfee-9129b7f735a0.gif",
+  "t": "Will Gukesh Dommaraju win the 2026 World Chess Championship?",
+  "url": "https://polymarket.com/event/2026-world-chess-championship-winner/will-gukesh-dommaraju-win-the-2026-world-chess-championship",
+  "img": "https://polymarket-upload.s3.us-east-2.amazonaws.com/2026-world-chess-championship-winner-C4_m6bC3YVUm.jpg",
+  "cid": "0xb8b5ba728577c752f2147f8a15a1710b39c70bafe5fa9536159725c7f09779c4",
+  "slug": "will-gukesh-dommaraju-win-the-2026-world-chess-championship",
+  "side": "BUY",
+  "out": "No",
+  "price": 0.946,
+  "usd": 37.84,
+  "shares": 40.0,
+  "ts": 1796426609,
+  "held": 40.0,
+  "heldUsd": 38.2,
+  "peak": 40.0,
+  "chip": "With",
+  "split": "3/3",
+  "arrow": "\u2191",
+  "fills": [],
+  "id": 35
+ },
+ {
+  "a": "0x5a218c7ad04135830a45c41aaed7294df7809318",
+  "n": "balthazar",
+  "avatar": "https://polymarket-upload.s3.us-east-2.amazonaws.com/profile-image-1873784-90701920-ed3d-4d2c-bfee-9129b7f735a0.gif",
+  "t": "Will Javokhir Sindarov win the 2026 World Chess Championship?",
+  "url": "https://polymarket.com/event/2026-world-chess-championship-winner/will-javokhir-sindarov-win-the-2026-world-chess-championship",
+  "img": "https://polymarket-upload.s3.us-east-2.amazonaws.com/2026-world-chess-championship-winner-C4_m6bC3YVUm.jpg",
+  "cid": "0xf35f7e818e58b63a996f909956b0ea1ad5c6517653cb4e67ce735e3666443920",
+  "slug": "will-javokhir-sindarov-win-the-2026-world-chess-championship",
+  "side": "BUY",
+  "out": "No",
+  "price": 0.0471,
+  "usd": 1.88,
+  "shares": 39.78,
+  "ts": 1796426608,
+  "held": 39.95,
+  "heldUsd": 1.7,
+  "peak": 39.95,
+  "chip": "Against",
+  "split": "1/2",
+  "arrow": "",
+  "fills": [],
+  "id": 36
+ },
+ {
+  "a": "0x60a92c8620846d81f5ea17b0564e0d4b7c545a71",
+  "n": "paddaa",
+  "avatar": "https://polymarket-upload.s3.us-east-2.amazonaws.com/profile-image-3154451-d1120fcc-6e76-4148-b6a3-3622eebeee2e.jpeg",
+  "t": "US x Iran Effective Ceasefire by December 31?",
+  "url": "https://polymarket.com/event/us-x-iran-effective-ceasefire-begins-by-2-week-pause-20261108/us-x-iran-effective-ceasefire-by-december-31-20261108",
+  "img": "https://polymarket-upload.s3.us-east-2.amazonaws.com/us-strikes-iran-by-october-3-2sVnIHq3sjqF.jpg",
+  "cid": "0xa7ba4563954892f7bdfd3cca6338d99bb4094ced275b459f121d2b40c046f585",
+  "slug": "us-x-iran-effective-ceasefire-by-december-31-20261108",
+  "side": "BUY",
+  "out": "Yes",
+  "price": 0.831,
+  "usd": 7479.0,
+  "shares": 9000.0,
+  "ts": 1796426608,
+  "held": 38749.91,
+  "heldUsd": 30573.68,
+  "peak": 38749.91,
+  "chip": "With",
+  "split": "4/7",
+  "arrow": "",
+  "fills": [],
+  "id": 37
+ },
+ {
+  "a": "0xed107a85a4585a381e48c7f7ca4144909e7dd2e5",
+  "n": "elmcap2",
+  "avatar": "https://polymarket-upload.s3.us-east-2.amazonaws.com/profile-image-117964-8791146f-a44b-45e3-8e93-466d533a616f.png",
+  "t": "US recognizes Reza Pahlavi as leader of Iran in 2026?",
+  "url": "https://polymarket.com/event/us-recognizes-reza-pahlavi-as-leader-of-iran-in2026",
+  "img": "https://polymarket-upload.s3.us-east-2.amazonaws.com/us-recognizes-reza-pahlavi-as-leader-of-iran-before-august-YT6ouotabJ3S.jpg",
+  "cid": "0x0ac2141f45ac7ecb8477c64207db37f8f8efce800cbf705366771902e796e92a",
+  "slug": "us-recognizes-reza-pahlavi-as-leader-of-iran-in2026",
+  "side": "BUY",
+  "out": "No",
+  "price": 0.98,
+  "usd": 192.23,
+  "shares": 196.15,
+  "ts": 1796426588,
+  "held": 2000.0,
+  "heldUsd": 1959.0,
+  "peak": 2000.0,
+  "chip": "With",
+  "split": "6/7",
+  "arrow": "",
+  "fills": [],
+  "id": 38
+ },
+ {
+  "a": "0xed107a85a4585a381e48c7f7ca4144909e7dd2e5",
+  "n": "elmcap2",
+  "avatar": "https://polymarket-upload.s3.us-east-2.amazonaws.com/profile-image-117964-8791146f-a44b-45e3-8e93-466d533a616f.png",
+  "t": "Will there be no change in Fed interest rates after the December 2026 meeting?",
+  "url": "https://polymarket.com/event/fed-decision-in-december-20260729232808632/will-there-be-no-change-in-fed-interest-rates-after-the-december-2026-meeting-20260729232808635",
+  "img": "https://polymarket-upload.s3.us-east-2.amazonaws.com/fed-decision-in-september-762-c4RyWuxRPo1L.jpg",
+  "cid": "0x723822eb2b143cee54c0bd7c1efba322b21f0051984c266df8879c394f1011c0",
+  "slug": "will-there-be-no-change-in-fed-interest-rates-after-the-december-2026-meeting-20260729232808635",
+  "side": "BUY",
+  "out": "No",
+  "price": 0.982,
+  "usd": 94.38,
+  "shares": 96.11,
+  "ts": 1796426575,
+  "held": 1140618.12,
+  "heldUsd": 1120657.3,
+  "peak": 1140618.12,
+  "chip": "Against",
+  "split": "3/6",
+  "arrow": "\u2193",
+  "fills": [],
+  "id": 39
+ },
+ {
+  "a": "0xa8c63f775ddbbe66b56614191747def3021444e8",
+  "n": "Tenebrus7",
+  "avatar": "https://polymarket-upload.s3.us-east-2.amazonaws.com/profile-image-561226-af4d2e36-9a46-4216-8305-ab6d8c97d1ce.png",
+  "t": "Israel x Iran ceasefire continues through December 31?",
+  "url": "https://polymarket.com/event/israel-x-iran-ceasefire-continues-throughptptpt-20260716224448963/israel-x-iran-ceasefire-continues-through-december-31-415",
+  "img": "https://polymarket-upload.s3.us-east-2.amazonaws.com/israel-x-iran-ceasefire-continues-throughptptpt-20260716224448963-FEQHrNm5Q53X.jpg",
+  "cid": "0x1c4c6a698f0591ddf0c96e1beb56f8c75112ef849331bf3b0388f14830a7421d",
+  "slug": "israel-x-iran-ceasefire-continues-through-december-31-415",
+  "side": "SELL",
+  "out": "No",
+  "price": 0.21,
+  "usd": 210.0,
+  "shares": 1000.0,
+  "ts": 1796426569,
+  "held": 11211.82,
+  "heldUsd": 2298.42,
+  "peak": 13958.19,
+  "chip": "With",
+  "split": "9/14",
+  "arrow": "",
+  "fills": [],
+  "id": 40
+ },
+ {
+  "a": "0xeca0c0888e34df59589c67fbe53dc7f298b5e8f8",
+  "n": "StarMaster",
+  "avatar": "https://polymarket-upload.s3.us-east-2.amazonaws.com/profile-image-3048498-bfb4f55b-462d-45d7-894f-ac0c462f2d85.webp",
+  "t": "Will any Category 5 hurricane make landfall in the US before 2028?",
+  "url": "https://polymarket.com/event/will-any-category-5-hurricane-make-landfall-in-the-us-before-2028",
+  "img": "https://polymarket-upload.s3.us-east-2.amazonaws.com/hurricane+ida.png",
+  "cid": "0x0195fc23beff126fbdb04ea56376943d93000000000000000000000000000000",
+  "slug": "will-any-category-5-hurricane-make-landfall-in-the-us-before-2028",
+  "side": "BUY",
+  "out": "No",
+  "price": 0.78,
+  "usd": 10.64,
+  "shares": 13.64,
+  "ts": 1796426548,
+  "held": 18.18,
+  "heldUsd": 15.27,
+  "peak": 18.18,
+  "chip": "First",
+  "split": "",
+  "arrow": "\u2191",
+  "fills": [],
+  "id": 41
+ },
+ {
+  "a": "0x5a218c7ad04135830a45c41aaed7294df7809318",
+  "n": "balthazar",
+  "avatar": "https://polymarket-upload.s3.us-east-2.amazonaws.com/profile-image-1873784-90701920-ed3d-4d2c-bfee-9129b7f735a0.gif",
+  "t": "Will Bitcoin dip to $40,000 by December 31, 2026?",
+  "url": "https://polymarket.com/event/what-price-will-bitcoin-hit-before-2027/will-bitcoin-dip-to-40000-by-december-31-2026-593-522-842-874-931-776-991-167-531-959",
+  "img": "https://polymarket-upload.s3.us-east-2.amazonaws.com/BTC+fullsize.png",
+  "cid": "0x1e5564c1a2a6839cc2780a889437c63786a2c2ec5e95569b710ee659a3e8baa2",
+  "slug": "will-bitcoin-dip-to-40000-by-december-31-2026-593-522-842-874-931-776-991-167-531-959",
+  "side": "BUY",
+  "out": "Yes",
+  "price": 0.567,
+  "usd": 28.35,
+  "shares": 50.0,
+  "ts": 1796426530,
+  "held": 100.0,
+  "heldUsd": 58.6,
+  "peak": 7602.96,
+  "chip": "With",
+  "split": "1/1",
+  "arrow": "\u2191",
+  "fills": [],
+  "id": 42
+ },
+ {
+  "a": "0x5a218c7ad04135830a45c41aaed7294df7809318",
+  "n": "balthazar",
+  "avatar": "https://polymarket-upload.s3.us-east-2.amazonaws.com/profile-image-1873784-90701920-ed3d-4d2c-bfee-9129b7f735a0.gif",
+  "t": "Will the price of XRP be between $0.90 and $1.00 on December 5?",
+  "url": "https://polymarket.com/event/xrp-price-on-december-5-2026/will-the-price-of-xrp-be-between-0pt90-1pt00-on-december-5-2026",
+  "img": "https://polymarket-upload.s3.us-east-2.amazonaws.com/XRP-logo.png",
+  "cid": "0x143dfb4b4df60c0ddf1731d4d79d08de547968af3d3f833931e4e86972c185d5",
+  "slug": "will-the-price-of-xrp-be-between-0pt90-1pt00-on-december-5-2026",
+  "side": "BUY",
+  "out": "No",
+  "price": 0.9941,
+  "usd": 49.69,
+  "shares": 49.99,
+  "ts": 1796426515,
+  "held": 64.26,
+  "heldUsd": 63.1,
+  "peak": 99.99,
+  "chip": "First",
+  "split": "",
+  "arrow": "\u2191",
+  "fills": [
+   {
+    "ts": 1796426515,
+    "usd": 1.43,
+    "shares": 1.44,
+    "price": 0.994
+   },
+   {
+    "ts": 1796426515,
+    "usd": 48.26,
+    "shares": 48.55,
+    "price": 0.994
+   }
+  ],
+  "id": 43
+ },
+ {
+  "a": "0x5a218c7ad04135830a45c41aaed7294df7809318",
+  "n": "balthazar",
+  "avatar": "https://polymarket-upload.s3.us-east-2.amazonaws.com/profile-image-1873784-90701920-ed3d-4d2c-bfee-9129b7f735a0.gif",
+  "t": "Will the price of XRP be between $0.80 and $0.90 on December 5?",
+  "url": "https://polymarket.com/event/xrp-price-on-december-5-2026/will-the-price-of-xrp-be-between-0pt80-0pt90-on-december-5-2026",
+  "img": "https://polymarket-upload.s3.us-east-2.amazonaws.com/XRP-logo.png",
+  "cid": "0x2ba1c9f23c1b635f15005fba484d2ec911b0b08c9066755e5a6226eb2ccb0252",
+  "slug": "will-the-price-of-xrp-be-between-0pt80-0pt90-on-december-5-2026",
+  "side": "BUY",
+  "out": "No",
+  "price": 0.9901,
+  "usd": 1.43,
+  "shares": 1.44,
+  "ts": 1796426515,
+  "held": 2.37,
+  "heldUsd": 2.28,
+  "peak": 51.44,
+  "chip": "First",
+  "split": "",
+  "arrow": "\u2191",
+  "fills": [],
+  "id": 44
+ },
+ {
+  "a": "0xa8c63f775ddbbe66b56614191747def3021444e8",
+  "n": "Tenebrus7",
+  "avatar": "https://polymarket-upload.s3.us-east-2.amazonaws.com/profile-image-561226-af4d2e36-9a46-4216-8305-ab6d8c97d1ce.png",
+  "t": "Howard Lutnick out as Secretary of Commerce by December 31?",
+  "url": "https://polymarket.com/event/howard-lutnick-out-as-secretary-of-commerce-by-december-31",
+  "img": "https://polymarket-upload.s3.us-east-2.amazonaws.com/howard-lutnick-out-as-secretary-of-commerce-by-march-31-cRpf0x7C77h-.jpg",
+  "cid": "0x7978663d03b5c053dcea87b39e06fad5bcdd036b0c7febfa4309502c02f70c2c",
+  "slug": "howard-lutnick-out-as-secretary-of-commerce-by-december-31",
+  "side": "BUY",
+  "out": "No",
+  "price": 0.84,
+  "usd": 242.96,
+  "shares": 289.24,
+  "ts": 1796426503,
+  "held": 1234.09,
+  "heldUsd": 1042.8,
+  "peak": 1234.09,
+  "chip": "With",
+  "split": "4/7",
+  "arrow": "\u2193",
+  "fills": [],
+  "id": 45
+ },
+ {
+  "a": "0xed107a85a4585a381e48c7f7ca4144909e7dd2e5",
+  "n": "elmcap2",
+  "avatar": "https://polymarket-upload.s3.us-east-2.amazonaws.com/profile-image-117964-8791146f-a44b-45e3-8e93-466d533a616f.png",
+  "t": "Will the Fed increase interest rates by 25 bps after the December 2026 meeting?",
+  "url": "https://polymarket.com/event/fed-decision-in-december-20260729232808632/will-the-fed-increase-interest-rates-by-25-bps-after-the-december-2026-meeting-20260729232808636",
+  "img": "https://polymarket-upload.s3.us-east-2.amazonaws.com/fed-decision-in-september-762-c4RyWuxRPo1L.jpg",
+  "cid": "0x8a4196617dcb703e49d9bb36d3847bf6a75fd364dbd19f8d408ac944bf1a03d8",
+  "slug": "will-the-fed-increase-interest-rates-by-25-bps-after-the-december-2026-meeting-20260729232808636",
+  "side": "BUY",
+  "out": "Yes",
+  "price": 0.964,
+  "usd": 6959.79,
+  "shares": 7219.7,
+  "ts": 1796426479,
+  "held": 534690.25,
+  "heldUsd": 515708.75,
+  "peak": 534690.25,
+  "chip": "With",
+  "split": "11/14",
+  "arrow": "\u2191",
+  "fills": [
+   {
+    "ts": 1796426299,
+    "usd": 641.55,
+    "shares": 665.51,
+    "price": 0.964
+   },
+   {
+    "ts": 1796426354,
+    "usd": 4.82,
+    "shares": 5.0,
+    "price": 0.964
+   },
+   {
+    "ts": 1796426402,
+    "usd": 2289.5,
+    "shares": 2375.0,
+    "price": 0.964
+   },
+   {
+    "ts": 1796426471,
+    "usd": 337.4,
+    "shares": 350.0,
+    "price": 0.964
+   },
+   {
+    "ts": 1796426479,
+    "usd": 3686.52,
+    "shares": 3824.19,
+    "price": 0.964
+   }
+  ],
+  "id": 46
+ },
+ {
+  "a": "0xa8c63f775ddbbe66b56614191747def3021444e8",
+  "n": "Tenebrus7",
+  "avatar": "https://polymarket-upload.s3.us-east-2.amazonaws.com/profile-image-561226-af4d2e36-9a46-4216-8305-ab6d8c97d1ce.png",
+  "t": "Will Benjamin Netanyahu be TIME Person of the Year 2026?",
+  "url": "https://polymarket.com/event/time-person-of-the-year-2026/will-benjamin-netanyahu-be-time-person-of-the-year-2026",
+  "img": "https://polymarket-upload.s3.us-east-2.amazonaws.com/time-2024-person-of-the-year-opFCUnLfR7Sv.png",
+  "cid": "0x013f06c497ac738ed8dff2412b3c4165120393baf8bf1a680615355568bfd71a",
+  "slug": "will-benjamin-netanyahu-be-time-person-of-the-year-2026",
+  "side": "SELL",
+  "out": "No",
+  "price": 0.941,
+  "usd": 192.16,
+  "shares": 204.21,
+  "ts": 1796426452,
+  "held": 3261.58,
+  "heldUsd": 3047.95,
+  "peak": 4265.59,
+  "chip": "Against",
+  "split": "5/7",
+  "arrow": "\u2193",
+  "fills": [],
+  "id": 47
+ },
+ {
+  "a": "0x5a218c7ad04135830a45c41aaed7294df7809318",
+  "n": "balthazar",
+  "avatar": "https://polymarket-upload.s3.us-east-2.amazonaws.com/profile-image-1873784-90701920-ed3d-4d2c-bfee-9129b7f735a0.gif",
+  "t": "Will the price of Bitcoin be above $56,000 on December 6?",
+  "url": "https://polymarket.com/event/bitcoin-above-on-december-6-2026/bitcoin-above-56k-on-december-6-2026",
+  "img": "https://polymarket-upload.s3.us-east-2.amazonaws.com/BTC+fullsize.png",
+  "cid": "0x2af9f28ed31019f90035e2c393be15703e29a6eb89e18392f94ceff439f2a48f",
+  "slug": "bitcoin-above-56k-on-december-6-2026",
+  "side": "BUY",
+  "out": "No",
+  "price": 0.9466,
+  "usd": 37.87,
+  "shares": 40.0,
+  "ts": 1796426446,
+  "held": 40.0,
+  "heldUsd": 37.8,
+  "peak": 40.0,
+  "chip": "First",
+  "split": "",
+  "arrow": "\u2191",
+  "fills": [
+   {
+    "ts": 1796426446,
+    "usd": 28.41,
+    "shares": 30.0,
+    "price": 0.947
+   },
+   {
+    "ts": 1796426446,
+    "usd": 9.46,
+    "shares": 10.0,
+    "price": 0.945
+   }
+  ],
+  "id": 48
+ },
+ {
   "a": "0x3dca854f147d9b9ecc56d37800f36b347ce23c13",
   "n": "Ryxon21",
   "avatar": "https://polymarket-upload.s3.us-east-2.amazonaws.com/profile-image-3741982-fa6ae504-06b2-4a07-82e9-9d1726c7bd34.webp",
@@ -21,7 +1536,7 @@
   "split": "6/6",
   "arrow": "\u2193",
   "fills": [],
-  "id": 0
+  "id": 49
  },
  {
   "a": "0x5a218c7ad04135830a45c41aaed7294df7809318",
@@ -39,13 +1554,13 @@
   "shares": 49.14,
   "ts": 1796426356,
   "held": 49.14,
-  "heldUsd": 31.33,
+  "heldUsd": 30.69,
   "peak": 49.14,
   "chip": "First",
   "split": "",
   "arrow": "\u2191",
   "fills": [],
-  "id": 1
+  "id": 50
  },
  {
   "a": "0x5a218c7ad04135830a45c41aaed7294df7809318",
@@ -63,50 +1578,13 @@
   "shares": 49.12,
   "ts": 1796426356,
   "held": 1049.12,
-  "heldUsd": 367.71,
+  "heldUsd": 380.83,
   "peak": 1049.12,
   "chip": "With",
   "split": "2/2",
   "arrow": "",
   "fills": [],
-  "id": 2
- },
- {
-  "a": "0xed107a85a4585a381e48c7f7ca4144909e7dd2e5",
-  "n": "elmcap2",
-  "avatar": "https://polymarket-upload.s3.us-east-2.amazonaws.com/profile-image-117964-8791146f-a44b-45e3-8e93-466d533a616f.png",
-  "t": "Will the Fed increase interest rates by 25 bps after the December 2026 meeting?",
-  "url": "https://polymarket.com/event/fed-decision-in-december-20260729232808632/will-the-fed-increase-interest-rates-by-25-bps-after-the-december-2026-meeting-20260729232808636",
-  "img": "https://polymarket-upload.s3.us-east-2.amazonaws.com/fed-decision-in-september-762-c4RyWuxRPo1L.jpg",
-  "cid": "0x8a4196617dcb703e49d9bb36d3847bf6a75fd364dbd19f8d408ac944bf1a03d8",
-  "slug": "will-the-fed-increase-interest-rates-by-25-bps-after-the-december-2026-meeting-20260729232808636",
-  "side": "BUY",
-  "out": "Yes",
-  "price": 0.964,
-  "usd": 646.37,
-  "shares": 670.51,
-  "ts": 1796426354,
-  "held": 512041.06,
-  "heldUsd": 493863.61,
-  "peak": 512041.06,
-  "chip": "With",
-  "split": "11/14",
-  "arrow": "\u2191",
-  "fills": [
-   {
-    "ts": 1796426299,
-    "usd": 641.55,
-    "shares": 665.51,
-    "price": 0.964
-   },
-   {
-    "ts": 1796426354,
-    "usd": 4.82,
-    "shares": 5.0,
-    "price": 0.964
-   }
-  ],
-  "id": 3
+  "id": 51
  },
  {
   "a": "0xe639e41094bbeae18f3e6d1790c17299183f082a",
@@ -221,7 +1699,7 @@
     "price": 0.983
    }
   ],
-  "id": 4
+  "id": 52
  },
  {
   "a": "0xed107a85a4585a381e48c7f7ca4144909e7dd2e5",
@@ -238,14 +1716,14 @@
   "usd": 272.78,
   "shares": 277.78,
   "ts": 1796426350,
-  "held": 1140355.34,
-  "heldUsd": 1120399.13,
-  "peak": 1140355.34,
+  "held": 1140618.12,
+  "heldUsd": 1120657.3,
+  "peak": 1140618.12,
   "chip": "Against",
   "split": "3/6",
   "arrow": "\u2193",
   "fills": [],
-  "id": 5
+  "id": 53
  },
  {
   "a": "0x401ee31e9ebf9ab9f6315cd95faca5f950436fc9",
@@ -269,7 +1747,7 @@
   "split": "11/14",
   "arrow": "\u2191",
   "fills": [],
-  "id": 6
+  "id": 54
  },
  {
   "a": "0xe639e41094bbeae18f3e6d1790c17299183f082a",
@@ -312,7 +1790,7 @@
     "price": 0.965
    }
   ],
-  "id": 7
+  "id": 55
  },
  {
   "a": "0x401ee31e9ebf9ab9f6315cd95faca5f950436fc9",
@@ -330,13 +1808,13 @@
   "shares": 382.62,
   "ts": 1796426215,
   "held": 500.0,
-  "heldUsd": 452.5,
+  "heldUsd": 447.5,
   "peak": 500.0,
   "chip": "First",
   "split": "",
   "arrow": "\u2191",
   "fills": [],
-  "id": 8
+  "id": 56
  },
  {
   "a": "0x5a218c7ad04135830a45c41aaed7294df7809318",
@@ -354,13 +1832,13 @@
   "shares": 72.24,
   "ts": 1796426167,
   "held": 72.24,
-  "heldUsd": 64.94,
+  "heldUsd": 66.82,
   "peak": 72.24,
   "chip": "First",
   "split": "",
   "arrow": "\u2191",
   "fills": [],
-  "id": 9
+  "id": 57
  },
  {
   "a": "0x5a218c7ad04135830a45c41aaed7294df7809318",
@@ -384,7 +1862,7 @@
   "split": "",
   "arrow": "",
   "fills": [],
-  "id": 10
+  "id": 58
  },
  {
   "a": "0xed107a85a4585a381e48c7f7ca4144909e7dd2e5",
@@ -401,14 +1879,14 @@
   "usd": 529.19,
   "shares": 538.89,
   "ts": 1796426164,
-  "held": 1140355.34,
-  "heldUsd": 1120399.13,
-  "peak": 1140355.34,
+  "held": 1140618.12,
+  "heldUsd": 1120657.3,
+  "peak": 1140618.12,
   "chip": "Against",
   "split": "3/6",
   "arrow": "\u2193",
   "fills": [],
-  "id": 11
+  "id": 59
  },
  {
   "a": "0x5a218c7ad04135830a45c41aaed7294df7809318",
@@ -425,14 +1903,14 @@
   "usd": 26.9,
   "shares": 50.0,
   "ts": 1796426117,
-  "held": 0.0,
-  "heldUsd": 0.0,
-  "peak": 7744.6,
+  "held": 100.0,
+  "heldUsd": 58.6,
+  "peak": 7602.96,
   "chip": "With",
-  "split": "1/2",
-  "arrow": "",
+  "split": "1/1",
+  "arrow": "\u2191",
   "fills": [],
-  "id": 12
+  "id": 60
  },
  {
   "a": "0x5a218c7ad04135830a45c41aaed7294df7809318",
@@ -450,13 +1928,13 @@
   "shares": 20.0,
   "ts": 1796426075,
   "held": 69.66,
-  "heldUsd": 31.66,
+  "heldUsd": 32.04,
   "peak": 84.61,
   "chip": "First",
   "split": "",
   "arrow": "\u2191",
   "fills": [],
-  "id": 13
+  "id": 61
  },
  {
   "a": "0x5a218c7ad04135830a45c41aaed7294df7809318",
@@ -474,13 +1952,13 @@
   "shares": 11.0,
   "ts": 1796426075,
   "held": 302.53,
-  "heldUsd": 102.86,
+  "heldUsd": 91.36,
   "peak": 302.53,
   "chip": "First",
   "split": "",
   "arrow": "",
   "fills": [],
-  "id": 14
+  "id": 62
  },
  {
   "a": "0xa8c63f775ddbbe66b56614191747def3021444e8",
@@ -497,14 +1975,14 @@
   "usd": 50.82,
   "shares": 254.09,
   "ts": 1796426075,
-  "held": 12211.82,
-  "heldUsd": 2503.42,
+  "held": 11211.82,
+  "heldUsd": 2298.42,
   "peak": 13958.19,
   "chip": "With",
   "split": "9/14",
   "arrow": "",
   "fills": [],
-  "id": 15
+  "id": 63
  },
  {
   "a": "0x6d9fc316c3b8377060a44b852ba664adbfd59790",
@@ -528,7 +2006,7 @@
   "split": "2/4",
   "arrow": "\u2193",
   "fills": [],
-  "id": 16
+  "id": 64
  },
  {
   "a": "0x9ad091ca2e8f1bd69f27662edcb49dceeaa5bf3d",
@@ -546,13 +2024,13 @@
   "shares": 25.0,
   "ts": 1796426038,
   "held": 130.0,
-  "heldUsd": 87.94,
+  "heldUsd": 86.78,
   "peak": 130.0,
   "chip": "Exited",
   "split": "",
   "arrow": "",
   "fills": [],
-  "id": 17
+  "id": 65
  },
  {
   "a": "0x9ad091ca2e8f1bd69f27662edcb49dceeaa5bf3d",
@@ -570,13 +2048,13 @@
   "shares": 20.0,
   "ts": 1796426038,
   "held": 567.39,
-  "heldUsd": 183.55,
+  "heldUsd": 188.66,
   "peak": 737.39,
   "chip": "Exited",
   "split": "",
   "arrow": "",
   "fills": [],
-  "id": 18
+  "id": 66
  },
  {
   "a": "0xed107a85a4585a381e48c7f7ca4144909e7dd2e5",
@@ -593,9 +2071,9 @@
   "usd": 41462.0,
   "shares": 42222.0,
   "ts": 1796425931,
-  "held": 1140355.34,
-  "heldUsd": 1120399.13,
-  "peak": 1140355.34,
+  "held": 1140618.12,
+  "heldUsd": 1120657.3,
+  "peak": 1140618.12,
   "chip": "Against",
   "split": "3/6",
   "arrow": "\u2193",
@@ -619,7 +2097,7 @@
     "price": 0.982
    }
   ],
-  "id": 19
+  "id": 67
  },
  {
   "a": "0x7c3db723f1d4d8cb9c550095203b686cb11e5c6b",
@@ -637,11 +2115,11 @@
   "shares": 5992.08,
   "ts": 1796425913,
   "held": 14767.33,
-  "heldUsd": 9081.91,
+  "heldUsd": 8653.65,
   "peak": 20759.41,
   "chip": "Against",
-  "split": "1/2",
-  "arrow": "",
+  "split": "1/1",
+  "arrow": "\u2191",
   "fills": [
    {
     "ts": 1796425688,
@@ -692,7 +2170,7 @@
     "price": 0.699
    }
   ],
-  "id": 20
+  "id": 68
  },
  {
   "a": "0x7c3db723f1d4d8cb9c550095203b686cb11e5c6b",
@@ -1257,7 +2735,7 @@
     "price": 0.02
    }
   ],
-  "id": 21
+  "id": 69
  },
  {
   "a": "0x7c3db723f1d4d8cb9c550095203b686cb11e5c6b",
@@ -1275,13 +2753,13 @@
   "shares": 2109.36,
   "ts": 1796425882,
   "held": 1309.37,
-  "heldUsd": 320.8,
+  "heldUsd": 248.78,
   "peak": 2109.36,
   "chip": "First",
   "split": "",
   "arrow": "\u2191",
   "fills": [],
-  "id": 22
+  "id": 70
  },
  {
   "a": "0x5a218c7ad04135830a45c41aaed7294df7809318",
@@ -1298,14 +2776,14 @@
   "usd": 26.45,
   "shares": 50.0,
   "ts": 1796425861,
-  "held": 0.0,
-  "heldUsd": 0.0,
-  "peak": 50.0,
+  "held": 16.71,
+  "heldUsd": 10.4,
+  "peak": 66.71,
   "chip": "With",
-  "split": "1/2",
-  "arrow": "",
+  "split": "1/1",
+  "arrow": "\u2191",
   "fills": [],
-  "id": 23
+  "id": 71
  },
  {
   "a": "0x5a218c7ad04135830a45c41aaed7294df7809318",
@@ -1323,13 +2801,13 @@
   "shares": 16.42,
   "ts": 1796425849,
   "held": 493.44,
-  "heldUsd": 424.36,
+  "heldUsd": 425.35,
   "peak": 493.44,
   "chip": "First",
   "split": "",
   "arrow": "",
   "fills": [],
-  "id": 24
+  "id": 72
  },
  {
   "a": "0x5a218c7ad04135830a45c41aaed7294df7809318",
@@ -1347,13 +2825,13 @@
   "shares": 12.44,
   "ts": 1796425849,
   "held": 663.47,
-  "heldUsd": 94.21,
+  "heldUsd": 92.22,
   "peak": 663.47,
   "chip": "Exited",
   "split": "",
   "arrow": "\u2193",
   "fills": [],
-  "id": 25
+  "id": 73
  },
  {
   "a": "0x9ad091ca2e8f1bd69f27662edcb49dceeaa5bf3d",
@@ -1371,13 +2849,13 @@
   "shares": 205.0,
   "ts": 1796425831,
   "held": 1082.99,
-  "heldUsd": 1060.79,
+  "heldUsd": 1061.33,
   "peak": 1082.99,
   "chip": "With",
   "split": "13/15",
   "arrow": "",
   "fills": [],
-  "id": 26
+  "id": 74
  },
  {
   "a": "0xc4086b708cd3a50880b7069add1a1a80000f4675",
@@ -1394,14 +2872,14 @@
   "usd": 4890.0,
   "shares": 5000.0,
   "ts": 1796425831,
-  "held": 15000.01,
-  "heldUsd": 14692.51,
-  "peak": 15000.01,
+  "held": 19984.69,
+  "heldUsd": 19585.0,
+  "peak": 19984.69,
   "chip": "With",
   "split": "13/15",
   "arrow": "",
   "fills": [],
-  "id": 27
+  "id": 75
  },
  {
   "a": "0x60a92c8620846d81f5ea17b0564e0d4b7c545a71",
@@ -1425,7 +2903,7 @@
   "split": "5/9",
   "arrow": "\u2193",
   "fills": [],
-  "id": 28
+  "id": 76
  },
  {
   "a": "0x7c3db723f1d4d8cb9c550095203b686cb11e5c6b",
@@ -1443,13 +2921,13 @@
   "shares": 5000.0,
   "ts": 1796425729,
   "held": 7345.0,
-  "heldUsd": 4660.4,
+  "heldUsd": 4572.26,
   "peak": 12345.0,
   "chip": "Against",
-  "split": "1/2",
-  "arrow": "",
+  "split": "1/1",
+  "arrow": "\u2191",
   "fills": [],
-  "id": 29
+  "id": 77
  },
  {
   "a": "0x9ad091ca2e8f1bd69f27662edcb49dceeaa5bf3d",
@@ -1467,13 +2945,13 @@
   "shares": 25.0,
   "ts": 1796425718,
   "held": 2650.93,
-  "heldUsd": 768.77,
+  "heldUsd": 782.02,
   "peak": 2665.93,
   "chip": "First",
   "split": "",
   "arrow": "",
   "fills": [],
-  "id": 30
+  "id": 78
  },
  {
   "a": "0x9ad091ca2e8f1bd69f27662edcb49dceeaa5bf3d",
@@ -1491,7 +2969,7 @@
   "shares": 80.0,
   "ts": 1796425664,
   "held": 154.99,
-  "heldUsd": 104.0,
+  "heldUsd": 84.08,
   "peak": 154.99,
   "chip": "Exited",
   "split": "",
@@ -1510,7 +2988,7 @@
     "price": 0.93
    }
   ],
-  "id": 31
+  "id": 79
  },
  {
   "a": "0x5a218c7ad04135830a45c41aaed7294df7809318",
@@ -1528,7 +3006,7 @@
   "shares": 99.88,
   "ts": 1796425649,
   "held": 219.99,
-  "heldUsd": 37.4,
+  "heldUsd": 35.2,
   "peak": 219.99,
   "chip": "First",
   "split": "",
@@ -1553,7 +3031,7 @@
     "price": 0.08
    }
   ],
-  "id": 32
+  "id": 80
  },
  {
   "a": "0x5a218c7ad04135830a45c41aaed7294df7809318",
@@ -1571,7 +3049,7 @@
   "shares": 100.0,
   "ts": 1796425649,
   "held": 302.53,
-  "heldUsd": 102.86,
+  "heldUsd": 91.36,
   "peak": 302.53,
   "chip": "First",
   "split": "",
@@ -1596,7 +3074,7 @@
     "price": 0.193
    }
   ],
-  "id": 33
+  "id": 81
  },
  {
   "a": "0x7c3db723f1d4d8cb9c550095203b686cb11e5c6b",
@@ -1711,7 +3189,7 @@
     "price": 0.99
    }
   ],
-  "id": 34
+  "id": 82
  },
  {
   "a": "0x5a218c7ad04135830a45c41aaed7294df7809318",
@@ -1729,13 +3207,13 @@
   "shares": 25.09,
   "ts": 1796425634,
   "held": 93.42,
-  "heldUsd": 10.93,
+  "heldUsd": 14.06,
   "peak": 108.36,
   "chip": "First",
   "split": "",
   "arrow": "\u2191",
   "fills": [],
-  "id": 35
+  "id": 83
  },
  {
   "a": "0x5a218c7ad04135830a45c41aaed7294df7809318",
@@ -1759,7 +3237,7 @@
   "split": "",
   "arrow": "",
   "fills": [],
-  "id": 36
+  "id": 84
  },
  {
   "a": "0x9ad091ca2e8f1bd69f27662edcb49dceeaa5bf3d",
@@ -1777,7 +3255,7 @@
   "shares": 130.0,
   "ts": 1796425634,
   "held": 567.39,
-  "heldUsd": 183.55,
+  "heldUsd": 188.66,
   "peak": 737.39,
   "chip": "Exited",
   "split": "",
@@ -1796,7 +3274,7 @@
     "price": 0.204
    }
   ],
-  "id": 37
+  "id": 85
  },
  {
   "a": "0xa8c63f775ddbbe66b56614191747def3021444e8",
@@ -1814,7 +3292,7 @@
   "shares": 263.74,
   "ts": 1796425604,
   "held": 263.74,
-  "heldUsd": 197.81,
+  "heldUsd": 213.63,
   "peak": 263.74,
   "chip": "Against",
   "split": "1/2",
@@ -1833,7 +3311,7 @@
     "price": 0.73
    }
   ],
-  "id": 38
+  "id": 86
  },
  {
   "a": "0x1f0a343513aa6060488fabe96960e6d1e177f7aa",
@@ -1876,7 +3354,7 @@
     "price": 0.998
    }
   ],
-  "id": 39
+  "id": 87
  },
  {
   "a": "0x60a92c8620846d81f5ea17b0564e0d4b7c545a71",
@@ -1894,13 +3372,13 @@
   "shares": 492.47,
   "ts": 1796425520,
   "held": 492.47,
-  "heldUsd": 123.12,
+  "heldUsd": 93.57,
   "peak": 492.47,
   "chip": "With",
   "split": "1/2",
   "arrow": "\u2191",
   "fills": [],
-  "id": 40
+  "id": 88
  },
  {
   "a": "0xe639e41094bbeae18f3e6d1790c17299183f082a",
@@ -1924,7 +3402,7 @@
   "split": "3/6",
   "arrow": "\u2193",
   "fills": [],
-  "id": 41
+  "id": 89
  },
  {
   "a": "0x60a92c8620846d81f5ea17b0564e0d4b7c545a71",
@@ -1942,13 +3420,13 @@
   "shares": 1181.98,
   "ts": 1796425511,
   "held": 1181.98,
-  "heldUsd": 260.04,
+  "heldUsd": 212.76,
   "peak": 1181.98,
   "chip": "With",
   "split": "2/3",
   "arrow": "\u2191",
   "fills": [],
-  "id": 42
+  "id": 90
  },
  {
   "a": "0xa8c63f775ddbbe66b56614191747def3021444e8",
@@ -1966,7 +3444,7 @@
   "shares": 600.0,
   "ts": 1796425511,
   "held": 600.01,
-  "heldUsd": 468.01,
+  "heldUsd": 492.01,
   "peak": 600.01,
   "chip": "Against",
   "split": "2/3",
@@ -1985,7 +3463,7 @@
     "price": 0.81
    }
   ],
-  "id": 43
+  "id": 91
  },
  {
   "a": "0x401ee31e9ebf9ab9f6315cd95faca5f950436fc9",
@@ -2003,7 +3481,7 @@
   "shares": 117.38,
   "ts": 1796425489,
   "held": 500.0,
-  "heldUsd": 452.5,
+  "heldUsd": 447.5,
   "peak": 500.0,
   "chip": "First",
   "split": "",
@@ -2046,7 +3524,7 @@
     "price": 0.91
    }
   ],
-  "id": 44
+  "id": 92
  },
  {
   "a": "0x5a218c7ad04135830a45c41aaed7294df7809318",
@@ -2064,13 +3542,13 @@
   "shares": 400.0,
   "ts": 1796425472,
   "held": 400.0,
-  "heldUsd": 324.6,
+  "heldUsd": 319.0,
   "peak": 400.0,
   "chip": "First",
   "split": "",
   "arrow": "\u2191",
   "fills": [],
-  "id": 45
+  "id": 93
  },
  {
   "a": "0x5a218c7ad04135830a45c41aaed7294df7809318",
@@ -2088,13 +3566,13 @@
   "shares": 400.0,
   "ts": 1796425472,
   "held": 400.0,
-  "heldUsd": 69.6,
+  "heldUsd": 80.2,
   "peak": 400.0,
   "chip": "First",
   "split": "",
   "arrow": "\u2191",
   "fills": [],
-  "id": 46
+  "id": 94
  },
  {
   "a": "0x5a218c7ad04135830a45c41aaed7294df7809318",
@@ -2118,7 +3596,7 @@
   "split": "",
   "arrow": "",
   "fills": [],
-  "id": 47
+  "id": 95
  },
  {
   "a": "0xed107a85a4585a381e48c7f7ca4144909e7dd2e5",
@@ -2135,14 +3613,14 @@
   "usd": 271.2,
   "shares": 275.89,
   "ts": 1796425454,
-  "held": 1140355.34,
-  "heldUsd": 1120399.13,
-  "peak": 1140355.34,
+  "held": 1140618.12,
+  "heldUsd": 1120657.3,
+  "peak": 1140618.12,
   "chip": "Against",
   "split": "3/6",
   "arrow": "\u2193",
   "fills": [],
-  "id": 48
+  "id": 96
  },
  {
   "a": "0x5a218c7ad04135830a45c41aaed7294df7809318",
@@ -2160,13 +3638,13 @@
   "shares": 50.0,
   "ts": 1796425450,
   "held": 69.66,
-  "heldUsd": 31.66,
+  "heldUsd": 32.04,
   "peak": 84.61,
   "chip": "First",
   "split": "",
   "arrow": "\u2191",
   "fills": [],
-  "id": 49
+  "id": 97
  },
  {
   "a": "0x5a218c7ad04135830a45c41aaed7294df7809318",
@@ -2184,13 +3662,13 @@
   "shares": 50.0,
   "ts": 1796425450,
   "held": 302.53,
-  "heldUsd": 102.86,
+  "heldUsd": 91.36,
   "peak": 302.53,
   "chip": "First",
   "split": "",
   "arrow": "",
   "fills": [],
-  "id": 50
+  "id": 98
  },
  {
   "a": "0x7c3db723f1d4d8cb9c550095203b686cb11e5c6b",
@@ -2275,7 +3753,7 @@
     "price": 0.6344
    }
   ],
-  "id": 51
+  "id": 99
  },
  {
   "a": "0xa8c63f775ddbbe66b56614191747def3021444e8",
@@ -2292,8 +3770,8 @@
   "usd": 149.18,
   "shares": 745.91,
   "ts": 1796425444,
-  "held": 12211.82,
-  "heldUsd": 2503.42,
+  "held": 11211.82,
+  "heldUsd": 2298.42,
   "peak": 13958.19,
   "chip": "With",
   "split": "9/14",
@@ -2312,7 +3790,7 @@
     "price": 0.2
    }
   ],
-  "id": 52
+  "id": 100
  },
  {
   "a": "0xed107a85a4585a381e48c7f7ca4144909e7dd2e5",
@@ -2329,14 +3807,14 @@
   "usd": 28627.89,
   "shares": 29666.21,
   "ts": 1796425430,
-  "held": 512041.06,
-  "heldUsd": 493863.61,
-  "peak": 512041.06,
+  "held": 534690.25,
+  "heldUsd": 515708.75,
+  "peak": 534690.25,
   "chip": "With",
   "split": "11/14",
   "arrow": "\u2191",
   "fills": [],
-  "id": 53
+  "id": 101
  },
  {
   "a": "0x5a218c7ad04135830a45c41aaed7294df7809318",
@@ -2353,14 +3831,14 @@
   "usd": 49.46,
   "shares": 50.0,
   "ts": 1796425385,
-  "held": 14.27,
-  "heldUsd": 13.36,
-  "peak": 50.0,
+  "held": 64.26,
+  "heldUsd": 63.1,
+  "peak": 99.99,
   "chip": "First",
   "split": "",
   "arrow": "\u2191",
   "fills": [],
-  "id": 54
+  "id": 102
  },
  {
   "a": "0x5a218c7ad04135830a45c41aaed7294df7809318",
@@ -2377,14 +3855,14 @@
   "usd": 49.01,
   "shares": 50.0,
   "ts": 1796425385,
-  "held": 0.0,
-  "heldUsd": 0.0,
-  "peak": 50.0,
-  "chip": "Exited",
+  "held": 2.37,
+  "heldUsd": 2.28,
+  "peak": 51.44,
+  "chip": "First",
   "split": "",
-  "arrow": "",
+  "arrow": "\u2191",
   "fills": [],
-  "id": 55
+  "id": 103
  },
  {
   "a": "0x5a218c7ad04135830a45c41aaed7294df7809318",
@@ -2401,14 +3879,14 @@
   "usd": 1.15,
   "shares": 50.0,
   "ts": 1796425384,
-  "held": 50.0,
-  "heldUsd": 2.45,
-  "peak": 50.0,
+  "held": 99.99,
+  "heldUsd": 4.25,
+  "peak": 99.99,
   "chip": "First",
   "split": "",
-  "arrow": "\u2191",
+  "arrow": "",
   "fills": [],
-  "id": 56
+  "id": 104
  },
  {
   "a": "0x5a218c7ad04135830a45c41aaed7294df7809318",
@@ -2426,13 +3904,13 @@
   "shares": 14.39,
   "ts": 1796425334,
   "held": 64.38,
-  "heldUsd": 63.7,
+  "heldUsd": 62.12,
   "peak": 114.38,
   "chip": "First",
   "split": "",
   "arrow": "\u2191",
   "fills": [],
-  "id": 57
+  "id": 105
  },
  {
   "a": "0x5a218c7ad04135830a45c41aaed7294df7809318",
@@ -2449,14 +3927,14 @@
   "usd": 1.6,
   "shares": 14.39,
   "ts": 1796425334,
-  "held": 67.9,
-  "heldUsd": 14.94,
+  "held": 87.87,
+  "heldUsd": 19.55,
   "peak": 127.97,
   "chip": "First",
   "split": "",
   "arrow": "\u2191",
   "fills": [],
-  "id": 58
+  "id": 106
  },
  {
   "a": "0x5a218c7ad04135830a45c41aaed7294df7809318",
@@ -2480,7 +3958,7 @@
   "split": "",
   "arrow": "",
   "fills": [],
-  "id": 59
+  "id": 107
  },
  {
   "a": "0x5a218c7ad04135830a45c41aaed7294df7809318",
@@ -2498,13 +3976,13 @@
   "shares": 14.39,
   "ts": 1796425334,
   "held": 80.92,
-  "heldUsd": 78.82,
+  "heldUsd": 78.17,
   "peak": 128.55,
   "chip": "First",
   "split": "",
   "arrow": "\u2191",
   "fills": [],
-  "id": 60
+  "id": 108
  },
  {
   "a": "0x7c3db723f1d4d8cb9c550095203b686cb11e5c6b",
@@ -2522,13 +4000,13 @@
   "shares": 259.01,
   "ts": 1796425330,
   "held": 8655.37,
-  "heldUsd": 7716.26,
-  "peak": 8914.37,
+  "heldUsd": 6829.09,
+  "peak": 8655.37,
   "chip": "With",
   "split": "4/7",
   "arrow": "",
   "fills": [],
-  "id": 61
+  "id": 109
  },
  {
   "a": "0xed107a85a4585a381e48c7f7ca4144909e7dd2e5",
@@ -2552,7 +4030,7 @@
   "split": "5/6",
   "arrow": "",
   "fills": [],
-  "id": 62
+  "id": 110
  },
  {
   "a": "0x6d9fc316c3b8377060a44b852ba664adbfd59790",
@@ -2576,7 +4054,7 @@
   "split": "2/4",
   "arrow": "\u2193",
   "fills": [],
-  "id": 63
+  "id": 111
  },
  {
   "a": "0xed107a85a4585a381e48c7f7ca4144909e7dd2e5",
@@ -2593,14 +4071,14 @@
   "usd": 171.74,
   "shares": 174.71,
   "ts": 1796425286,
-  "held": 1140355.34,
-  "heldUsd": 1120399.13,
-  "peak": 1140355.34,
+  "held": 1140618.12,
+  "heldUsd": 1120657.3,
+  "peak": 1140618.12,
   "chip": "Against",
   "split": "3/6",
   "arrow": "\u2193",
   "fills": [],
-  "id": 64
+  "id": 112
  },
  {
   "a": "0x5a218c7ad04135830a45c41aaed7294df7809318",
@@ -2618,13 +4096,13 @@
   "shares": 19.02,
   "ts": 1796425235,
   "held": 4.02,
-  "heldUsd": 3.81,
+  "heldUsd": 3.89,
   "peak": 19.02,
   "chip": "First",
   "split": "",
   "arrow": "\u2191",
   "fills": [],
-  "id": 65
+  "id": 113
  },
  {
   "a": "0xa8c63f775ddbbe66b56614191747def3021444e8",
@@ -2641,9 +4119,9 @@
   "usd": 588.4,
   "shares": 799.99,
   "ts": 1796425219,
-  "held": 20590.43,
-  "heldUsd": 14958.95,
-  "peak": 20590.43,
+  "held": 20748.95,
+  "heldUsd": 14887.37,
+  "peak": 20748.95,
   "chip": "With",
   "split": "4/5",
   "arrow": "",
@@ -2667,7 +4145,7 @@
     "price": 0.735
    }
   ],
-  "id": 66
+  "id": 114
  },
  {
   "a": "0x7c3db723f1d4d8cb9c550095203b686cb11e5c6b",
@@ -2902,7 +4380,7 @@
     "price": 0.45
    }
   ],
-  "id": 67
+  "id": 115
  },
  {
   "a": "0x5a218c7ad04135830a45c41aaed7294df7809318",
@@ -2926,7 +4404,7 @@
   "split": "",
   "arrow": "",
   "fills": [],
-  "id": 68
+  "id": 116
  },
  {
   "a": "0x5a218c7ad04135830a45c41aaed7294df7809318",
@@ -2963,7 +4441,7 @@
     "price": 0.985
    }
   ],
-  "id": 69
+  "id": 117
  },
  {
   "a": "0x5a218c7ad04135830a45c41aaed7294df7809318",
@@ -2987,7 +4465,7 @@
   "split": "",
   "arrow": "",
   "fills": [],
-  "id": 70
+  "id": 118
  },
  {
   "a": "0x5a218c7ad04135830a45c41aaed7294df7809318",
@@ -3005,1888 +4483,11 @@
   "shares": 14.18,
   "ts": 1796425156,
   "held": 80.92,
-  "heldUsd": 78.82,
+  "heldUsd": 78.17,
   "peak": 128.55,
   "chip": "First",
   "split": "",
   "arrow": "\u2191",
-  "fills": [],
-  "id": 71
- },
- {
-  "a": "0x5a218c7ad04135830a45c41aaed7294df7809318",
-  "n": "balthazar",
-  "avatar": "https://polymarket-upload.s3.us-east-2.amazonaws.com/profile-image-1873784-90701920-ed3d-4d2c-bfee-9129b7f735a0.gif",
-  "t": "Will the price of Ethereum be above $1,400 on December 5?",
-  "url": "https://polymarket.com/event/ethereum-above-on-december-5-2026/ethereum-above-1400-on-december-5-2026",
-  "img": "https://polymarket-upload.s3.us-east-2.amazonaws.com/ETH+fullsize.jpg",
-  "cid": "0x0f27f35043317a32f7f19f719b348bd07abc9143bfbaf45434e4bc5c9aba0083",
-  "slug": "ethereum-above-1400-on-december-5-2026",
-  "side": "BUY",
-  "out": "Yes",
-  "price": 0.2512,
-  "usd": 27.63,
-  "shares": 110.0,
-  "ts": 1796425153,
-  "held": 0.0,
-  "heldUsd": 0.0,
-  "peak": 114.93,
-  "chip": "First",
-  "split": "",
-  "arrow": "\u2191",
-  "fills": [
-   {
-    "ts": 1796425151,
-    "usd": 1.53,
-    "shares": 10.0,
-    "price": 0.152
-   },
-   {
-    "ts": 1796425153,
-    "usd": 9.35,
-    "shares": 50.0,
-    "price": 0.187
-   },
-   {
-    "ts": 1796425153,
-    "usd": 16.75,
-    "shares": 50.0,
-    "price": 0.335
-   }
-  ],
-  "id": 72
- },
- {
-  "a": "0x5a218c7ad04135830a45c41aaed7294df7809318",
-  "n": "balthazar",
-  "avatar": "https://polymarket-upload.s3.us-east-2.amazonaws.com/profile-image-1873784-90701920-ed3d-4d2c-bfee-9129b7f735a0.gif",
-  "t": "Will the price of Ethereum be above $1,300 on December 5?",
-  "url": "https://polymarket.com/event/ethereum-above-on-december-5-2026/ethereum-above-1300-on-december-5-2026",
-  "img": "https://polymarket-upload.s3.us-east-2.amazonaws.com/ETH+fullsize.jpg",
-  "cid": "0x17f8a1bdde94284ddcaa3e26de28f7f2fd29586a7826a3b531de409ff2b662b3",
-  "slug": "ethereum-above-1300-on-december-5-2026",
-  "side": "BUY",
-  "out": "No",
-  "price": 0.1466,
-  "usd": 12.21,
-  "shares": 83.26,
-  "ts": 1796425153,
-  "held": 93.42,
-  "heldUsd": 10.93,
-  "peak": 108.36,
-  "chip": "First",
-  "split": "",
-  "arrow": "\u2191",
-  "fills": [
-   {
-    "ts": 1796425151,
-    "usd": 6.57,
-    "shares": 49.96,
-    "price": 0.1303
-   },
-   {
-    "ts": 1796425153,
-    "usd": 5.64,
-    "shares": 33.3,
-    "price": 0.168
-   }
-  ],
-  "id": 73
- },
- {
-  "a": "0x5a218c7ad04135830a45c41aaed7294df7809318",
-  "n": "balthazar",
-  "avatar": "https://polymarket-upload.s3.us-east-2.amazonaws.com/profile-image-1873784-90701920-ed3d-4d2c-bfee-9129b7f735a0.gif",
-  "t": "Will the price of Ethereum be between $1,200 and $1,300 on December 5?",
-  "url": "https://polymarket.com/event/ethereum-price-on-december-5-2026/will-the-price-of-ethereum-be-between-1200-1300-on-december-5-2026",
-  "img": "https://polymarket-upload.s3.us-east-2.amazonaws.com/ETH+fullsize.jpg",
-  "cid": "0x3b3de6e565f64a2514077c5799456e47e1a52e99d15936476c084246eac1bfd0",
-  "slug": "will-the-price-of-ethereum-be-between-1200-1300-on-december-5-2026",
-  "side": "BUY",
-  "out": "No",
-  "price": 0.751,
-  "usd": 27.5,
-  "shares": 36.62,
-  "ts": 1796425153,
-  "held": 0.0,
-  "heldUsd": 0.0,
-  "peak": 58.65,
-  "chip": "First",
-  "split": "",
-  "arrow": "",
-  "fills": [],
-  "id": 74
- },
- {
-  "a": "0x5a218c7ad04135830a45c41aaed7294df7809318",
-  "n": "balthazar",
-  "avatar": "https://polymarket-upload.s3.us-east-2.amazonaws.com/profile-image-1873784-90701920-ed3d-4d2c-bfee-9129b7f735a0.gif",
-  "t": "Will the price of Ethereum be between $1,300 and $1,400 on December 5?",
-  "url": "https://polymarket.com/event/ethereum-price-on-december-5-2026/will-the-price-of-ethereum-be-between-1300-1400-on-december-5-2026",
-  "img": "https://polymarket-upload.s3.us-east-2.amazonaws.com/ETH+fullsize.jpg",
-  "cid": "0x3f485e56fd03a6e2f1b1acff68e554815f34429e8837f4eccf225f7dae8f85ef",
-  "slug": "will-the-price-of-ethereum-be-between-1300-1400-on-december-5-2026",
-  "side": "BUY",
-  "out": "Yes",
-  "price": 0.3985,
-  "usd": 19.92,
-  "shares": 49.99,
-  "ts": 1796425153,
-  "held": 238.38,
-  "heldUsd": 71.99,
-  "peak": 238.38,
-  "chip": "First",
-  "split": "",
-  "arrow": "",
-  "fills": [],
-  "id": 75
- },
- {
-  "a": "0x1f0a343513aa6060488fabe96960e6d1e177f7aa",
-  "n": "archaic",
-  "avatar": "https://polymarket-upload.s3.us-east-2.amazonaws.com/d_d_usepic_b134fd85-ac75-4474-b983-d5196b546338_1739983370667.webp",
-  "t": "NATO article 5 before 2027?",
-  "url": "https://polymarket.com/event/nato-article-5-before-2027",
-  "img": "https://polymarket-upload.s3.us-east-2.amazonaws.com/nato-article-5-in-2025-763-PSFaHi5oSOuI.jpg",
-  "cid": "0xe7743a393cd98bb7a7cd011361b74a0fd12bac3412643873f4661fcc431ed165",
-  "slug": "nato-article-5-before-2027",
-  "side": "BUY",
-  "out": "No",
-  "price": 0.9598,
-  "usd": 943.74,
-  "shares": 983.22,
-  "ts": 1796425106,
-  "held": 3279.66,
-  "heldUsd": 3210.78,
-  "peak": 3279.66,
-  "chip": "Against",
-  "split": "1/2",
-  "arrow": "",
-  "fills": [
-   {
-    "ts": 1796425106,
-    "usd": 538.44,
-    "shares": 563.22,
-    "price": 0.956
-   },
-   {
-    "ts": 1796425106,
-    "usd": 405.3,
-    "shares": 420.0,
-    "price": 0.965
-   }
-  ],
-  "id": 76
- },
- {
-  "a": "0x5a218c7ad04135830a45c41aaed7294df7809318",
-  "n": "balthazar",
-  "avatar": "https://polymarket-upload.s3.us-east-2.amazonaws.com/profile-image-1873784-90701920-ed3d-4d2c-bfee-9129b7f735a0.gif",
-  "t": "Will Bitcoin dip to $40,000 by December 31, 2026?",
-  "url": "https://polymarket.com/event/what-price-will-bitcoin-hit-before-2027/will-bitcoin-dip-to-40000-by-december-31-2026-593-522-842-874-931-776-991-167-531-959",
-  "img": "https://polymarket-upload.s3.us-east-2.amazonaws.com/BTC+fullsize.png",
-  "cid": "0x1e5564c1a2a6839cc2780a889437c63786a2c2ec5e95569b710ee659a3e8baa2",
-  "slug": "will-bitcoin-dip-to-40000-by-december-31-2026-593-522-842-874-931-776-991-167-531-959",
-  "side": "BUY",
-  "out": "Yes",
-  "price": 0.4991,
-  "usd": 1394.56,
-  "shares": 2794.27,
-  "ts": 1796425087,
-  "held": 0.0,
-  "heldUsd": 0.0,
-  "peak": 7744.6,
-  "chip": "With",
-  "split": "1/2",
-  "arrow": "",
-  "fills": [
-   {
-    "ts": 1796424803,
-    "usd": 11.09,
-    "shares": 20.87,
-    "price": 0.529
-   },
-   {
-    "ts": 1796424848,
-    "usd": 324.47,
-    "shares": 654.17,
-    "price": 0.496
-   },
-   {
-    "ts": 1796424848,
-    "usd": 500.0,
-    "shares": 1000.0,
-    "price": 0.5
-   },
-   {
-    "ts": 1796424871,
-    "usd": 38.9,
-    "shares": 77.64,
-    "price": 0.501
-   },
-   {
-    "ts": 1796424905,
-    "usd": 499.0,
-    "shares": 1000.0,
-    "price": 0.499
-   },
-   {
-    "ts": 1796425000,
-    "usd": 4.79,
-    "shares": 9.02,
-    "price": 0.529
-   },
-   {
-    "ts": 1796425043,
-    "usd": 15.03,
-    "shares": 30.0,
-    "price": 0.501
-   },
-   {
-    "ts": 1796425087,
-    "usd": 1.28,
-    "shares": 2.57,
-    "price": 0.497
-   }
-  ],
-  "id": 77
- },
- {
-  "a": "0x5a218c7ad04135830a45c41aaed7294df7809318",
-  "n": "balthazar",
-  "avatar": "https://polymarket-upload.s3.us-east-2.amazonaws.com/profile-image-1873784-90701920-ed3d-4d2c-bfee-9129b7f735a0.gif",
-  "t": "Will \"Avengers: Doomsday\" Opening Weekend Box Office be less than 400m?",
-  "url": "https://polymarket.com/event/avengers-doomsday-opening-weekend-box-office-higher-brackets/will-avengers-doomsday-opening-weekend-box-office-be-less-than-400m-higher-brackets",
-  "img": "https://polymarket-upload.s3.us-east-2.amazonaws.com/who-will-die-in-avengers-doomsday-20260701214257877-qMgILmt0iXGN.jpg",
-  "cid": "0x02f498b4d51a865bd33f79cb5bc6ba8528000900000000000000000000000000",
-  "slug": "will-avengers-doomsday-opening-weekend-box-office-be-less-than-400m-higher-brackets",
-  "side": "BUY",
-  "out": "Yes",
-  "price": 0.1755,
-  "usd": 15.87,
-  "shares": 90.43,
-  "ts": 1796425061,
-  "held": 0.0,
-  "heldUsd": 0.0,
-  "peak": 90.43,
-  "chip": "First",
-  "split": "",
-  "arrow": "",
-  "fills": [
-   {
-    "ts": 1796425061,
-    "usd": 3.27,
-    "shares": 20.43,
-    "price": 0.16
-   },
-   {
-    "ts": 1796425061,
-    "usd": 12.6,
-    "shares": 70.0,
-    "price": 0.18
-   }
-  ],
-  "id": 78
- },
- {
-  "a": "0x5a218c7ad04135830a45c41aaed7294df7809318",
-  "n": "balthazar",
-  "avatar": "https://polymarket-upload.s3.us-east-2.amazonaws.com/profile-image-1873784-90701920-ed3d-4d2c-bfee-9129b7f735a0.gif",
-  "t": "Will \"Avengers: Doomsday\" Opening Weekend Box Office be at least 400m?",
-  "url": "https://polymarket.com/event/avengers-doomsday-opening-weekend-box-office/will-avengers-doomsday-opening-weekend-box-office-be-at-least-400m",
-  "img": "https://polymarket-upload.s3.us-east-2.amazonaws.com/who-will-die-in-avengers-doomsday-20260701214257877-qMgILmt0iXGN.jpg",
-  "cid": "0x4ffbbc7b5ec3a043fbd4a52d4f2ad0a30b29b54da387402c79778aca0423e9e1",
-  "slug": "will-avengers-doomsday-opening-weekend-box-office-be-at-least-400m",
-  "side": "BUY",
-  "out": "No",
-  "price": 0.15,
-  "usd": 68.99,
-  "shares": 459.93,
-  "ts": 1796425061,
-  "held": 718.09,
-  "heldUsd": 111.3,
-  "peak": 718.09,
-  "chip": "With",
-  "split": "2/2",
-  "arrow": "",
-  "fills": [],
-  "id": 79
- },
- {
-  "a": "0x5a218c7ad04135830a45c41aaed7294df7809318",
-  "n": "balthazar",
-  "avatar": "https://polymarket-upload.s3.us-east-2.amazonaws.com/profile-image-1873784-90701920-ed3d-4d2c-bfee-9129b7f735a0.gif",
-  "t": "Will \"Avengers: Doomsday\" Opening Weekend Box Office be at least 400m?",
-  "url": "https://polymarket.com/event/avengers-doomsday-opening-weekend-box-office/will-avengers-doomsday-opening-weekend-box-office-be-at-least-400m",
-  "img": "https://polymarket-upload.s3.us-east-2.amazonaws.com/who-will-die-in-avengers-doomsday-20260701214257877-qMgILmt0iXGN.jpg",
-  "cid": "0x4ffbbc7b5ec3a043fbd4a52d4f2ad0a30b29b54da387402c79778aca0423e9e1",
-  "slug": "will-avengers-doomsday-opening-weekend-box-office-be-at-least-400m",
-  "side": "BUY",
-  "out": "Yes",
-  "price": 0.8215,
-  "usd": 16.37,
-  "shares": 19.93,
-  "ts": 1796425061,
-  "held": 0.0,
-  "heldUsd": 0.0,
-  "peak": 19.93,
-  "chip": "Against",
-  "split": "2/2",
-  "arrow": "",
-  "fills": [],
-  "id": 80
- },
- {
-  "a": "0x5a218c7ad04135830a45c41aaed7294df7809318",
-  "n": "balthazar",
-  "avatar": "https://polymarket-upload.s3.us-east-2.amazonaws.com/profile-image-1873784-90701920-ed3d-4d2c-bfee-9129b7f735a0.gif",
-  "t": "Will \"Avengers: Doomsday\" Opening Weekend Box Office be between 360m and 400m?",
-  "url": "https://polymarket.com/event/avengers-doomsday-opening-weekend-box-office/will-avengers-doomsday-opening-weekend-box-office-be-between-360m-and-400m",
-  "img": "https://polymarket-upload.s3.us-east-2.amazonaws.com/who-will-die-in-avengers-doomsday-20260701214257877-qMgILmt0iXGN.jpg",
-  "cid": "0xa35edadd9cdea2c9371557eb8b8e8a1f50227889594992855a072e00ab67cea4",
-  "slug": "will-avengers-doomsday-opening-weekend-box-office-be-between-360m-and-400m",
-  "side": "BUY",
-  "out": "No",
-  "price": 0.866,
-  "usd": 458.2,
-  "shares": 529.09,
-  "ts": 1796425061,
-  "held": 0.0,
-  "heldUsd": 0.0,
-  "peak": 529.09,
-  "chip": "Against",
-  "split": "2/2",
-  "arrow": "",
-  "fills": [
-   {
-    "ts": 1796425061,
-    "usd": 400.01,
-    "shares": 459.93,
-    "price": 0.8686
-   },
-   {
-    "ts": 1796425061,
-    "usd": 58.18,
-    "shares": 69.15,
-    "price": 0.84
-   }
-  ],
-  "id": 81
- },
- {
-  "a": "0x5a218c7ad04135830a45c41aaed7294df7809318",
-  "n": "balthazar",
-  "avatar": "https://polymarket-upload.s3.us-east-2.amazonaws.com/profile-image-1873784-90701920-ed3d-4d2c-bfee-9129b7f735a0.gif",
-  "t": "Will \"Avengers: Doomsday\" Opening Weekend Box Office be between 300m and 340m?",
-  "url": "https://polymarket.com/event/avengers-doomsday-opening-weekend-box-office/will-avengers-doomsday-opening-weekend-box-office-be-between-300m-and-340m",
-  "img": "https://polymarket-upload.s3.us-east-2.amazonaws.com/who-will-die-in-avengers-doomsday-20260701214257877-qMgILmt0iXGN.jpg",
-  "cid": "0xbd8f87f5a0b904443a273cd14e723461649c7f430e537235c1e38b2aff96b9f6",
-  "slug": "will-avengers-doomsday-opening-weekend-box-office-be-between-300m-and-340m",
-  "side": "BUY",
-  "out": "No",
-  "price": 0.9931,
-  "usd": 526.26,
-  "shares": 529.93,
-  "ts": 1796425061,
-  "held": 0.15,
-  "heldUsd": 0.15,
-  "peak": 529.93,
-  "chip": "First",
-  "split": "",
-  "arrow": "\u2191",
-  "fills": [
-   {
-    "ts": 1796425061,
-    "usd": 456.74,
-    "shares": 459.93,
-    "price": 0.993
-   },
-   {
-    "ts": 1796425061,
-    "usd": 69.51,
-    "shares": 70.0,
-    "price": 0.993
-   }
-  ],
-  "id": 82
- },
- {
-  "a": "0xed107a85a4585a381e48c7f7ca4144909e7dd2e5",
-  "n": "elmcap2",
-  "avatar": "https://polymarket-upload.s3.us-east-2.amazonaws.com/profile-image-117964-8791146f-a44b-45e3-8e93-466d533a616f.png",
-  "t": "Will the Fed increase interest rates by 25 bps after the December 2026 meeting?",
-  "url": "https://polymarket.com/event/fed-decision-in-december-20260729232808632/will-the-fed-increase-interest-rates-by-25-bps-after-the-december-2026-meeting-20260729232808636",
-  "img": "https://polymarket-upload.s3.us-east-2.amazonaws.com/fed-decision-in-september-762-c4RyWuxRPo1L.jpg",
-  "cid": "0x8a4196617dcb703e49d9bb36d3847bf6a75fd364dbd19f8d408ac944bf1a03d8",
-  "slug": "will-the-fed-increase-interest-rates-by-25-bps-after-the-december-2026-meeting-20260729232808636",
-  "side": "BUY",
-  "out": "Yes",
-  "price": 0.965,
-  "usd": 54631.44,
-  "shares": 56612.89,
-  "ts": 1796425058,
-  "held": 512041.06,
-  "heldUsd": 493863.61,
-  "peak": 512041.06,
-  "chip": "With",
-  "split": "11/14",
-  "arrow": "\u2191",
-  "fills": [],
-  "id": 83
- },
- {
-  "a": "0x5a218c7ad04135830a45c41aaed7294df7809318",
-  "n": "balthazar",
-  "avatar": "https://polymarket-upload.s3.us-east-2.amazonaws.com/profile-image-1873784-90701920-ed3d-4d2c-bfee-9129b7f735a0.gif",
-  "t": "Will Bitcoin dip to $40,000 in December?",
-  "url": "https://polymarket.com/event/what-price-will-bitcoin-hit-in-december-2026/will-bitcoin-dip-to-40k-in-december-2026",
-  "img": "https://polymarket-upload.s3.us-east-2.amazonaws.com/BTC+fullsize.png",
-  "cid": "0x01b6d7316273dc8d1b6bdd7fa005f2bc7e000000000000000000000000000000",
-  "slug": "will-bitcoin-dip-to-40k-in-december-2026",
-  "side": "BUY",
-  "out": "No",
-  "price": 0.4888,
-  "usd": 1364.62,
-  "shares": 2791.69,
-  "ts": 1796425043,
-  "held": 11366.57,
-  "heldUsd": 4205.63,
-  "peak": 11366.57,
-  "chip": "Against",
-  "split": "1/2",
-  "arrow": "",
-  "fills": [
-   {
-    "ts": 1796424803,
-    "usd": 9.39,
-    "shares": 20.87,
-    "price": 0.45
-   },
-   {
-    "ts": 1796424848,
-    "usd": 320.21,
-    "shares": 654.17,
-    "price": 0.487
-   },
-   {
-    "ts": 1796424848,
-    "usd": 489.47,
-    "shares": 1000.0,
-    "price": 0.487
-   },
-   {
-    "ts": 1796424871,
-    "usd": 38.09,
-    "shares": 77.63,
-    "price": 0.4882
-   },
-   {
-    "ts": 1796424907,
-    "usd": 489.01,
-    "shares": 1000.0,
-    "price": 0.4865
-   },
-   {
-    "ts": 1796425000,
-    "usd": 4.03,
-    "shares": 9.03,
-    "price": 0.446
-   },
-   {
-    "ts": 1796425043,
-    "usd": 14.41,
-    "shares": 30.0,
-    "price": 0.478
-   }
-  ],
-  "id": 84
- },
- {
-  "a": "0x0787a58e205a70320db638113fe8da18c8800ca3",
-  "n": "melonmanm",
-  "avatar": "",
-  "t": "Will the average Ornn H100 rental price in December 2026 be above $2.90?",
-  "url": "https://polymarket.com/event/h100-average-rental-price-in-december-2026/h100-average-rental-price-in-december-2026-above-2pt90",
-  "img": "https://polymarket-upload.s3.us-east-2.amazonaws.com/h100-e59121038c.jpg",
-  "cid": "0xe992414a41f83529a51bab7cc7c176858cb33440775671ad6e522f6c5d9ce9a6",
-  "slug": "h100-average-rental-price-in-december-2026-above-2pt90",
-  "side": "BUY",
-  "out": "No",
-  "price": 0.37,
-  "usd": 30.18,
-  "shares": 81.58,
-  "ts": 1796424859,
-  "held": 81.58,
-  "heldUsd": 30.59,
-  "peak": 4678.38,
-  "chip": "Against",
-  "split": "1/2",
-  "arrow": "\u2193",
-  "fills": [],
-  "id": 85
- },
- {
-  "a": "0x5a218c7ad04135830a45c41aaed7294df7809318",
-  "n": "balthazar",
-  "avatar": "https://polymarket-upload.s3.us-east-2.amazonaws.com/profile-image-1873784-90701920-ed3d-4d2c-bfee-9129b7f735a0.gif",
-  "t": "Will Sanja Fric be the next Prime Minister of Serbia?",
-  "url": "https://polymarket.com/event/next-prime-minister-of-serbia-20260629223938642/will-sanja-fric-be-the-next-prime-minister-of-serbia-20260629223938667",
-  "img": "https://polymarket-upload.s3.us-east-2.amazonaws.com/serbia-pm-sanja-fric-84dc99a91f.jpg",
-  "cid": "0x4262f28fc26e0ed0a6c75095928f510eeed96918e9ab3f1d7bdbe50336dab01e",
-  "slug": "will-sanja-fric-be-the-next-prime-minister-of-serbia-20260629223938667",
-  "side": "BUY",
-  "out": "No",
-  "price": 0.787,
-  "usd": 15.74,
-  "shares": 20.0,
-  "ts": 1796424851,
-  "held": 0.0,
-  "heldUsd": 0.0,
-  "peak": 80.0,
-  "chip": "First",
-  "split": "",
-  "arrow": "",
-  "fills": [],
-  "id": 86
- },
- {
-  "a": "0x5a218c7ad04135830a45c41aaed7294df7809318",
-  "n": "balthazar",
-  "avatar": "https://polymarket-upload.s3.us-east-2.amazonaws.com/profile-image-1873784-90701920-ed3d-4d2c-bfee-9129b7f735a0.gif",
-  "t": "Will the price of Ethereum be above $1,500 on December 5?",
-  "url": "https://polymarket.com/event/ethereum-above-on-december-5-2026/ethereum-above-1500-on-december-5-2026",
-  "img": "https://polymarket-upload.s3.us-east-2.amazonaws.com/ETH+fullsize.jpg",
-  "cid": "0x6e4c5f927f0b75d771cb7249c3703066811015a2b62eb57439686f31176684f8",
-  "slug": "ethereum-above-1500-on-december-5-2026",
-  "side": "BUY",
-  "out": "No",
-  "price": 0.758,
-  "usd": 15.16,
-  "shares": 20.0,
-  "ts": 1796424850,
-  "held": 0.0,
-  "heldUsd": 0.0,
-  "peak": 49.99,
-  "chip": "First",
-  "split": "",
-  "arrow": "\u2191",
-  "fills": [],
-  "id": 87
- },
- {
-  "a": "0x5a218c7ad04135830a45c41aaed7294df7809318",
-  "n": "balthazar",
-  "avatar": "https://polymarket-upload.s3.us-east-2.amazonaws.com/profile-image-1873784-90701920-ed3d-4d2c-bfee-9129b7f735a0.gif",
-  "t": "Will the price of Ethereum be between $1,500 and $1,600 on December 5?",
-  "url": "https://polymarket.com/event/ethereum-price-on-december-5-2026/will-the-price-of-ethereum-be-between-1500-1600-on-december-5-2026",
-  "img": "https://polymarket-upload.s3.us-east-2.amazonaws.com/ETH+fullsize.jpg",
-  "cid": "0xa69fb567811be6d6af3ee99545dad7c88ea253c6472b370d178c48455dbb2f1c",
-  "slug": "will-the-price-of-ethereum-be-between-1500-1600-on-december-5-2026",
-  "side": "BUY",
-  "out": "Yes",
-  "price": 0.1361,
-  "usd": 2.71,
-  "shares": 19.93,
-  "ts": 1796424850,
-  "held": 219.99,
-  "heldUsd": 37.4,
-  "peak": 219.99,
-  "chip": "First",
-  "split": "",
-  "arrow": "",
-  "fills": [],
-  "id": 88
- },
- {
-  "a": "0x9ad091ca2e8f1bd69f27662edcb49dceeaa5bf3d",
-  "n": "PaddyAlpha",
-  "avatar": "https://polymarket-upload.s3.us-east-2.amazonaws.com/profile-image-1240150-021c4d43-6f52-420d-a457-6c631c9d922d.gif",
-  "t": "Will Zcash dip to $400 by December 31, 2026?",
-  "url": "https://polymarket.com/event/what-price-will-zcash-hit-before-2027/will-zcash-dip-to-400-by-december-31-2026-from-august-24",
-  "img": "https://polymarket-upload.s3.us-east-2.amazonaws.com/will-zcash-flip-monero-by-december-31-Kgi4nfki8s9A.png",
-  "cid": "0x529c408856960854ab8217c815333c237cfc9b9eda180a750a4f6bb2306a7605",
-  "slug": "will-zcash-dip-to-400-by-december-31-2026-from-august-24",
-  "side": "BUY",
-  "out": "No",
-  "price": 0.77,
-  "usd": 19.25,
-  "shares": 25.0,
-  "ts": 1796424841,
-  "held": 250.1,
-  "heldUsd": 213.84,
-  "peak": 250.1,
-  "chip": "Exited",
-  "split": "",
-  "arrow": "",
-  "fills": [],
-  "id": 89
- },
- {
-  "a": "0x1ee9a5fc09665909c0cce297c581703bfbb9197f",
-  "n": "vinii",
-  "avatar": "https://polymarket-upload.s3.us-east-2.amazonaws.com/profile-image-3182982-b6b5b95b-0f9e-4483-ac26-fd178a3bcfdf.jpeg",
-  "t": "Will Aster dip to $0.20 by December 31, 2026?",
-  "url": "https://polymarket.com/event/what-price-will-aster-hit-before-2027/will-aster-dip-to-0pt20-by-december-31-2026",
-  "img": "https://polymarket-upload.s3.us-east-2.amazonaws.com/aster-all-time-high-by-december-31-UjGTKBeKXt8x.jpg",
-  "cid": "0x0c6a0ade047576be52f0e64b228e2934cd30188690ce31ee4df22d9c5e519b54",
-  "slug": "will-aster-dip-to-0pt20-by-december-31-2026",
-  "side": "SELL",
-  "out": "No",
-  "price": 0.9,
-  "usd": 27.0,
-  "shares": 30.0,
-  "ts": 1796424839,
-  "held": 0.0,
-  "heldUsd": 0.0,
-  "peak": 30.0,
-  "chip": "Exited",
-  "split": "",
-  "arrow": "\u2193",
-  "fills": [],
-  "id": 90
- },
- {
-  "a": "0xb10047d6a254b2ebb306d7a7d13bf59171ab6461",
-  "n": "Parz1vaI",
-  "avatar": "https://polymarket-upload.s3.us-east-2.amazonaws.com/profile-image-655189-18afdd1d-26b5-439b-aba1-4123bb3739e6.jpeg",
-  "t": "Ilhan Omar federally charged by December 31?",
-  "url": "https://polymarket.com/event/ilhan-omar-federally-charged-byptptpt/ilhan-omar-federally-charged-by-december-31-2026",
-  "img": "https://polymarket-upload.s3.us-east-2.amazonaws.com/ilhan-omar-federally-charged-by-december-31-2026-vYTK9gpZ49uE.jpg",
-  "cid": "0xf5487c7bcb8c9279c176ed5f2d011d5b446961dccb7da2bcfb726da901dd8710",
-  "slug": "ilhan-omar-federally-charged-by-december-31-2026",
-  "side": "SELL",
-  "out": "No",
-  "price": 0.88,
-  "usd": 35.2,
-  "shares": 40.0,
-  "ts": 1796424767,
-  "held": 6426.85,
-  "heldUsd": 5623.49,
-  "peak": 6619.57,
-  "chip": "With",
-  "split": "2/3",
-  "arrow": "",
-  "fills": [],
-  "id": 91
- },
- {
-  "a": "0xed107a85a4585a381e48c7f7ca4144909e7dd2e5",
-  "n": "elmcap2",
-  "avatar": "https://polymarket-upload.s3.us-east-2.amazonaws.com/profile-image-117964-8791146f-a44b-45e3-8e93-466d533a616f.png",
-  "t": "Will there be no change in Fed interest rates after the December 2026 meeting?",
-  "url": "https://polymarket.com/event/fed-decision-in-december-20260729232808632/will-there-be-no-change-in-fed-interest-rates-after-the-december-2026-meeting-20260729232808635",
-  "img": "https://polymarket-upload.s3.us-east-2.amazonaws.com/fed-decision-in-september-762-c4RyWuxRPo1L.jpg",
-  "cid": "0x723822eb2b143cee54c0bd7c1efba322b21f0051984c266df8879c394f1011c0",
-  "slug": "will-there-be-no-change-in-fed-interest-rates-after-the-december-2026-meeting-20260729232808635",
-  "side": "BUY",
-  "out": "No",
-  "price": 0.983,
-  "usd": 289.12,
-  "shares": 294.12,
-  "ts": 1796424761,
-  "held": 1140355.34,
-  "heldUsd": 1120399.13,
-  "peak": 1140355.34,
-  "chip": "Against",
-  "split": "3/6",
-  "arrow": "\u2193",
-  "fills": [
-   {
-    "ts": 1796424667,
-    "usd": 57.82,
-    "shares": 58.82,
-    "price": 0.983
-   },
-   {
-    "ts": 1796424761,
-    "usd": 231.29,
-    "shares": 235.29,
-    "price": 0.983
-   }
-  ],
-  "id": 92
- },
- {
-  "a": "0x5a218c7ad04135830a45c41aaed7294df7809318",
-  "n": "balthazar",
-  "avatar": "https://polymarket-upload.s3.us-east-2.amazonaws.com/profile-image-1873784-90701920-ed3d-4d2c-bfee-9129b7f735a0.gif",
-  "t": "Will the lowest temperature in Amsterdam be 5\u00b0C on December 4?",
-  "url": "https://polymarket.com/event/lowest-temperature-in-amsterdam-on-december-4-2026/lowest-temperature-in-amsterdam-on-december-4-2026-5c",
-  "img": "https://polymarket-upload.s3.us-east-2.amazonaws.com/amsterdam-02ab78335a.jpg",
-  "cid": "0x02ebf85d7a4042617fb01a52960048f8a9000b00000000000000000000000700",
-  "slug": "lowest-temperature-in-amsterdam-on-december-4-2026-5c",
-  "side": "BUY",
-  "out": "No",
-  "price": 0.9703,
-  "usd": 9.79,
-  "shares": 10.09,
-  "ts": 1796424755,
-  "held": 0.0,
-  "heldUsd": 0.0,
-  "peak": 10.09,
-  "chip": "Exited",
-  "split": "",
-  "arrow": "",
-  "fills": [],
-  "id": 93
- },
- {
-  "a": "0x1f0a343513aa6060488fabe96960e6d1e177f7aa",
-  "n": "archaic",
-  "avatar": "https://polymarket-upload.s3.us-east-2.amazonaws.com/d_d_usepic_b134fd85-ac75-4474-b983-d5196b546338_1739983370667.webp",
-  "t": "Will Sergey Lavrov represent Russia at the G20 Summit?",
-  "url": "https://polymarket.com/event/who-will-represent-russia-at-the-g20-summit/russia-g20-representative-lavrov",
-  "img": "https://polymarket-upload.s3.us-east-2.amazonaws.com/g20-miami-sergey-lavrov-69d06add7a.jpg",
-  "cid": "0x02aa91a44d5258c51ec3dc2b527bfa9dea008000000000000000000000000100",
-  "slug": "russia-g20-representative-lavrov",
-  "side": "SELL",
-  "out": "No",
-  "price": 0.03,
-  "usd": 1.35,
-  "shares": 45.0,
-  "ts": 1796424749,
-  "held": 22.63,
-  "heldUsd": 0.6,
-  "peak": 100.0,
-  "chip": "With",
-  "split": "2/3",
-  "arrow": "\u2191",
-  "fills": [],
-  "id": 94
- },
- {
-  "a": "0x5a218c7ad04135830a45c41aaed7294df7809318",
-  "n": "balthazar",
-  "avatar": "https://polymarket-upload.s3.us-east-2.amazonaws.com/profile-image-1873784-90701920-ed3d-4d2c-bfee-9129b7f735a0.gif",
-  "t": "Will the price of Ethereum be between $1,500 and $1,600 on December 6?",
-  "url": "https://polymarket.com/event/ethereum-price-on-december-6-2026/will-the-price-of-ethereum-be-between-1500-1600-on-december-6-2026",
-  "img": "https://polymarket-upload.s3.us-east-2.amazonaws.com/ETH+fullsize.jpg",
-  "cid": "0x276fb11bd083bf5a8a30ccd9d57eaa22d29a9691ef63747ee1f5437f2247067a",
-  "slug": "will-the-price-of-ethereum-be-between-1500-1600-on-december-6-2026",
-  "side": "BUY",
-  "out": "Yes",
-  "price": 0.156,
-  "usd": 5.87,
-  "shares": 37.62,
-  "ts": 1796424691,
-  "held": 127.62,
-  "heldUsd": 18.51,
-  "peak": 127.62,
-  "chip": "First",
-  "split": "",
-  "arrow": "",
-  "fills": [],
-  "id": 95
- },
- {
-  "a": "0x5a218c7ad04135830a45c41aaed7294df7809318",
-  "n": "balthazar",
-  "avatar": "https://polymarket-upload.s3.us-east-2.amazonaws.com/profile-image-1873784-90701920-ed3d-4d2c-bfee-9129b7f735a0.gif",
-  "t": "Will the price of Ethereum be above $1,500 on December 6?",
-  "url": "https://polymarket.com/event/ethereum-above-on-december-6-2026/ethereum-above-1500-on-december-6-2026",
-  "img": "https://polymarket-upload.s3.us-east-2.amazonaws.com/ETH+fullsize.jpg",
-  "cid": "0xdd245aa5fdf37ca5de103efa5b957a4b4219114f1c6f96f8365d1791c3521dd5",
-  "slug": "ethereum-above-1500-on-december-6-2026",
-  "side": "BUY",
-  "out": "No",
-  "price": 0.705,
-  "usd": 26.55,
-  "shares": 37.66,
-  "ts": 1796424691,
-  "held": 127.65,
-  "heldUsd": 101.42,
-  "peak": 127.65,
-  "chip": "First",
-  "split": "",
-  "arrow": "",
-  "fills": [],
-  "id": 96
- },
- {
-  "a": "0x5a218c7ad04135830a45c41aaed7294df7809318",
-  "n": "balthazar",
-  "avatar": "https://polymarket-upload.s3.us-east-2.amazonaws.com/profile-image-1873784-90701920-ed3d-4d2c-bfee-9129b7f735a0.gif",
-  "t": "Will Jensen Huang be named NVIDIA's next CEO and Nvidia's market cap be above $4T at the end of 2026?",
-  "url": "https://polymarket.com/event/jensen-huang-named-nvidia-ceo-and-nvidia-market-cap-above-4t-end-of-2026/jensen-huang-named-nvidia-ceo-and-nvidia-4t-end-of-2026-named-over",
-  "img": "https://polymarket-upload.s3.us-east-2.amazonaws.com/will-jensen-huang-be-richest-person-on-december-31-iU8eWlv0KU_b.jpg",
-  "cid": "0x4f2da716e41bfe8821de1609fa36711345f8d8dae3a2d5703636554c2acf3644",
-  "slug": "jensen-huang-named-nvidia-ceo-and-nvidia-4t-end-of-2026-named-over",
-  "side": "BUY",
-  "out": "No",
-  "price": 0.8627,
-  "usd": 13.25,
-  "shares": 15.36,
-  "ts": 1796424658,
-  "held": 0.0,
-  "heldUsd": 0.0,
-  "peak": 15.36,
-  "chip": "Exited",
-  "split": "",
-  "arrow": "",
-  "fills": [],
-  "id": 97
- },
- {
-  "a": "0x5a218c7ad04135830a45c41aaed7294df7809318",
-  "n": "balthazar",
-  "avatar": "https://polymarket-upload.s3.us-east-2.amazonaws.com/profile-image-1873784-90701920-ed3d-4d2c-bfee-9129b7f735a0.gif",
-  "t": "Will Jensen Huang be named NVIDIA's next CEO and Nvidia's market cap be below $4T at the end of 2026?",
-  "url": "https://polymarket.com/event/jensen-huang-named-nvidia-ceo-and-nvidia-market-cap-above-4t-end-of-2026/jensen-huang-named-nvidia-ceo-and-nvidia-4t-end-of-2026-named-under",
-  "img": "https://polymarket-upload.s3.us-east-2.amazonaws.com/will-jensen-huang-be-richest-person-on-december-31-iU8eWlv0KU_b.jpg",
-  "cid": "0xd2e5e252e3a5c17a15e6cd6ab2bbfc96842d84b64bf05008bafd86923ceb77a3",
-  "slug": "jensen-huang-named-nvidia-ceo-and-nvidia-4t-end-of-2026-named-under",
-  "side": "BUY",
-  "out": "No",
-  "price": 0.141,
-  "usd": 2.17,
-  "shares": 15.37,
-  "ts": 1796424656,
-  "held": 0.0,
-  "heldUsd": 0.0,
-  "peak": 15.37,
-  "chip": "Exited",
-  "split": "",
-  "arrow": "",
-  "fills": [],
-  "id": 98
- },
- {
-  "a": "0x5a218c7ad04135830a45c41aaed7294df7809318",
-  "n": "balthazar",
-  "avatar": "https://polymarket-upload.s3.us-east-2.amazonaws.com/profile-image-1873784-90701920-ed3d-4d2c-bfee-9129b7f735a0.gif",
-  "t": "Will the price of Solana be between $60 and $70 on December 5?",
-  "url": "https://polymarket.com/event/solana-price-on-december-5-2026/will-the-price-of-solana-be-between-60-70-on-december-5-2026",
-  "img": "https://polymarket-upload.s3.us-east-2.amazonaws.com/SOL-logo.png",
-  "cid": "0x8af7ab52813b22090cdb7d3e53373067c9b7e9d39dcf9033104736ef4f061173",
-  "slug": "will-the-price-of-solana-be-between-60-70-on-december-5-2026",
-  "side": "BUY",
-  "out": "Yes",
-  "price": 0.1,
-  "usd": 1.08,
-  "shares": 10.84,
-  "ts": 1796424571,
-  "held": 10.84,
-  "heldUsd": 2.71,
-  "peak": 10.84,
-  "chip": "First",
-  "split": "",
-  "arrow": "\u2191",
-  "fills": [],
-  "id": 99
- },
- {
-  "a": "0x5a218c7ad04135830a45c41aaed7294df7809318",
-  "n": "balthazar",
-  "avatar": "https://polymarket-upload.s3.us-east-2.amazonaws.com/profile-image-1873784-90701920-ed3d-4d2c-bfee-9129b7f735a0.gif",
-  "t": "Will the price of Solana be between $50 and $60 on December 5?",
-  "url": "https://polymarket.com/event/solana-price-on-december-5-2026/will-the-price-of-solana-be-between-50-60-on-december-5-2026",
-  "img": "https://polymarket-upload.s3.us-east-2.amazonaws.com/SOL-logo.png",
-  "cid": "0x9502da2da5637cbc98f8051f15aafd92ca59a9134c0b86e29868c20beb6224d8",
-  "slug": "will-the-price-of-solana-be-between-50-60-on-december-5-2026",
-  "side": "BUY",
-  "out": "Yes",
-  "price": 0.7718,
-  "usd": 5.73,
-  "shares": 7.43,
-  "ts": 1796424571,
-  "held": 32.43,
-  "heldUsd": 22.1,
-  "peak": 32.43,
-  "chip": "First",
-  "split": "",
-  "arrow": "",
-  "fills": [],
-  "id": 100
- },
- {
-  "a": "0x7c3db723f1d4d8cb9c550095203b686cb11e5c6b",
-  "n": "Car",
-  "avatar": "https://polymarket-upload.s3.us-east-2.amazonaws.com/profile-image-501613-aa434e55-7732-41b1-9650-83a9d1d716ef.png",
-  "t": "Bitcoin Up or Down - December 4, 5:45PM-6:00PM ET",
-  "url": "https://polymarket.com/event/btc-updown-15m-1796424300",
-  "img": "https://polymarket-upload.s3.us-east-2.amazonaws.com/BTC+fullsize.png",
-  "cid": "0x01fa2d1295383269e416da907bfdd7f0ea000000000000000000000000000000",
-  "slug": "btc-updown-15m-1796424300",
-  "side": "BUY",
-  "out": "Up",
-  "price": 0.0404,
-  "usd": 312.07,
-  "shares": 7718.94,
-  "ts": 1796424569,
-  "held": 0.0,
-  "heldUsd": 0.0,
-  "peak": 7718.94,
-  "chip": "Exited",
-  "split": "",
-  "arrow": "",
-  "fills": [
-   {
-    "ts": 1796424509,
-    "usd": 3.0,
-    "shares": 60.0,
-    "price": 0.05
-   },
-   {
-    "ts": 1796424509,
-    "usd": 28.81,
-    "shares": 607.0,
-    "price": 0.0453
-   },
-   {
-    "ts": 1796424509,
-    "usd": 1.5,
-    "shares": 30.0,
-    "price": 0.05
-   },
-   {
-    "ts": 1796424509,
-    "usd": 1.5,
-    "shares": 30.0,
-    "price": 0.05
-   },
-   {
-    "ts": 1796424509,
-    "usd": 1.1,
-    "shares": 22.0,
-    "price": 0.05
-   },
-   {
-    "ts": 1796424509,
-    "usd": 3.0,
-    "shares": 60.0,
-    "price": 0.05
-   },
-   {
-    "ts": 1796424509,
-    "usd": 2.25,
-    "shares": 45.0,
-    "price": 0.05
-   },
-   {
-    "ts": 1796424511,
-    "usd": 11.05,
-    "shares": 220.94,
-    "price": 0.05
-   },
-   {
-    "ts": 1796424536,
-    "usd": 4.0,
-    "shares": 100.0,
-    "price": 0.04
-   },
-   {
-    "ts": 1796424536,
-    "usd": 3.73,
-    "shares": 89.0,
-    "price": 0.04
-   },
-   {
-    "ts": 1796424536,
-    "usd": 4.0,
-    "shares": 100.0,
-    "price": 0.04
-   },
-   {
-    "ts": 1796424541,
-    "usd": 12.2,
-    "shares": 305.0,
-    "price": 0.04
-   },
-   {
-    "ts": 1796424541,
-    "usd": 2.4,
-    "shares": 60.0,
-    "price": 0.04
-   },
-   {
-    "ts": 1796424541,
-    "usd": 2.4,
-    "shares": 60.0,
-    "price": 0.04
-   },
-   {
-    "ts": 1796424542,
-    "usd": 2.4,
-    "shares": 60.0,
-    "price": 0.04
-   },
-   {
-    "ts": 1796424542,
-    "usd": 10.2,
-    "shares": 255.0,
-    "price": 0.04
-   },
-   {
-    "ts": 1796424542,
-    "usd": 2.4,
-    "shares": 60.0,
-    "price": 0.04
-   },
-   {
-    "ts": 1796424553,
-    "usd": 1.8,
-    "shares": 60.0,
-    "price": 0.03
-   },
-   {
-    "ts": 1796424553,
-    "usd": 1.22,
-    "shares": 40.55,
-    "price": 0.03
-   },
-   {
-    "ts": 1796424553,
-    "usd": 7.0,
-    "shares": 233.45,
-    "price": 0.03
-   },
-   {
-    "ts": 1796424553,
-    "usd": 23.31,
-    "shares": 777.0,
-    "price": 0.03
-   },
-   {
-    "ts": 1796424559,
-    "usd": 20.7,
-    "shares": 690.0,
-    "price": 0.03
-   },
-   {
-    "ts": 1796424559,
-    "usd": 1.8,
-    "shares": 60.0,
-    "price": 0.03
-   },
-   {
-    "ts": 1796424559,
-    "usd": 30.0,
-    "shares": 1000.0,
-    "price": 0.03
-   },
-   {
-    "ts": 1796424559,
-    "usd": 14.85,
-    "shares": 472.0,
-    "price": 0.03
-   },
-   {
-    "ts": 1796424569,
-    "usd": 115.46,
-    "shares": 2222.0,
-    "price": 0.0496
-   }
-  ],
-  "id": 101
- },
- {
-  "a": "0x9ad091ca2e8f1bd69f27662edcb49dceeaa5bf3d",
-  "n": "PaddyAlpha",
-  "avatar": "https://polymarket-upload.s3.us-east-2.amazonaws.com/profile-image-1240150-021c4d43-6f52-420d-a457-6c631c9d922d.gif",
-  "t": "Will Zcash dip to $500 by December 31, 2026?",
-  "url": "https://polymarket.com/event/what-price-will-zcash-hit-before-2027/will-zcash-dip-to-500-by-december-31-2026-from-august-24",
-  "img": "https://polymarket-upload.s3.us-east-2.amazonaws.com/will-zcash-flip-monero-by-december-31-Kgi4nfki8s9A.png",
-  "cid": "0x3d8ad3bb1324e4189c1b34d5a36ab59f6600cbfcf6fdddc0572f121ed1549f2a",
-  "slug": "will-zcash-dip-to-500-by-december-31-2026-from-august-24",
-  "side": "SELL",
-  "out": "Yes",
-  "price": 0.22,
-  "usd": 12.32,
-  "shares": 56.01,
-  "ts": 1796424530,
-  "held": 595.78,
-  "heldUsd": 116.18,
-  "peak": 651.79,
-  "chip": "Exited",
-  "split": "",
-  "arrow": "",
-  "fills": [],
-  "id": 102
- },
- {
-  "a": "0x1ee9a5fc09665909c0cce297c581703bfbb9197f",
-  "n": "vinii",
-  "avatar": "https://polymarket-upload.s3.us-east-2.amazonaws.com/profile-image-3182982-b6b5b95b-0f9e-4483-ac26-fd178a3bcfdf.jpeg",
-  "t": "Another Elon baby by December 31?",
-  "url": "https://polymarket.com/event/another-elon-baby-by-december-31-20260630143148786",
-  "img": "https://polymarket-upload.s3.us-east-2.amazonaws.com/another-elon-baby-by-june-30-TMVL3yPsZzjl.jpg",
-  "cid": "0x5a1632158f6c7d80cdf87a6f1f349c4802e5f5d4433b5a0ab90ba86e6c5b32a7",
-  "slug": "another-elon-baby-by-december-31-20260630143148786",
-  "side": "BUY",
-  "out": "No",
-  "price": 0.9413,
-  "usd": 255.19,
-  "shares": 271.1,
-  "ts": 1796424529,
-  "held": 310.55,
-  "heldUsd": 279.81,
-  "peak": 310.55,
-  "chip": "First",
-  "split": "",
-  "arrow": "",
-  "fills": [
-   {
-    "ts": 1796424523,
-    "usd": 4.74,
-    "shares": 5.0,
-    "price": 0.948
-   },
-   {
-    "ts": 1796424529,
-    "usd": 250.45,
-    "shares": 266.1,
-    "price": 0.9406
-   }
-  ],
-  "id": 103
- },
- {
-  "a": "0x5a218c7ad04135830a45c41aaed7294df7809318",
-  "n": "balthazar",
-  "avatar": "https://polymarket-upload.s3.us-east-2.amazonaws.com/profile-image-1873784-90701920-ed3d-4d2c-bfee-9129b7f735a0.gif",
-  "t": "Will the price of Ethereum be above $1,500 on December 6?",
-  "url": "https://polymarket.com/event/ethereum-above-on-december-6-2026/ethereum-above-1500-on-december-6-2026",
-  "img": "https://polymarket-upload.s3.us-east-2.amazonaws.com/ETH+fullsize.jpg",
-  "cid": "0xdd245aa5fdf37ca5de103efa5b957a4b4219114f1c6f96f8365d1791c3521dd5",
-  "slug": "ethereum-above-1500-on-december-6-2026",
-  "side": "BUY",
-  "out": "No",
-  "price": 0.8334,
-  "usd": 24.99,
-  "shares": 29.99,
-  "ts": 1796424509,
-  "held": 127.65,
-  "heldUsd": 101.42,
-  "peak": 127.65,
-  "chip": "First",
-  "split": "",
-  "arrow": "",
-  "fills": [],
-  "id": 104
- },
- {
-  "a": "0xed107a85a4585a381e48c7f7ca4144909e7dd2e5",
-  "n": "elmcap2",
-  "avatar": "https://polymarket-upload.s3.us-east-2.amazonaws.com/profile-image-117964-8791146f-a44b-45e3-8e93-466d533a616f.png",
-  "t": "Will there be no change in Fed interest rates after the December 2026 meeting?",
-  "url": "https://polymarket.com/event/fed-decision-in-december-20260729232808632/will-there-be-no-change-in-fed-interest-rates-after-the-december-2026-meeting-20260729232808635",
-  "img": "https://polymarket-upload.s3.us-east-2.amazonaws.com/fed-decision-in-september-762-c4RyWuxRPo1L.jpg",
-  "cid": "0x723822eb2b143cee54c0bd7c1efba322b21f0051984c266df8879c394f1011c0",
-  "slug": "will-there-be-no-change-in-fed-interest-rates-after-the-december-2026-meeting-20260729232808635",
-  "side": "BUY",
-  "out": "No",
-  "price": 0.983,
-  "usd": 343.47,
-  "shares": 349.41,
-  "ts": 1796424487,
-  "held": 1140355.34,
-  "heldUsd": 1120399.13,
-  "peak": 1140355.34,
-  "chip": "Against",
-  "split": "3/6",
-  "arrow": "\u2193",
-  "fills": [],
-  "id": 105
- },
- {
-  "a": "0x5a218c7ad04135830a45c41aaed7294df7809318",
-  "n": "balthazar",
-  "avatar": "https://polymarket-upload.s3.us-east-2.amazonaws.com/profile-image-1873784-90701920-ed3d-4d2c-bfee-9129b7f735a0.gif",
-  "t": "Will Bitcoin dip to $45,000 in December?",
-  "url": "https://polymarket.com/event/what-price-will-bitcoin-hit-in-december-2026/will-bitcoin-dip-to-45k-in-december-2026",
-  "img": "https://polymarket-upload.s3.us-east-2.amazonaws.com/BTC+fullsize.png",
-  "cid": "0x013248cc25c522602df75d8c2fc5ccba3b000000000000000000000000000000",
-  "slug": "will-bitcoin-dip-to-45k-in-december-2026",
-  "side": "BUY",
-  "out": "No",
-  "price": 0.1662,
-  "usd": 1896.73,
-  "shares": 11410.71,
-  "ts": 1796424485,
-  "held": 0.0,
-  "heldUsd": 0.0,
-  "peak": 16357.36,
-  "chip": "Exited",
-  "split": "",
-  "arrow": "",
-  "fills": [
-   {
-    "ts": 1796424338,
-    "usd": 25.2,
-    "shares": 120.0,
-    "price": 0.21
-   },
-   {
-    "ts": 1796424346,
-    "usd": 9.6,
-    "shares": 48.0,
-    "price": 0.2
-   },
-   {
-    "ts": 1796424358,
-    "usd": 178.0,
-    "shares": 890.0,
-    "price": 0.2
-   },
-   {
-    "ts": 1796424361,
-    "usd": 178.0,
-    "shares": 890.0,
-    "price": 0.2
-   },
-   {
-    "ts": 1796424388,
-    "usd": 172.8,
-    "shares": 960.0,
-    "price": 0.18
-   },
-   {
-    "ts": 1796424401,
-    "usd": 170.0,
-    "shares": 1000.0,
-    "price": 0.17
-   },
-   {
-    "ts": 1796424401,
-    "usd": 172.8,
-    "shares": 960.0,
-    "price": 0.18
-   },
-   {
-    "ts": 1796424412,
-    "usd": 172.8,
-    "shares": 960.0,
-    "price": 0.18
-   },
-   {
-    "ts": 1796424419,
-    "usd": 15.4,
-    "shares": 90.6,
-    "price": 0.17
-   },
-   {
-    "ts": 1796424419,
-    "usd": 158.4,
-    "shares": 880.0,
-    "price": 0.18
-   },
-   {
-    "ts": 1796424419,
-    "usd": 14.4,
-    "shares": 80.0,
-    "price": 0.18
-   },
-   {
-    "ts": 1796424421,
-    "usd": 154.6,
-    "shares": 909.39,
-    "price": 0.17
-   },
-   {
-    "ts": 1796424433,
-    "usd": 140.0,
-    "shares": 1000.0,
-    "price": 0.14
-   },
-   {
-    "ts": 1796424440,
-    "usd": 56.98,
-    "shares": 407.0,
-    "price": 0.14
-   },
-   {
-    "ts": 1796424443,
-    "usd": 38.64,
-    "shares": 276.0,
-    "price": 0.14
-   },
-   {
-    "ts": 1796424446,
-    "usd": 15.82,
-    "shares": 113.0,
-    "price": 0.14
-   },
-   {
-    "ts": 1796424452,
-    "usd": 10.08,
-    "shares": 72.0,
-    "price": 0.14
-   },
-   {
-    "ts": 1796424454,
-    "usd": 13.18,
-    "shares": 94.14,
-    "price": 0.14
-   },
-   {
-    "ts": 1796424455,
-    "usd": 5.3,
-    "shares": 37.86,
-    "price": 0.14
-   },
-   {
-    "ts": 1796424457,
-    "usd": 9.82,
-    "shares": 81.82,
-    "price": 0.12
-   },
-   {
-    "ts": 1796424460,
-    "usd": 33.01,
-    "shares": 275.09,
-    "price": 0.12
-   },
-   {
-    "ts": 1796424466,
-    "usd": 25.28,
-    "shares": 210.68,
-    "price": 0.12
-   },
-   {
-    "ts": 1796424466,
-    "usd": 6.62,
-    "shares": 55.13,
-    "price": 0.12
-   },
-   {
-    "ts": 1796424485,
-    "usd": 106.32,
-    "shares": 886.0,
-    "price": 0.12
-   },
-   {
-    "ts": 1796424485,
-    "usd": 13.68,
-    "shares": 114.0,
-    "price": 0.12
-   }
-  ],
-  "id": 106
- },
- {
-  "a": "0x5a218c7ad04135830a45c41aaed7294df7809318",
-  "n": "balthazar",
-  "avatar": "https://polymarket-upload.s3.us-east-2.amazonaws.com/profile-image-1873784-90701920-ed3d-4d2c-bfee-9129b7f735a0.gif",
-  "t": "Will Bitcoin dip to $45,000 by December 31, 2026?",
-  "url": "https://polymarket.com/event/what-price-will-bitcoin-hit-before-2027/will-bitcoin-dip-to-45000-by-december-31-2026-674-923-755-971-998-525-926-245-316-517-544-589-965-923-986-841-815-224-586-231-289-533-573",
-  "img": "https://polymarket-upload.s3.us-east-2.amazonaws.com/BTC+fullsize.png",
-  "cid": "0x024b68f77bfc019341ee3db8f57c103334e4b9430bba4746d8c94aafd8b36fee",
-  "slug": "will-bitcoin-dip-to-45000-by-december-31-2026-674-923-755-971-998-525-926-245-316-517-544-589-965-923-986-841-815-224-586-231-289-533-573",
-  "side": "BUY",
-  "out": "Yes",
-  "price": 0.7975,
-  "usd": 9100.21,
-  "shares": 11410.67,
-  "ts": 1796424485,
-  "held": 46960.34,
-  "heldUsd": 46936.86,
-  "peak": 46960.34,
-  "chip": "First",
-  "split": "",
-  "arrow": "",
-  "fills": [
-   {
-    "ts": 1796424337,
-    "usd": 91.42,
-    "shares": 120.0,
-    "price": 0.76
-   },
-   {
-    "ts": 1796424346,
-    "usd": 37.05,
-    "shares": 48.0,
-    "price": 0.77
-   },
-   {
-    "ts": 1796424358,
-    "usd": 686.88,
-    "shares": 890.0,
-    "price": 0.77
-   },
-   {
-    "ts": 1796424361,
-    "usd": 703.4,
-    "shares": 889.99,
-    "price": 0.7887
-   },
-   {
-    "ts": 1796424389,
-    "usd": 765.72,
-    "shares": 960.0,
-    "price": 0.796
-   },
-   {
-    "ts": 1796424401,
-    "usd": 769.54,
-    "shares": 960.0,
-    "price": 0.8
-   },
-   {
-    "ts": 1796424403,
-    "usd": 801.6,
-    "shares": 1000.0,
-    "price": 0.8
-   },
-   {
-    "ts": 1796424412,
-    "usd": 769.54,
-    "shares": 960.0,
-    "price": 0.8
-   },
-   {
-    "ts": 1796424419,
-    "usd": 705.41,
-    "shares": 880.0,
-    "price": 0.8
-   },
-   {
-    "ts": 1796424419,
-    "usd": 72.62,
-    "shares": 90.6,
-    "price": 0.8
-   },
-   {
-    "ts": 1796424419,
-    "usd": 64.13,
-    "shares": 80.0,
-    "price": 0.8
-   },
-   {
-    "ts": 1796424421,
-    "usd": 728.97,
-    "shares": 909.39,
-    "price": 0.8
-   },
-   {
-    "ts": 1796424433,
-    "usd": 801.6,
-    "shares": 1000.0,
-    "price": 0.8
-   },
-   {
-    "ts": 1796424440,
-    "usd": 326.25,
-    "shares": 407.0,
-    "price": 0.8
-   },
-   {
-    "ts": 1796424443,
-    "usd": 221.24,
-    "shares": 276.0,
-    "price": 0.8
-   },
-   {
-    "ts": 1796424446,
-    "usd": 90.58,
-    "shares": 113.0,
-    "price": 0.8
-   },
-   {
-    "ts": 1796424452,
-    "usd": 57.72,
-    "shares": 72.0,
-    "price": 0.8
-   },
-   {
-    "ts": 1796424454,
-    "usd": 75.46,
-    "shares": 94.14,
-    "price": 0.8
-   },
-   {
-    "ts": 1796424455,
-    "usd": 30.34,
-    "shares": 37.85,
-    "price": 0.8
-   },
-   {
-    "ts": 1796424457,
-    "usd": 65.58,
-    "shares": 81.81,
-    "price": 0.8
-   },
-   {
-    "ts": 1796424460,
-    "usd": 220.51,
-    "shares": 275.09,
-    "price": 0.8
-   },
-   {
-    "ts": 1796424466,
-    "usd": 168.88,
-    "shares": 210.68,
-    "price": 0.8
-   },
-   {
-    "ts": 1796424466,
-    "usd": 44.19,
-    "shares": 55.12,
-    "price": 0.8
-   },
-   {
-    "ts": 1796424485,
-    "usd": 710.22,
-    "shares": 886.0,
-    "price": 0.8
-   },
-   {
-    "ts": 1796424485,
-    "usd": 91.38,
-    "shares": 114.0,
-    "price": 0.8
-   }
-  ],
-  "id": 107
- },
- {
-  "a": "0x5a218c7ad04135830a45c41aaed7294df7809318",
-  "n": "balthazar",
-  "avatar": "https://polymarket-upload.s3.us-east-2.amazonaws.com/profile-image-1873784-90701920-ed3d-4d2c-bfee-9129b7f735a0.gif",
-  "t": "Will the price of Bitcoin be above $50,000 on December 5?",
-  "url": "https://polymarket.com/event/bitcoin-above-on-december-5-2026/bitcoin-above-50k-on-december-5-2026",
-  "img": "https://polymarket-upload.s3.us-east-2.amazonaws.com/BTC+fullsize.png",
-  "cid": "0x65d9aebd2ead1efd9c9cdbed220e66da909ad4d7e8d113d78ffb09a5b9115d47",
-  "slug": "bitcoin-above-50k-on-december-5-2026",
-  "side": "BUY",
-  "out": "Yes",
-  "price": 0.0931,
-  "usd": 23.27,
-  "shares": 250.0,
-  "ts": 1796424472,
-  "held": 0.0,
-  "heldUsd": 0.0,
-  "peak": 250.0,
-  "chip": "First",
-  "split": "",
-  "arrow": "",
-  "fills": [
-   {
-    "ts": 1796424421,
-    "usd": 16.16,
-    "shares": 160.0,
-    "price": 0.101
-   },
-   {
-    "ts": 1796424472,
-    "usd": 7.11,
-    "shares": 90.0,
-    "price": 0.079
-   }
-  ],
-  "id": 108
- },
- {
-  "a": "0x5a218c7ad04135830a45c41aaed7294df7809318",
-  "n": "balthazar",
-  "avatar": "https://polymarket-upload.s3.us-east-2.amazonaws.com/profile-image-1873784-90701920-ed3d-4d2c-bfee-9129b7f735a0.gif",
-  "t": "Will the price of Bitcoin be less than $50,000 on December 5?",
-  "url": "https://polymarket.com/event/bitcoin-price-on-december-5-2026/will-the-price-of-bitcoin-be-less-than-50000-on-december-5-2026",
-  "img": "https://polymarket-upload.s3.us-east-2.amazonaws.com/BTC+fullsize.png",
-  "cid": "0xf409c962e72adefd1fd8e73500bfb83744e4a229f2fa7a5b5dcc110025a128b2",
-  "slug": "will-the-price-of-bitcoin-be-less-than-50000-on-december-5-2026",
-  "side": "BUY",
-  "out": "Yes",
-  "price": 0.8993,
-  "usd": 125.8,
-  "shares": 139.89,
-  "ts": 1796424472,
-  "held": 139.89,
-  "heldUsd": 120.02,
-  "peak": 139.89,
-  "chip": "Exited",
-  "split": "",
-  "arrow": "\u2193",
-  "fills": [
-   {
-    "ts": 1796424421,
-    "usd": 44.72,
-    "shares": 49.89,
-    "price": 0.8954
-   },
-   {
-    "ts": 1796424472,
-    "usd": 81.08,
-    "shares": 90.0,
-    "price": 0.9
-   }
-  ],
-  "id": 109
- },
- {
-  "a": "0x5a218c7ad04135830a45c41aaed7294df7809318",
-  "n": "balthazar",
-  "avatar": "https://polymarket-upload.s3.us-east-2.amazonaws.com/profile-image-1873784-90701920-ed3d-4d2c-bfee-9129b7f735a0.gif",
-  "t": "Will the price of Ethereum be above $1,700 on December 5?",
-  "url": "https://polymarket.com/event/ethereum-above-on-december-5-2026/ethereum-above-1700-on-december-5-2026",
-  "img": "https://polymarket-upload.s3.us-east-2.amazonaws.com/ETH+fullsize.jpg",
-  "cid": "0x1b4f7c4d2f4b929ebdec0c6d07617bd3231572517607de12bca77d94484fc8e2",
-  "slug": "ethereum-above-1700-on-december-5-2026",
-  "side": "BUY",
-  "out": "No",
-  "price": 0.995,
-  "usd": 93.76,
-  "shares": 94.23,
-  "ts": 1796424455,
-  "held": 64.38,
-  "heldUsd": 63.7,
-  "peak": 114.38,
-  "chip": "First",
-  "split": "",
-  "arrow": "\u2191",
-  "fills": [
-   {
-    "ts": 1796424449,
-    "usd": 5.28,
-    "shares": 5.31,
-    "price": 0.995
-   },
-   {
-    "ts": 1796424449,
-    "usd": 11.74,
-    "shares": 11.8,
-    "price": 0.995
-   },
-   {
-    "ts": 1796424455,
-    "usd": 76.74,
-    "shares": 77.13,
-    "price": 0.995
-   }
-  ],
-  "id": 110
- },
- {
-  "a": "0x5a218c7ad04135830a45c41aaed7294df7809318",
-  "n": "balthazar",
-  "avatar": "https://polymarket-upload.s3.us-east-2.amazonaws.com/profile-image-1873784-90701920-ed3d-4d2c-bfee-9129b7f735a0.gif",
-  "t": "Will the price of Ethereum be above $1,600 on December 5?",
-  "url": "https://polymarket.com/event/ethereum-above-on-december-5-2026/ethereum-above-1600-on-december-5-2026",
-  "img": "https://polymarket-upload.s3.us-east-2.amazonaws.com/ETH+fullsize.jpg",
-  "cid": "0x446670e2124d1d965718acf24f28ec972ce210ec9ee420a1801afd6cef866511",
-  "slug": "ethereum-above-1600-on-december-5-2026",
-  "side": "BUY",
-  "out": "Yes",
-  "price": 0.02,
-  "usd": 1.0,
-  "shares": 50.0,
-  "ts": 1796424455,
-  "held": 301.46,
-  "heldUsd": 7.84,
-  "peak": 301.46,
-  "chip": "First",
-  "split": "",
-  "arrow": "",
-  "fills": [],
-  "id": 111
- },
- {
-  "a": "0x5a218c7ad04135830a45c41aaed7294df7809318",
-  "n": "balthazar",
-  "avatar": "https://polymarket-upload.s3.us-east-2.amazonaws.com/profile-image-1873784-90701920-ed3d-4d2c-bfee-9129b7f735a0.gif",
-  "t": "Will the price of Ethereum be between $1,600 and $1,700 on December 5?",
-  "url": "https://polymarket.com/event/ethereum-price-on-december-5-2026/will-the-price-of-ethereum-be-between-1600-1700-on-december-5-2026",
-  "img": "https://polymarket-upload.s3.us-east-2.amazonaws.com/ETH+fullsize.jpg",
-  "cid": "0xe88e44766c6ddffa5c969f9ea4409d66dedbcabbec2e33ce531d17ca316a39f3",
-  "slug": "will-the-price-of-ethereum-be-between-1600-1700-on-december-5-2026",
-  "side": "BUY",
-  "out": "No",
-  "price": 0.9802,
-  "usd": 92.36,
-  "shares": 94.22,
-  "ts": 1796424455,
-  "held": 80.92,
-  "heldUsd": 78.82,
-  "peak": 128.55,
-  "chip": "First",
-  "split": "",
-  "arrow": "\u2191",
-  "fills": [
-   {
-    "ts": 1796424448,
-    "usd": 5.2,
-    "shares": 5.31,
-    "price": 0.98
-   },
-   {
-    "ts": 1796424449,
-    "usd": 11.56,
-    "shares": 11.8,
-    "price": 0.98
-   },
-   {
-    "ts": 1796424455,
-    "usd": 75.6,
-    "shares": 77.12,
-    "price": 0.98
-   }
-  ],
-  "id": 112
- },
- {
-  "a": "0x5a218c7ad04135830a45c41aaed7294df7809318",
-  "n": "balthazar",
-  "avatar": "https://polymarket-upload.s3.us-east-2.amazonaws.com/profile-image-1873784-90701920-ed3d-4d2c-bfee-9129b7f735a0.gif",
-  "t": "Will the price of Solana be between $40 and $50 on December 6?",
-  "url": "https://polymarket.com/event/solana-price-on-december-6-2026/will-the-price-of-solana-be-between-40-50-on-december-6-2026",
-  "img": "https://polymarket-upload.s3.us-east-2.amazonaws.com/SOL-logo.png",
-  "cid": "0x7338048f6267be470124f4f39e6b9994baf8b4c05fda35fce3762aa164ac372b",
-  "slug": "will-the-price-of-solana-be-between-40-50-on-december-6-2026",
-  "side": "BUY",
-  "out": "No",
-  "price": 0.944,
-  "usd": 28.21,
-  "shares": 29.88,
-  "ts": 1796424454,
-  "held": 29.88,
-  "heldUsd": 22.21,
-  "peak": 29.88,
-  "chip": "First",
-  "split": "",
-  "arrow": "\u2191",
-  "fills": [],
-  "id": 113
- },
- {
-  "a": "0x5a218c7ad04135830a45c41aaed7294df7809318",
-  "n": "balthazar",
-  "avatar": "https://polymarket-upload.s3.us-east-2.amazonaws.com/profile-image-1873784-90701920-ed3d-4d2c-bfee-9129b7f735a0.gif",
-  "t": "Will the price of XRP be between $0.50 and $0.60 on December 6?",
-  "url": "https://polymarket.com/event/xrp-price-on-december-6-2026/will-the-price-of-xrp-be-between-0pt50-0pt60-on-december-6-2026",
-  "img": "https://polymarket-upload.s3.us-east-2.amazonaws.com/XRP-logo.png",
-  "cid": "0x0db7c5fc97919aab2fbc342172ca2ad7f6f5aa2c0b472354bceb72039c9fe971",
-  "slug": "will-the-price-of-xrp-be-between-0pt50-0pt60-on-december-6-2026",
-  "side": "BUY",
-  "out": "No",
-  "price": 0.981,
-  "usd": 39.24,
-  "shares": 40.0,
-  "ts": 1796424442,
-  "held": 40.0,
-  "heldUsd": 39.38,
-  "peak": 40.0,
-  "chip": "First",
-  "split": "",
-  "arrow": "\u2191",
-  "fills": [],
-  "id": 114
- },
- {
-  "a": "0x5a218c7ad04135830a45c41aaed7294df7809318",
-  "n": "balthazar",
-  "avatar": "https://polymarket-upload.s3.us-east-2.amazonaws.com/profile-image-1873784-90701920-ed3d-4d2c-bfee-9129b7f735a0.gif",
-  "t": "Will the price of Ethereum be between $1,200 and $1,300 on December 5?",
-  "url": "https://polymarket.com/event/ethereum-price-on-december-5-2026/will-the-price-of-ethereum-be-between-1200-1300-on-december-5-2026",
-  "img": "https://polymarket-upload.s3.us-east-2.amazonaws.com/ETH+fullsize.jpg",
-  "cid": "0x3b3de6e565f64a2514077c5799456e47e1a52e99d15936476c084246eac1bfd0",
-  "slug": "will-the-price-of-ethereum-be-between-1200-1300-on-december-5-2026",
-  "side": "BUY",
-  "out": "Yes",
-  "price": 0.0666,
-  "usd": 1.33,
-  "shares": 20.0,
-  "ts": 1796424437,
-  "held": 144.68,
-  "heldUsd": 15.99,
-  "peak": 144.68,
-  "chip": "First",
-  "split": "",
-  "arrow": "",
-  "fills": [],
-  "id": 115
- },
- {
-  "a": "0x5a218c7ad04135830a45c41aaed7294df7809318",
-  "n": "balthazar",
-  "avatar": "https://polymarket-upload.s3.us-east-2.amazonaws.com/profile-image-1873784-90701920-ed3d-4d2c-bfee-9129b7f735a0.gif",
-  "t": "Will the price of Ethereum be above $1,300 on December 5?",
-  "url": "https://polymarket.com/event/ethereum-above-on-december-5-2026/ethereum-above-1300-on-december-5-2026",
-  "img": "https://polymarket-upload.s3.us-east-2.amazonaws.com/ETH+fullsize.jpg",
-  "cid": "0x17f8a1bdde94284ddcaa3e26de28f7f2fd29586a7826a3b531de409ff2b662b3",
-  "slug": "ethereum-above-1300-on-december-5-2026",
-  "side": "BUY",
-  "out": "Yes",
-  "price": 0.884,
-  "usd": 17.68,
-  "shares": 20.0,
-  "ts": 1796424436,
-  "held": 0.0,
-  "heldUsd": 0.0,
-  "peak": 20.0,
-  "chip": "First",
-  "split": "",
-  "arrow": "\u2191",
-  "fills": [],
-  "id": 116
- },
- {
-  "a": "0x5a218c7ad04135830a45c41aaed7294df7809318",
-  "n": "balthazar",
-  "avatar": "https://polymarket-upload.s3.us-east-2.amazonaws.com/profile-image-1873784-90701920-ed3d-4d2c-bfee-9129b7f735a0.gif",
-  "t": "Will the price of Bitcoin be between $56,000 and $58,000 on December 5?",
-  "url": "https://polymarket.com/event/bitcoin-price-on-december-5-2026/will-the-price-of-bitcoin-be-between-56000-58000-on-december-5-2026",
-  "img": "https://polymarket-upload.s3.us-east-2.amazonaws.com/BTC+fullsize.png",
-  "cid": "0xa63fab0271fce9b63827f8c4f423e42d63f6a090f588c6e9290917ce56ac2885",
-  "slug": "will-the-price-of-bitcoin-be-between-56000-58000-on-december-5-2026",
-  "side": "BUY",
-  "out": "No",
-  "price": 0.996,
-  "usd": 11.01,
-  "shares": 11.05,
-  "ts": 1796424421,
-  "held": 11.05,
-  "heldUsd": 10.99,
-  "peak": 11.05,
-  "chip": "Exited",
-  "split": "",
-  "arrow": "\u2193",
-  "fills": [],
-  "id": 117
- },
- {
-  "a": "0x5a218c7ad04135830a45c41aaed7294df7809318",
-  "n": "balthazar",
-  "avatar": "https://polymarket-upload.s3.us-east-2.amazonaws.com/profile-image-1873784-90701920-ed3d-4d2c-bfee-9129b7f735a0.gif",
-  "t": "Will the price of Bitcoin be between $52,000 and $54,000 on December 5?",
-  "url": "https://polymarket.com/event/bitcoin-price-on-december-5-2026/will-the-price-of-bitcoin-be-between-52000-54000-on-december-5-2026",
-  "img": "https://polymarket-upload.s3.us-east-2.amazonaws.com/BTC+fullsize.png",
-  "cid": "0xb7e0e8a68911c1c327b3a86ce9f98732fed5d4051af0a2862c1fae6c350a4a74",
-  "slug": "will-the-price-of-bitcoin-be-between-52000-54000-on-december-5-2026",
-  "side": "BUY",
-  "out": "No",
-  "price": 0.9881,
-  "usd": 108.68,
-  "shares": 109.99,
-  "ts": 1796424421,
-  "held": 30.0,
-  "heldUsd": 29.0,
-  "peak": 109.99,
-  "chip": "Exited",
-  "split": "",
-  "arrow": "\u2193",
-  "fills": [],
-  "id": 118
- },
- {
-  "a": "0x5a218c7ad04135830a45c41aaed7294df7809318",
-  "n": "balthazar",
-  "avatar": "https://polymarket-upload.s3.us-east-2.amazonaws.com/profile-image-1873784-90701920-ed3d-4d2c-bfee-9129b7f735a0.gif",
-  "t": "Will the price of Bitcoin be between $54,000 and $56,000 on December 5?",
-  "url": "https://polymarket.com/event/bitcoin-price-on-december-5-2026/will-the-price-of-bitcoin-be-between-54000-56000-on-december-5-2026",
-  "img": "https://polymarket-upload.s3.us-east-2.amazonaws.com/BTC+fullsize.png",
-  "cid": "0xe07f0975c5b6d231d356ea1d3aba2952fbdf90c254e9456efa9804cb71e6b489",
-  "slug": "will-the-price-of-bitcoin-be-between-54000-56000-on-december-5-2026",
-  "side": "BUY",
-  "out": "No",
-  "price": 0.9891,
-  "usd": 108.75,
-  "shares": 109.95,
-  "ts": 1796424421,
-  "held": 59.97,
-  "heldUsd": 59.28,
-  "peak": 109.95,
-  "chip": "Exited",
-  "split": "",
-  "arrow": "\u2193",
   "fills": [],
   "id": 119
  }
