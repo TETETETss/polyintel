@@ -1,5 +1,96 @@
 [
  {
+  "a": "0x9ad091ca2e8f1bd69f27662edcb49dceeaa5bf3d",
+  "n": "PaddyAlpha",
+  "avatar": "https://polymarket-upload.s3.us-east-2.amazonaws.com/profile-image-1240150-021c4d43-6f52-420d-a457-6c631c9d922d.gif",
+  "t": "US announces end of Iranian blockade by February 28, 2027?",
+  "url": "https://polymarket.com/event/us-announces-end-of-iranian-blockade-byptptpt-20260713152715080/us-announces-end-of-iranian-blockade-by-february-28-2027",
+  "img": "https://polymarket-upload.s3.us-east-2.amazonaws.com/us-announces-blockade-on-iran-byptptpt-20260622191049039-hE3ZTZ51JJy3.jpg",
+  "cid": "0xa9c48d6455ade5fba8c858b182e63dbede91c8bb7b366d95e32155c99e380884",
+  "slug": "us-announces-end-of-iranian-blockade-by-february-28-2027",
+  "side": "SELL",
+  "out": "No",
+  "price": 0.7414,
+  "usd": 255.8,
+  "shares": 345.0,
+  "ts": 1796382087,
+  "held": 21.36,
+  "heldUsd": 16.02,
+  "peak": 366.36,
+  "chip": "Against",
+  "split": "2/2",
+  "arrow": "",
+  "fills": [
+   {
+    "ts": 1796382087,
+    "usd": 181.3,
+    "shares": 245.0,
+    "price": 0.74
+   },
+   {
+    "ts": 1796382087,
+    "usd": 37.0,
+    "shares": 50.0,
+    "price": 0.74
+   },
+   {
+    "ts": 1796382087,
+    "usd": 37.5,
+    "shares": 50.0,
+    "price": 0.75
+   }
+  ],
+  "id": 0
+ },
+ {
+  "a": "0xa8c63f775ddbbe66b56614191747def3021444e8",
+  "n": "Tenebrus7",
+  "avatar": "https://polymarket-upload.s3.us-east-2.amazonaws.com/profile-image-561226-af4d2e36-9a46-4216-8305-ab6d8c97d1ce.png",
+  "t": "US announces end of Iranian blockade by February 28, 2027?",
+  "url": "https://polymarket.com/event/us-announces-end-of-iranian-blockade-byptptpt-20260713152715080/us-announces-end-of-iranian-blockade-by-february-28-2027",
+  "img": "https://polymarket-upload.s3.us-east-2.amazonaws.com/us-announces-blockade-on-iran-byptptpt-20260622191049039-hE3ZTZ51JJy3.jpg",
+  "cid": "0xa9c48d6455ade5fba8c858b182e63dbede91c8bb7b366d95e32155c99e380884",
+  "slug": "us-announces-end-of-iranian-blockade-by-february-28-2027",
+  "side": "BUY",
+  "out": "No",
+  "price": 0.74,
+  "usd": 1666.35,
+  "shares": 2251.82,
+  "ts": 1796382087,
+  "held": 4607.56,
+  "heldUsd": 3455.67,
+  "peak": 4607.56,
+  "chip": "With",
+  "split": "2/2",
+  "arrow": "",
+  "fills": [],
+  "id": 1
+ },
+ {
+  "a": "0x5a218c7ad04135830a45c41aaed7294df7809318",
+  "n": "balthazar",
+  "avatar": "https://polymarket-upload.s3.us-east-2.amazonaws.com/profile-image-1873784-90701920-ed3d-4d2c-bfee-9129b7f735a0.gif",
+  "t": "Tesla and SpaceX merger officially announced by February 28, 2027?",
+  "url": "https://polymarket.com/event/tesla-and-spacex-merger-officially-announced-by-june-30/tesla-and-spacex-merger-officially-announced-by-february-28-2027",
+  "img": "https://polymarket-upload.s3.us-east-2.amazonaws.com/tesla-and-spacex-merger-officially-announced-by-june-30-iEcHeObGGIJl.jpg",
+  "cid": "0xb817da457dae6a61243545179b07b247ff68da8d9b491d186423e9e7ec8f8445",
+  "slug": "tesla-and-spacex-merger-officially-announced-by-february-28-2027",
+  "side": "SELL",
+  "out": "No",
+  "price": 0.11,
+  "usd": 7.15,
+  "shares": 65.0,
+  "ts": 1796381854,
+  "held": 48.03,
+  "heldUsd": 5.52,
+  "peak": 113.03,
+  "chip": "Against",
+  "split": "2/3",
+  "arrow": "\u2191",
+  "fills": [],
+  "id": 2
+ },
+ {
   "a": "0x0787a58e205a70320db638113fe8da18c8800ca3",
   "n": "melonmanm",
   "avatar": "",
@@ -15,7 +106,7 @@
   "shares": 999.99,
   "ts": 1796381650,
   "held": 999.99,
-  "heldUsd": 705.0,
+  "heldUsd": 695.0,
   "peak": 999.99,
   "chip": "First",
   "split": "",
@@ -40,7 +131,7 @@
     "price": 0.7
    }
   ],
-  "id": 0
+  "id": 3
  },
  {
   "a": "0x5a218c7ad04135830a45c41aaed7294df7809318",
@@ -57,12 +148,12 @@
   "usd": 34.46,
   "shares": 40.0,
   "ts": 1796381554,
-  "held": 40.0,
-  "heldUsd": 34.66,
+  "held": 0.0,
+  "heldUsd": 0.0,
   "peak": 240.0,
-  "chip": "Exited",
+  "chip": "First",
   "split": "",
-  "arrow": "\u2193",
+  "arrow": "",
   "fills": [
    {
     "ts": 1796381460,
@@ -77,7 +168,7 @@
     "price": 0.858
    }
   ],
-  "id": 1
+  "id": 4
  },
  {
   "a": "0x5a218c7ad04135830a45c41aaed7294df7809318",
@@ -94,14 +185,14 @@
   "usd": 15.11,
   "shares": 50.0,
   "ts": 1796381533,
-  "held": 50.0,
-  "heldUsd": 16.25,
+  "held": 20.0,
+  "heldUsd": 6.7,
   "peak": 50.0,
   "chip": "Exited",
   "split": "",
   "arrow": "\u2193",
   "fills": [],
-  "id": 2
+  "id": 5
  },
  {
   "a": "0x5a218c7ad04135830a45c41aaed7294df7809318",
@@ -118,14 +209,14 @@
   "usd": 34.5,
   "shares": 50.0,
   "ts": 1796381533,
-  "held": 50.0,
-  "heldUsd": 32.9,
+  "held": 0.0,
+  "heldUsd": 0.0,
   "peak": 50.0,
-  "chip": "Exited",
+  "chip": "First",
   "split": "",
-  "arrow": "\u2193",
+  "arrow": "",
   "fills": [],
-  "id": 3
+  "id": 6
  },
  {
   "a": "0x5a218c7ad04135830a45c41aaed7294df7809318",
@@ -142,12 +233,12 @@
   "usd": 51.64,
   "shares": 64.27,
   "ts": 1796381478,
-  "held": 150.0,
-  "heldUsd": 120.75,
+  "held": 0.0,
+  "heldUsd": 0.0,
   "peak": 469.96,
-  "chip": "Exited",
+  "chip": "First",
   "split": "",
-  "arrow": "\u2193",
+  "arrow": "",
   "fills": [
    {
     "ts": 1796381454,
@@ -162,7 +253,7 @@
     "price": 0.802
    }
   ],
-  "id": 4
+  "id": 7
  },
  {
   "a": "0x5a218c7ad04135830a45c41aaed7294df7809318",
@@ -186,7 +277,7 @@
   "split": "3/4",
   "arrow": "",
   "fills": [],
-  "id": 5
+  "id": 8
  },
  {
   "a": "0x5a218c7ad04135830a45c41aaed7294df7809318",
@@ -203,12 +294,12 @@
   "usd": 76.0,
   "shares": 100.0,
   "ts": 1796381418,
-  "held": 100.0,
-  "heldUsd": 77.75,
+  "held": 0.0,
+  "heldUsd": 0.0,
   "peak": 507.85,
-  "chip": "Exited",
+  "chip": "First",
   "split": "",
-  "arrow": "\u2193",
+  "arrow": "",
   "fills": [
    {
     "ts": 1796381410,
@@ -223,7 +314,7 @@
     "price": 0.756
    }
   ],
-  "id": 6
+  "id": 9
  },
  {
   "a": "0x9ad091ca2e8f1bd69f27662edcb49dceeaa5bf3d",
@@ -247,7 +338,7 @@
   "split": "3/3",
   "arrow": "\u2191",
   "fills": [],
-  "id": 7
+  "id": 10
  },
  {
   "a": "0xa8c63f775ddbbe66b56614191747def3021444e8",
@@ -271,7 +362,7 @@
   "split": "3/3",
   "arrow": "\u2191",
   "fills": [],
-  "id": 8
+  "id": 11
  },
  {
   "a": "0x5a218c7ad04135830a45c41aaed7294df7809318",
@@ -288,14 +379,14 @@
   "usd": 18.28,
   "shares": 20.0,
   "ts": 1796381323,
-  "held": 20.0,
-  "heldUsd": 18.36,
+  "held": 0.0,
+  "heldUsd": 0.0,
   "peak": 100.0,
-  "chip": "With",
-  "split": "1/1",
-  "arrow": "\u2191",
+  "chip": "Against",
+  "split": "1/2",
+  "arrow": "\u2193",
   "fills": [],
-  "id": 9
+  "id": 12
  },
  {
   "a": "0xd44e974a3edb232aa4aedbdcc59792b76a5f67e2",
@@ -319,7 +410,7 @@
   "split": "2/4",
   "arrow": "",
   "fills": [],
-  "id": 10
+  "id": 13
  },
  {
   "a": "0x5a218c7ad04135830a45c41aaed7294df7809318",
@@ -336,12 +427,12 @@
   "usd": 69.51,
   "shares": 85.73,
   "ts": 1796381248,
-  "held": 150.0,
-  "heldUsd": 120.75,
+  "held": 0.0,
+  "heldUsd": 0.0,
   "peak": 469.96,
-  "chip": "Exited",
+  "chip": "First",
   "split": "",
-  "arrow": "\u2193",
+  "arrow": "",
   "fills": [
    {
     "ts": 1796381229,
@@ -356,7 +447,7 @@
     "price": 0.809
    }
   ],
-  "id": 11
+  "id": 14
  },
  {
   "a": "0x9ad091ca2e8f1bd69f27662edcb49dceeaa5bf3d",
@@ -374,13 +465,13 @@
   "shares": 33.13,
   "ts": 1796381061,
   "held": 545.19,
-  "heldUsd": 207.17,
+  "heldUsd": 209.9,
   "peak": 545.19,
   "chip": "Against",
   "split": "3/5",
   "arrow": "\u2193",
   "fills": [],
-  "id": 12
+  "id": 15
  },
  {
   "a": "0x08458f7e9d2858027de579e4c3ca305475496b6f",
@@ -404,7 +495,7 @@
   "split": "4/4",
   "arrow": "\u2191",
   "fills": [],
-  "id": 13
+  "id": 16
  },
  {
   "a": "0x1c144e30f405a25f991cbd8baa15d40599090869",
@@ -428,7 +519,7 @@
   "split": "4/4",
   "arrow": "",
   "fills": [],
-  "id": 14
+  "id": 17
  },
  {
   "a": "0x5a218c7ad04135830a45c41aaed7294df7809318",
@@ -445,14 +536,14 @@
   "usd": 12.18,
   "shares": 14.18,
   "ts": 1796380960,
-  "held": 14.18,
-  "heldUsd": 12.45,
+  "held": 0.0,
+  "heldUsd": 0.0,
   "peak": 234.18,
-  "chip": "Exited",
+  "chip": "First",
   "split": "",
-  "arrow": "\u2193",
+  "arrow": "",
   "fills": [],
-  "id": 15
+  "id": 18
  },
  {
   "a": "0x154794795d978c5890b3f69264311f0bd966d066",
@@ -489,7 +580,7 @@
     "price": 0.45
    }
   ],
-  "id": 16
+  "id": 19
  },
  {
   "a": "0x0787a58e205a70320db638113fe8da18c8800ca3",
@@ -513,7 +604,7 @@
   "split": "1/1",
   "arrow": "\u2193",
   "fills": [],
-  "id": 17
+  "id": 20
  },
  {
   "a": "0x5a218c7ad04135830a45c41aaed7294df7809318",
@@ -531,13 +622,13 @@
   "shares": 13.97,
   "ts": 1796380519,
   "held": 695.48,
-  "heldUsd": 209.34,
+  "heldUsd": 212.82,
   "peak": 695.48,
   "chip": "First",
   "split": "",
   "arrow": "",
   "fills": [],
-  "id": 18
+  "id": 21
  },
  {
   "a": "0x5a218c7ad04135830a45c41aaed7294df7809318",
@@ -555,13 +646,13 @@
   "shares": 14.0,
   "ts": 1796380518,
   "held": 552.63,
-  "heldUsd": 382.14,
+  "heldUsd": 384.63,
   "peak": 552.63,
   "chip": "First",
   "split": "",
   "arrow": "",
   "fills": [],
-  "id": 19
+  "id": 22
  },
  {
   "a": "0x5a218c7ad04135830a45c41aaed7294df7809318",
@@ -585,7 +676,7 @@
   "split": "3/4",
   "arrow": "",
   "fills": [],
-  "id": 20
+  "id": 23
  },
  {
   "a": "0x154794795d978c5890b3f69264311f0bd966d066",
@@ -609,7 +700,7 @@
   "split": "",
   "arrow": "\u2193",
   "fills": [],
-  "id": 21
+  "id": 24
  },
  {
   "a": "0x5a218c7ad04135830a45c41aaed7294df7809318",
@@ -633,7 +724,7 @@
   "split": "1/1",
   "arrow": "",
   "fills": [],
-  "id": 22
+  "id": 25
  },
  {
   "a": "0x08458f7e9d2858027de579e4c3ca305475496b6f",
@@ -657,7 +748,7 @@
   "split": "5/8",
   "arrow": "\u2191",
   "fills": [],
-  "id": 23
+  "id": 26
  },
  {
   "a": "0x0787a58e205a70320db638113fe8da18c8800ca3",
@@ -694,7 +785,7 @@
     "price": 0.62
    }
   ],
-  "id": 24
+  "id": 27
  },
  {
   "a": "0x60a92c8620846d81f5ea17b0564e0d4b7c545a71",
@@ -718,7 +809,7 @@
   "split": "",
   "arrow": "\u2191",
   "fills": [],
-  "id": 25
+  "id": 28
  },
  {
   "a": "0x154794795d978c5890b3f69264311f0bd966d066",
@@ -761,7 +852,7 @@
     "price": 0.45
    }
   ],
-  "id": 26
+  "id": 29
  },
  {
   "a": "0x5a218c7ad04135830a45c41aaed7294df7809318",
@@ -778,14 +869,14 @@
   "usd": 17.24,
   "shares": 20.0,
   "ts": 1796380023,
-  "held": 14.18,
-  "heldUsd": 12.45,
+  "held": 0.0,
+  "heldUsd": 0.0,
   "peak": 234.18,
-  "chip": "Exited",
+  "chip": "First",
   "split": "",
-  "arrow": "\u2193",
+  "arrow": "",
   "fills": [],
-  "id": 27
+  "id": 30
  },
  {
   "a": "0x5a218c7ad04135830a45c41aaed7294df7809318",
@@ -803,7 +894,7 @@
   "shares": 37.02,
   "ts": 1796379973,
   "held": 695.48,
-  "heldUsd": 209.34,
+  "heldUsd": 212.82,
   "peak": 695.48,
   "chip": "First",
   "split": "",
@@ -828,7 +919,7 @@
     "price": 0.271
    }
   ],
-  "id": 28
+  "id": 31
  },
  {
   "a": "0x5a218c7ad04135830a45c41aaed7294df7809318",
@@ -846,7 +937,7 @@
   "shares": 36.98,
   "ts": 1796379973,
   "held": 552.63,
-  "heldUsd": 382.14,
+  "heldUsd": 384.63,
   "peak": 552.63,
   "chip": "First",
   "split": "",
@@ -871,7 +962,7 @@
     "price": 0.7174
    }
   ],
-  "id": 29
+  "id": 32
  },
  {
   "a": "0x08458f7e9d2858027de579e4c3ca305475496b6f",
@@ -895,7 +986,7 @@
   "split": "3/3",
   "arrow": "",
   "fills": [],
-  "id": 30
+  "id": 33
  },
  {
   "a": "0x5a218c7ad04135830a45c41aaed7294df7809318",
@@ -919,7 +1010,7 @@
   "split": "",
   "arrow": "",
   "fills": [],
-  "id": 31
+  "id": 34
  },
  {
   "a": "0x9ad091ca2e8f1bd69f27662edcb49dceeaa5bf3d",
@@ -937,13 +1028,13 @@
   "shares": 193.63,
   "ts": 1796379865,
   "held": 545.19,
-  "heldUsd": 207.17,
+  "heldUsd": 209.9,
   "peak": 545.19,
   "chip": "Against",
   "split": "3/5",
   "arrow": "\u2193",
   "fills": [],
-  "id": 32
+  "id": 35
  },
  {
   "a": "0xed107a85a4585a381e48c7f7ca4144909e7dd2e5",
@@ -967,7 +1058,7 @@
   "split": "2/3",
   "arrow": "",
   "fills": [],
-  "id": 33
+  "id": 36
  },
  {
   "a": "0x154794795d978c5890b3f69264311f0bd966d066",
@@ -1004,7 +1095,7 @@
     "price": 0.45
    }
   ],
-  "id": 34
+  "id": 37
  },
  {
   "a": "0x5a218c7ad04135830a45c41aaed7294df7809318",
@@ -1028,7 +1119,7 @@
   "split": "",
   "arrow": "",
   "fills": [],
-  "id": 35
+  "id": 38
  },
  {
   "a": "0x5a218c7ad04135830a45c41aaed7294df7809318",
@@ -1052,7 +1143,7 @@
   "split": "",
   "arrow": "",
   "fills": [],
-  "id": 36
+  "id": 39
  },
  {
   "a": "0x5a218c7ad04135830a45c41aaed7294df7809318",
@@ -1076,7 +1167,7 @@
   "split": "",
   "arrow": "",
   "fills": [],
-  "id": 37
+  "id": 40
  },
  {
   "a": "0x5a218c7ad04135830a45c41aaed7294df7809318",
@@ -1093,14 +1184,14 @@
   "usd": 42.9,
   "shares": 50.0,
   "ts": 1796379532,
-  "held": 40.0,
-  "heldUsd": 34.66,
+  "held": 0.0,
+  "heldUsd": 0.0,
   "peak": 240.0,
-  "chip": "Exited",
+  "chip": "First",
   "split": "",
-  "arrow": "\u2193",
+  "arrow": "",
   "fills": [],
-  "id": 38
+  "id": 41
  },
  {
   "a": "0x5a218c7ad04135830a45c41aaed7294df7809318",
@@ -1124,7 +1215,7 @@
   "split": "2/2",
   "arrow": "",
   "fills": [],
-  "id": 39
+  "id": 42
  },
  {
   "a": "0x5a218c7ad04135830a45c41aaed7294df7809318",
@@ -1141,12 +1232,12 @@
   "usd": 5.6,
   "shares": 80.0,
   "ts": 1796379453,
-  "held": 1.5,
-  "heldUsd": 0.43,
+  "held": 0.0,
+  "heldUsd": 0.0,
   "peak": 80.0,
-  "chip": "First",
+  "chip": "Exited",
   "split": "",
-  "arrow": "\u2191",
+  "arrow": "",
   "fills": [
    {
     "ts": 1796379453,
@@ -1161,7 +1252,7 @@
     "price": 0.07
    }
   ],
-  "id": 40
+  "id": 43
  },
  {
   "a": "0x5a218c7ad04135830a45c41aaed7294df7809318",
@@ -1181,11 +1272,11 @@
   "held": 0.0,
   "heldUsd": 0.0,
   "peak": 78.52,
-  "chip": "Exited",
+  "chip": "First",
   "split": "",
   "arrow": "",
   "fills": [],
-  "id": 41
+  "id": 44
  },
  {
   "a": "0x1f0a343513aa6060488fabe96960e6d1e177f7aa",
@@ -1209,7 +1300,7 @@
   "split": "5/5",
   "arrow": "",
   "fills": [],
-  "id": 42
+  "id": 45
  },
  {
   "a": "0xa8c63f775ddbbe66b56614191747def3021444e8",
@@ -1233,7 +1324,7 @@
   "split": "4/7",
   "arrow": "",
   "fills": [],
-  "id": 43
+  "id": 46
  },
  {
   "a": "0x5a218c7ad04135830a45c41aaed7294df7809318",
@@ -1251,13 +1342,13 @@
   "shares": 50.0,
   "ts": 1796379342,
   "held": 61.0,
-  "heldUsd": 6.41,
+  "heldUsd": 6.07,
   "peak": 61.0,
   "chip": "First",
   "split": "",
   "arrow": "",
   "fills": [],
-  "id": 44
+  "id": 47
  },
  {
   "a": "0x5a218c7ad04135830a45c41aaed7294df7809318",
@@ -1281,7 +1372,7 @@
   "split": "",
   "arrow": "\u2191",
   "fills": [],
-  "id": 45
+  "id": 48
  },
  {
   "a": "0x5a218c7ad04135830a45c41aaed7294df7809318",
@@ -1298,14 +1389,14 @@
   "usd": 23.2,
   "shares": 28.82,
   "ts": 1796379307,
-  "held": 150.0,
-  "heldUsd": 120.75,
+  "held": 0.0,
+  "heldUsd": 0.0,
   "peak": 469.96,
-  "chip": "Exited",
+  "chip": "First",
   "split": "",
-  "arrow": "\u2193",
+  "arrow": "",
   "fills": [],
-  "id": 46
+  "id": 49
  },
  {
   "a": "0x5a218c7ad04135830a45c41aaed7294df7809318",
@@ -1329,7 +1420,7 @@
   "split": "2/2",
   "arrow": "",
   "fills": [],
-  "id": 47
+  "id": 50
  },
  {
   "a": "0xa8c63f775ddbbe66b56614191747def3021444e8",
@@ -1353,7 +1444,7 @@
   "split": "2/4",
   "arrow": "",
   "fills": [],
-  "id": 48
+  "id": 51
  },
  {
   "a": "0xd44e974a3edb232aa4aedbdcc59792b76a5f67e2",
@@ -1377,7 +1468,7 @@
   "split": "3/5",
   "arrow": "\u2191",
   "fills": [],
-  "id": 49
+  "id": 52
  },
  {
   "a": "0xd5ccdf772f795547e299de57f47966e24de8dea4",
@@ -1401,7 +1492,7 @@
   "split": "3/5",
   "arrow": "\u2191",
   "fills": [],
-  "id": 50
+  "id": 53
  },
  {
   "a": "0xed107a85a4585a381e48c7f7ca4144909e7dd2e5",
@@ -1425,7 +1516,7 @@
   "split": "1/1",
   "arrow": "",
   "fills": [],
-  "id": 51
+  "id": 54
  },
  {
   "a": "0x5a218c7ad04135830a45c41aaed7294df7809318",
@@ -1449,7 +1540,7 @@
   "split": "1/2",
   "arrow": "\u2193",
   "fills": [],
-  "id": 52
+  "id": 55
  },
  {
   "a": "0xa8c63f775ddbbe66b56614191747def3021444e8",
@@ -1473,7 +1564,7 @@
   "split": "16/16",
   "arrow": "",
   "fills": [],
-  "id": 53
+  "id": 56
  },
  {
   "a": "0x5a218c7ad04135830a45c41aaed7294df7809318",
@@ -1497,7 +1588,7 @@
   "split": "",
   "arrow": "",
   "fills": [],
-  "id": 54
+  "id": 57
  },
  {
   "a": "0x0787a58e205a70320db638113fe8da18c8800ca3",
@@ -1540,7 +1631,7 @@
     "price": 0.35
    }
   ],
-  "id": 55
+  "id": 58
  },
  {
   "a": "0x5a218c7ad04135830a45c41aaed7294df7809318",
@@ -1558,13 +1649,13 @@
   "shares": 30.0,
   "ts": 1796378941,
   "held": 0.7,
-  "heldUsd": 0.04,
+  "heldUsd": 0.0,
   "peak": 30.0,
   "chip": "First",
   "split": "",
   "arrow": "\u2191",
   "fills": [],
-  "id": 56
+  "id": 59
  },
  {
   "a": "0x5a218c7ad04135830a45c41aaed7294df7809318",
@@ -1588,7 +1679,7 @@
   "split": "",
   "arrow": "",
   "fills": [],
-  "id": 57
+  "id": 60
  },
  {
   "a": "0x0787a58e205a70320db638113fe8da18c8800ca3",
@@ -1612,7 +1703,7 @@
   "split": "",
   "arrow": "\u2193",
   "fills": [],
-  "id": 58
+  "id": 61
  },
  {
   "a": "0x5a218c7ad04135830a45c41aaed7294df7809318",
@@ -1629,12 +1720,12 @@
   "usd": 53.2,
   "shares": 72.94,
   "ts": 1796378821,
-  "held": 100.0,
-  "heldUsd": 77.75,
+  "held": 0.0,
+  "heldUsd": 0.0,
   "peak": 507.85,
-  "chip": "Exited",
+  "chip": "First",
   "split": "",
-  "arrow": "\u2193",
+  "arrow": "",
   "fills": [
    {
     "ts": 1796378787,
@@ -1649,7 +1740,7 @@
     "price": 0.73
    }
   ],
-  "id": 59
+  "id": 62
  },
  {
   "a": "0x5a218c7ad04135830a45c41aaed7294df7809318",
@@ -1667,7 +1758,7 @@
   "shares": 40.0,
   "ts": 1796378571,
   "held": 8.19,
-  "heldUsd": 2.99,
+  "heldUsd": 4.09,
   "peak": 40.0,
   "chip": "First",
   "split": "",
@@ -1686,7 +1777,7 @@
     "price": 0.59
    }
   ],
-  "id": 60
+  "id": 63
  },
  {
   "a": "0x5a218c7ad04135830a45c41aaed7294df7809318",
@@ -1710,7 +1801,7 @@
   "split": "",
   "arrow": "",
   "fills": [],
-  "id": 61
+  "id": 64
  },
  {
   "a": "0xd5ccdf772f795547e299de57f47966e24de8dea4",
@@ -1728,7 +1819,7 @@
   "shares": 2633.17,
   "ts": 1796378554,
   "held": 2633.17,
-  "heldUsd": 102.69,
+  "heldUsd": 90.84,
   "peak": 2633.17,
   "chip": "With",
   "split": "2/3",
@@ -1747,7 +1838,7 @@
     "price": 0.0389
    }
   ],
-  "id": 62
+  "id": 65
  },
  {
   "a": "0x1ee9a5fc09665909c0cce297c581703bfbb9197f",
@@ -1765,13 +1856,13 @@
   "shares": 200.0,
   "ts": 1796378541,
   "held": 200.0,
-  "heldUsd": 80.0,
+  "heldUsd": 79.0,
   "peak": 208.0,
   "chip": "Exited",
   "split": "",
   "arrow": "",
   "fills": [],
-  "id": 63
+  "id": 66
  },
  {
   "a": "0xa8c63f775ddbbe66b56614191747def3021444e8",
@@ -1795,7 +1886,7 @@
   "split": "4/5",
   "arrow": "",
   "fills": [],
-  "id": 64
+  "id": 67
  },
  {
   "a": "0x9ad091ca2e8f1bd69f27662edcb49dceeaa5bf3d",
@@ -1819,7 +1910,7 @@
   "split": "1/1",
   "arrow": "",
   "fills": [],
-  "id": 65
+  "id": 68
  },
  {
   "a": "0xa8c63f775ddbbe66b56614191747def3021444e8",
@@ -1843,7 +1934,7 @@
   "split": "4/5",
   "arrow": "",
   "fills": [],
-  "id": 66
+  "id": 69
  },
  {
   "a": "0x9ad091ca2e8f1bd69f27662edcb49dceeaa5bf3d",
@@ -1861,13 +1952,13 @@
   "shares": 25.0,
   "ts": 1796378358,
   "held": 25.0,
-  "heldUsd": 5.12,
+  "heldUsd": 5.0,
   "peak": 25.0,
   "chip": "First",
   "split": "",
   "arrow": "\u2191",
   "fills": [],
-  "id": 67
+  "id": 70
  },
  {
   "a": "0x9ad091ca2e8f1bd69f27662edcb49dceeaa5bf3d",
@@ -1885,13 +1976,13 @@
   "shares": 11.36,
   "ts": 1796378298,
   "held": 545.19,
-  "heldUsd": 207.17,
+  "heldUsd": 209.9,
   "peak": 545.19,
   "chip": "Against",
   "split": "3/5",
   "arrow": "\u2193",
   "fills": [],
-  "id": 68
+  "id": 71
  },
  {
   "a": "0x5a218c7ad04135830a45c41aaed7294df7809318",
@@ -1908,14 +1999,14 @@
   "usd": 41.15,
   "shares": 50.0,
   "ts": 1796378146,
-  "held": 150.0,
-  "heldUsd": 120.75,
+  "held": 0.0,
+  "heldUsd": 0.0,
   "peak": 469.96,
-  "chip": "Exited",
+  "chip": "First",
   "split": "",
-  "arrow": "\u2193",
+  "arrow": "",
   "fills": [],
-  "id": 69
+  "id": 72
  },
  {
   "a": "0x5a218c7ad04135830a45c41aaed7294df7809318",
@@ -1932,14 +2023,14 @@
   "usd": 17.32,
   "shares": 20.0,
   "ts": 1796378032,
-  "held": 14.18,
-  "heldUsd": 12.45,
+  "held": 0.0,
+  "heldUsd": 0.0,
   "peak": 234.18,
-  "chip": "Exited",
+  "chip": "First",
   "split": "",
-  "arrow": "\u2193",
+  "arrow": "",
   "fills": [],
-  "id": 70
+  "id": 73
  },
  {
   "a": "0x5a218c7ad04135830a45c41aaed7294df7809318",
@@ -1963,7 +2054,7 @@
   "split": "2/2",
   "arrow": "\u2191",
   "fills": [],
-  "id": 71
+  "id": 74
  },
  {
   "a": "0x9ad091ca2e8f1bd69f27662edcb49dceeaa5bf3d",
@@ -1987,7 +2078,7 @@
   "split": "7/13",
   "arrow": "",
   "fills": [],
-  "id": 72
+  "id": 75
  },
  {
   "a": "0x5a218c7ad04135830a45c41aaed7294df7809318",
@@ -2004,12 +2095,12 @@
   "usd": 75.24,
   "shares": 91.14,
   "ts": 1796377801,
-  "held": 150.0,
-  "heldUsd": 120.75,
+  "held": 0.0,
+  "heldUsd": 0.0,
   "peak": 469.96,
-  "chip": "Exited",
+  "chip": "First",
   "split": "",
-  "arrow": "\u2193",
+  "arrow": "",
   "fills": [
    {
     "ts": 1796377692,
@@ -2024,7 +2115,7 @@
     "price": 0.826
    }
   ],
-  "id": 73
+  "id": 76
  },
  {
   "a": "0x5a218c7ad04135830a45c41aaed7294df7809318",
@@ -2041,14 +2132,14 @@
   "usd": 38.35,
   "shares": 50.0,
   "ts": 1796377576,
-  "held": 100.0,
-  "heldUsd": 77.75,
+  "held": 0.0,
+  "heldUsd": 0.0,
   "peak": 507.85,
-  "chip": "Exited",
+  "chip": "First",
   "split": "",
-  "arrow": "\u2193",
+  "arrow": "",
   "fills": [],
-  "id": 74
+  "id": 77
  },
  {
   "a": "0xa8c63f775ddbbe66b56614191747def3021444e8",
@@ -2072,7 +2163,7 @@
   "split": "2/2",
   "arrow": "",
   "fills": [],
-  "id": 75
+  "id": 78
  },
  {
   "a": "0x9ad091ca2e8f1bd69f27662edcb49dceeaa5bf3d",
@@ -2096,7 +2187,7 @@
   "split": "1/1",
   "arrow": "",
   "fills": [],
-  "id": 76
+  "id": 79
  },
  {
   "a": "0x5a218c7ad04135830a45c41aaed7294df7809318",
@@ -2120,7 +2211,7 @@
   "split": "2/2",
   "arrow": "",
   "fills": [],
-  "id": 77
+  "id": 80
  },
  {
   "a": "0xa8c63f775ddbbe66b56614191747def3021444e8",
@@ -2144,7 +2235,7 @@
   "split": "2/2",
   "arrow": "",
   "fills": [],
-  "id": 78
+  "id": 81
  },
  {
   "a": "0x5a218c7ad04135830a45c41aaed7294df7809318",
@@ -2161,12 +2252,12 @@
   "usd": 65.72,
   "shares": 84.91,
   "ts": 1796377324,
-  "held": 100.0,
-  "heldUsd": 77.75,
+  "held": 0.0,
+  "heldUsd": 0.0,
   "peak": 507.85,
-  "chip": "Exited",
+  "chip": "First",
   "split": "",
-  "arrow": "\u2193",
+  "arrow": "",
   "fills": [
    {
     "ts": 1796377245,
@@ -2181,7 +2272,7 @@
     "price": 0.774
    }
   ],
-  "id": 79
+  "id": 82
  },
  {
   "a": "0x9ad091ca2e8f1bd69f27662edcb49dceeaa5bf3d",
@@ -2205,7 +2296,7 @@
   "split": "3/5",
   "arrow": "\u2191",
   "fills": [],
-  "id": 80
+  "id": 83
  },
  {
   "a": "0x5a218c7ad04135830a45c41aaed7294df7809318",
@@ -2229,7 +2320,7 @@
   "split": "2/2",
   "arrow": "\u2191",
   "fills": [],
-  "id": 81
+  "id": 84
  },
  {
   "a": "0x5a218c7ad04135830a45c41aaed7294df7809318",
@@ -2266,7 +2357,7 @@
     "price": 0.837
    }
   ],
-  "id": 82
+  "id": 85
  },
  {
   "a": "0x5a218c7ad04135830a45c41aaed7294df7809318",
@@ -2290,7 +2381,7 @@
   "split": "1/2",
   "arrow": "\u2193",
   "fills": [],
-  "id": 83
+  "id": 86
  },
  {
   "a": "0x5a218c7ad04135830a45c41aaed7294df7809318",
@@ -2314,7 +2405,7 @@
   "split": "",
   "arrow": "",
   "fills": [],
-  "id": 84
+  "id": 87
  },
  {
   "a": "0x1f0a343513aa6060488fabe96960e6d1e177f7aa",
@@ -2332,13 +2423,13 @@
   "shares": 20.0,
   "ts": 1796377101,
   "held": 4549.45,
-  "heldUsd": 4503.96,
+  "heldUsd": 4517.6,
   "peak": 4589.46,
   "chip": "Against",
   "split": "1/1",
   "arrow": "\u2191",
   "fills": [],
-  "id": 85
+  "id": 88
  },
  {
   "a": "0x5a218c7ad04135830a45c41aaed7294df7809318",
@@ -2362,7 +2453,7 @@
   "split": "",
   "arrow": "",
   "fills": [],
-  "id": 86
+  "id": 89
  },
  {
   "a": "0x5a218c7ad04135830a45c41aaed7294df7809318",
@@ -2386,7 +2477,7 @@
   "split": "",
   "arrow": "",
   "fills": [],
-  "id": 87
+  "id": 90
  },
  {
   "a": "0x5a218c7ad04135830a45c41aaed7294df7809318",
@@ -2410,7 +2501,7 @@
   "split": "",
   "arrow": "",
   "fills": [],
-  "id": 88
+  "id": 91
  },
  {
   "a": "0x5a218c7ad04135830a45c41aaed7294df7809318",
@@ -2434,7 +2525,7 @@
   "split": "",
   "arrow": "",
   "fills": [],
-  "id": 89
+  "id": 92
  },
  {
   "a": "0x5a218c7ad04135830a45c41aaed7294df7809318",
@@ -2458,7 +2549,7 @@
   "split": "",
   "arrow": "",
   "fills": [],
-  "id": 90
+  "id": 93
  },
  {
   "a": "0x9ad091ca2e8f1bd69f27662edcb49dceeaa5bf3d",
@@ -2482,7 +2573,7 @@
   "split": "2/3",
   "arrow": "",
   "fills": [],
-  "id": 91
+  "id": 94
  },
  {
   "a": "0x5a218c7ad04135830a45c41aaed7294df7809318",
@@ -2506,7 +2597,7 @@
   "split": "2/2",
   "arrow": "",
   "fills": [],
-  "id": 92
+  "id": 95
  },
  {
   "a": "0x1ee9a5fc09665909c0cce297c581703bfbb9197f",
@@ -2530,7 +2621,7 @@
   "split": "1/2",
   "arrow": "\u2193",
   "fills": [],
-  "id": 93
+  "id": 96
  },
  {
   "a": "0x154794795d978c5890b3f69264311f0bd966d066",
@@ -2554,7 +2645,7 @@
   "split": "2/3",
   "arrow": "\u2193",
   "fills": [],
-  "id": 94
+  "id": 97
  },
  {
   "a": "0xa8c63f775ddbbe66b56614191747def3021444e8",
@@ -2597,7 +2688,7 @@
     "price": 0.1
    }
   ],
-  "id": 95
+  "id": 98
  },
  {
   "a": "0x5a218c7ad04135830a45c41aaed7294df7809318",
@@ -2614,14 +2705,14 @@
   "usd": 18.2,
   "shares": 20.0,
   "ts": 1796376606,
-  "held": 20.0,
-  "heldUsd": 18.36,
+  "held": 0.0,
+  "heldUsd": 0.0,
   "peak": 100.0,
-  "chip": "With",
-  "split": "1/1",
-  "arrow": "\u2191",
+  "chip": "Against",
+  "split": "1/2",
+  "arrow": "\u2193",
   "fills": [],
-  "id": 96
+  "id": 99
  },
  {
   "a": "0x9ad091ca2e8f1bd69f27662edcb49dceeaa5bf3d",
@@ -2658,7 +2749,7 @@
     "price": 0.96
    }
   ],
-  "id": 97
+  "id": 100
  },
  {
   "a": "0x0787a58e205a70320db638113fe8da18c8800ca3",
@@ -2701,7 +2792,7 @@
     "price": 0.21
    }
   ],
-  "id": 98
+  "id": 101
  },
  {
   "a": "0x5a218c7ad04135830a45c41aaed7294df7809318",
@@ -2721,11 +2812,11 @@
   "held": 0.0,
   "heldUsd": 0.0,
   "peak": 20.0,
-  "chip": "Exited",
+  "chip": "First",
   "split": "",
   "arrow": "",
   "fills": [],
-  "id": 99
+  "id": 102
  },
  {
   "a": "0x5a218c7ad04135830a45c41aaed7294df7809318",
@@ -2749,7 +2840,7 @@
   "split": "",
   "arrow": "",
   "fills": [],
-  "id": 100
+  "id": 103
  },
  {
   "a": "0x8a4c788f043023b8b28a762216d037e9f148532b",
@@ -2773,7 +2864,7 @@
   "split": "",
   "arrow": "\u2191",
   "fills": [],
-  "id": 101
+  "id": 104
  },
  {
   "a": "0x5a218c7ad04135830a45c41aaed7294df7809318",
@@ -2810,7 +2901,7 @@
     "price": 0.655
    }
   ],
-  "id": 102
+  "id": 105
  },
  {
   "a": "0x5a218c7ad04135830a45c41aaed7294df7809318",
@@ -2834,7 +2925,7 @@
   "split": "",
   "arrow": "\u2191",
   "fills": [],
-  "id": 103
+  "id": 106
  },
  {
   "a": "0x5a218c7ad04135830a45c41aaed7294df7809318",
@@ -2858,7 +2949,7 @@
   "split": "",
   "arrow": "",
   "fills": [],
-  "id": 104
+  "id": 107
  },
  {
   "a": "0x5a218c7ad04135830a45c41aaed7294df7809318",
@@ -2882,7 +2973,7 @@
   "split": "",
   "arrow": "",
   "fills": [],
-  "id": 105
+  "id": 108
  },
  {
   "a": "0xa8c63f775ddbbe66b56614191747def3021444e8",
@@ -2906,7 +2997,7 @@
   "split": "5/8",
   "arrow": "\u2191",
   "fills": [],
-  "id": 106
+  "id": 109
  },
  {
   "a": "0x5a218c7ad04135830a45c41aaed7294df7809318",
@@ -2923,14 +3014,14 @@
   "usd": 18.34,
   "shares": 20.0,
   "ts": 1796375976,
-  "held": 20.0,
-  "heldUsd": 18.36,
+  "held": 0.0,
+  "heldUsd": 0.0,
   "peak": 100.0,
-  "chip": "With",
-  "split": "1/1",
-  "arrow": "\u2191",
+  "chip": "Against",
+  "split": "1/2",
+  "arrow": "\u2193",
   "fills": [],
-  "id": 107
+  "id": 110
  },
  {
   "a": "0x5a218c7ad04135830a45c41aaed7294df7809318",
@@ -2954,7 +3045,7 @@
   "split": "",
   "arrow": "",
   "fills": [],
-  "id": 108
+  "id": 111
  },
  {
   "a": "0x5a218c7ad04135830a45c41aaed7294df7809318",
@@ -2978,7 +3069,7 @@
   "split": "",
   "arrow": "",
   "fills": [],
-  "id": 109
+  "id": 112
  },
  {
   "a": "0x5a218c7ad04135830a45c41aaed7294df7809318",
@@ -3002,7 +3093,7 @@
   "split": "",
   "arrow": "",
   "fills": [],
-  "id": 110
+  "id": 113
  },
  {
   "a": "0xed107a85a4585a381e48c7f7ca4144909e7dd2e5",
@@ -3026,7 +3117,7 @@
   "split": "2/3",
   "arrow": "",
   "fills": [],
-  "id": 111
+  "id": 114
  },
  {
   "a": "0x5a218c7ad04135830a45c41aaed7294df7809318",
@@ -3050,7 +3141,7 @@
   "split": "",
   "arrow": "",
   "fills": [],
-  "id": 112
+  "id": 115
  },
  {
   "a": "0x9ad091ca2e8f1bd69f27662edcb49dceeaa5bf3d",
@@ -3074,7 +3165,7 @@
   "split": "1/2",
   "arrow": "\u2193",
   "fills": [],
-  "id": 113
+  "id": 116
  },
  {
   "a": "0x5a218c7ad04135830a45c41aaed7294df7809318",
@@ -3091,14 +3182,14 @@
   "usd": 17.44,
   "shares": 20.0,
   "ts": 1796375736,
-  "held": 14.18,
-  "heldUsd": 12.45,
+  "held": 0.0,
+  "heldUsd": 0.0,
   "peak": 234.18,
-  "chip": "Exited",
+  "chip": "First",
   "split": "",
-  "arrow": "\u2193",
+  "arrow": "",
   "fills": [],
-  "id": 114
+  "id": 117
  },
  {
   "a": "0x5a218c7ad04135830a45c41aaed7294df7809318",
@@ -3115,14 +3206,14 @@
   "usd": 41.4,
   "shares": 50.0,
   "ts": 1796375727,
-  "held": 40.0,
-  "heldUsd": 34.66,
+  "held": 0.0,
+  "heldUsd": 0.0,
   "peak": 240.0,
-  "chip": "Exited",
+  "chip": "First",
   "split": "",
-  "arrow": "\u2193",
+  "arrow": "",
   "fills": [],
-  "id": 115
+  "id": 118
  },
  {
   "a": "0x5a218c7ad04135830a45c41aaed7294df7809318",
@@ -3139,83 +3230,11 @@
   "usd": 40.8,
   "shares": 50.0,
   "ts": 1796375719,
-  "held": 150.0,
-  "heldUsd": 120.75,
+  "held": 0.0,
+  "heldUsd": 0.0,
   "peak": 469.96,
-  "chip": "Exited",
-  "split": "",
-  "arrow": "\u2193",
-  "fills": [],
-  "id": 116
- },
- {
-  "a": "0x5a218c7ad04135830a45c41aaed7294df7809318",
-  "n": "balthazar",
-  "avatar": "https://polymarket-upload.s3.us-east-2.amazonaws.com/profile-image-1873784-90701920-ed3d-4d2c-bfee-9129b7f735a0.gif",
-  "t": "Will Milica Vasiljevi\u0107 Blagojevi\u0107 be the next Prime Minister of Serbia?",
-  "url": "https://polymarket.com/event/next-prime-minister-of-serbia-20260629223938642/will-milica-vasiljevic-blagojevic-be-the-next-prime-minister-of-serbia-20260629223938669",
-  "img": "https://polymarket-upload.s3.us-east-2.amazonaws.com/serbia-pm-serbia-pm-milica-vasiljevic-blagojevic-1b6208c797.jpg",
-  "cid": "0x83ac99b995e6aa67ae16dcff9379400b1bb7deaa5d6a12688d7834577060142c",
-  "slug": "will-milica-vasiljevic-blagojevic-be-the-next-prime-minister-of-serbia-20260629223938669",
-  "side": "BUY",
-  "out": "No",
-  "price": 0.726,
-  "usd": 36.3,
-  "shares": 50.0,
-  "ts": 1796375712,
-  "held": 100.0,
-  "heldUsd": 77.75,
-  "peak": 507.85,
-  "chip": "Exited",
-  "split": "",
-  "arrow": "\u2193",
-  "fills": [],
-  "id": 117
- },
- {
-  "a": "0x9ad091ca2e8f1bd69f27662edcb49dceeaa5bf3d",
-  "n": "PaddyAlpha",
-  "avatar": "https://polymarket-upload.s3.us-east-2.amazonaws.com/profile-image-1240150-021c4d43-6f52-420d-a457-6c631c9d922d.gif",
-  "t": "US-Iran Nuclear Deal by December 31, 2027?",
-  "url": "https://polymarket.com/event/us-iran-nuclear-deal-byptptpt/us-iran-nuclear-deal-by-december-31-2027",
-  "img": "https://polymarket-upload.s3.us-east-2.amazonaws.com/us-iran-final-nuclear-deal-by-20260621201254412-2M_GeQ8diXxj.jpg",
-  "cid": "0x01593738a194b3cf43da709abe556738b9000000000000000000000000000000",
-  "slug": "us-iran-nuclear-deal-by-december-31-2027",
-  "side": "BUY",
-  "out": "Yes",
-  "price": 0.32,
-  "usd": 4.8,
-  "shares": 15.0,
-  "ts": 1796375692,
-  "held": 15.0,
-  "heldUsd": 4.88,
-  "peak": 15.0,
   "chip": "First",
   "split": "",
-  "arrow": "\u2191",
-  "fills": [],
-  "id": 118
- },
- {
-  "a": "0xed107a85a4585a381e48c7f7ca4144909e7dd2e5",
-  "n": "elmcap2",
-  "avatar": "https://polymarket-upload.s3.us-east-2.amazonaws.com/profile-image-117964-8791146f-a44b-45e3-8e93-466d533a616f.png",
-  "t": "Another Fed rate hike in 2026?",
-  "url": "https://polymarket.com/event/another-fed-rate-hike-in-2026",
-  "img": "https://polymarket-upload.s3.us-east-2.amazonaws.com/will-the-fed-raise-interest-rates-in-2025-PQTEYZMvmAGr.jpg",
-  "cid": "0x9b1a03b41a1a68c209e9c3caf3d8af3f878420d6dbe8cb8afffd66049e73b114",
-  "slug": "another-fed-rate-hike-in-2026",
-  "side": "BUY",
-  "out": "Yes",
-  "price": 0.984,
-  "usd": 112.99,
-  "shares": 114.83,
-  "ts": 1796375626,
-  "held": 86079.03,
-  "heldUsd": 84744.8,
-  "peak": 86079.03,
-  "chip": "With",
-  "split": "2/3",
   "arrow": "",
   "fills": [],
   "id": 119
