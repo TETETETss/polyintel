@@ -1,5 +1,496 @@
 [
  {
+  "a": "0x7c3db723f1d4d8cb9c550095203b686cb11e5c6b",
+  "n": "Car",
+  "avatar": "https://polymarket-upload.s3.us-east-2.amazonaws.com/profile-image-501613-aa434e55-7732-41b1-9650-83a9d1d716ef.png",
+  "t": "Bitcoin Up or Down - December 5, 2:00AM-3:00AM ET",
+  "url": "https://polymarket.com/event/btc-updown-1h-1796454000",
+  "img": "https://polymarket-upload.s3.us-east-2.amazonaws.com/BTC+fullsize.png",
+  "cid": "0x0154d9a0f790419fcaabd42678bc41a6e2000000000000000000000000000000",
+  "slug": "btc-updown-1h-1796454000",
+  "side": "BUY",
+  "out": "Down",
+  "price": 0.2168,
+  "usd": 135.63,
+  "shares": 625.57,
+  "ts": 1796455916,
+  "held": 634.3,
+  "heldUsd": 111.0,
+  "peak": 2008.7,
+  "chip": "First",
+  "split": "",
+  "arrow": "",
+  "fills": [
+   {
+    "ts": 1796455855,
+    "usd": 73.77,
+    "shares": 300.0,
+    "price": 0.2441
+   },
+   {
+    "ts": 1796455915,
+    "usd": 8.34,
+    "shares": 43.91,
+    "price": 0.19
+   },
+   {
+    "ts": 1796455915,
+    "usd": 8.51,
+    "shares": 44.8,
+    "price": 0.19
+   },
+   {
+    "ts": 1796455915,
+    "usd": 1.37,
+    "shares": 7.19,
+    "price": 0.19
+   },
+   {
+    "ts": 1796455916,
+    "usd": 43.64,
+    "shares": 229.67,
+    "price": 0.19
+   }
+  ],
+  "id": 0
+ },
+ {
+  "a": "0xed107a85a4585a381e48c7f7ca4144909e7dd2e5",
+  "n": "elmcap2",
+  "avatar": "https://polymarket-upload.s3.us-east-2.amazonaws.com/profile-image-117964-8791146f-a44b-45e3-8e93-466d533a616f.png",
+  "t": "UFC Fight Night: Yaroslav Amosov vs. Ian Machado Garry (Welterweight, Main Card)",
+  "url": "https://polymarket.com/event/ufc-yar-ian1-2026-12-05",
+  "img": "https://polymarket-upload.s3.us-east-2.amazonaws.com/ufc-logo-37bbbd28e6.png",
+  "cid": "0x2bd9faab563109331cc153daf760b472892fe8384eb1546472102d7c9d8fadc1",
+  "slug": "ufc-yar-ian1-2026-12-05",
+  "side": "BUY",
+  "out": "Ian Machado Garry",
+  "price": 0.57,
+  "usd": 85.01,
+  "shares": 149.14,
+  "ts": 1796455841,
+  "held": 971.34,
+  "heldUsd": 558.52,
+  "peak": 971.34,
+  "chip": "First",
+  "split": "",
+  "arrow": "",
+  "fills": [
+   {
+    "ts": 1796455744,
+    "usd": 5.47,
+    "shares": 9.6,
+    "price": 0.57
+   },
+   {
+    "ts": 1796455793,
+    "usd": 66.28,
+    "shares": 116.28,
+    "price": 0.57
+   },
+   {
+    "ts": 1796455841,
+    "usd": 13.26,
+    "shares": 23.26,
+    "price": 0.57
+   }
+  ],
+  "id": 1
+ },
+ {
+  "a": "0x5a218c7ad04135830a45c41aaed7294df7809318",
+  "n": "balthazar",
+  "avatar": "https://polymarket-upload.s3.us-east-2.amazonaws.com/profile-image-1873784-90701920-ed3d-4d2c-bfee-9129b7f735a0.gif",
+  "t": "Will the highest temperature in Beijing be 6\u00b0C on December 5?",
+  "url": "https://polymarket.com/event/highest-temperature-in-beijing-on-december-5-2026/highest-temperature-in-beijing-on-december-5-2026-6c",
+  "img": "https://polymarket-upload.s3.us-east-2.amazonaws.com/beijing-5f83769b5a.jpg",
+  "cid": "0x020906a0c9d3d56e8e7955836b6459d424000b00000000000000000000000600",
+  "slug": "highest-temperature-in-beijing-on-december-5-2026-6c",
+  "side": "BUY",
+  "out": "No",
+  "price": 0.9505,
+  "usd": 7.97,
+  "shares": 8.39,
+  "ts": 1796455832,
+  "held": 8.39,
+  "heldUsd": 7.63,
+  "peak": 8.39,
+  "chip": "Exited",
+  "split": "",
+  "arrow": "\u2193",
+  "fills": [],
+  "id": 2
+ },
+ {
+  "a": "0x9ad091ca2e8f1bd69f27662edcb49dceeaa5bf3d",
+  "n": "PaddyAlpha",
+  "avatar": "https://polymarket-upload.s3.us-east-2.amazonaws.com/profile-image-1240150-021c4d43-6f52-420d-a457-6c631c9d922d.gif",
+  "t": "AI lab announces Riemann Hypothesis solution next?",
+  "url": "https://polymarket.com/event/which-millennium-prize-problem-will-ai-solve-next/will-the-riemann-hypothesis-be-the-next-millennium-prize-problem-solved-by-ai",
+  "img": "https://polymarket-upload.s3.us-east-2.amazonaws.com/will-a-millennium-prize-problem-be-solved-before-the-end-of-2025-o952nXYzhLWZ.jpg",
+  "cid": "0x73a0ebbe09bfe1cdbf0d4deb13f55742d15dd8803845099557aa3afd776804f7",
+  "slug": "will-the-riemann-hypothesis-be-the-next-millennium-prize-problem-solved-by-ai",
+  "side": "SELL",
+  "out": "No",
+  "price": 0.5625,
+  "usd": 38.53,
+  "shares": 68.5,
+  "ts": 1796455670,
+  "held": 303.69,
+  "heldUsd": 167.94,
+  "peak": 482.87,
+  "chip": "With",
+  "split": "3/4",
+  "arrow": "",
+  "fills": [
+   {
+    "ts": 1796455670,
+    "usd": 10.43,
+    "shares": 18.5,
+    "price": 0.564
+   },
+   {
+    "ts": 1796455670,
+    "usd": 28.1,
+    "shares": 50.0,
+    "price": 0.562
+   }
+  ],
+  "id": 3
+ },
+ {
+  "a": "0x0787a58e205a70320db638113fe8da18c8800ca3",
+  "n": "melonmanm",
+  "avatar": "",
+  "t": "Will the average Ornn H200 rental price in December 2026 be above $6.00?",
+  "url": "https://polymarket.com/event/h200-average-rental-price-in-december-2026/h200-average-rental-price-in-december-2026-above-6pt00",
+  "img": "https://polymarket-upload.s3.us-east-2.amazonaws.com/h200-5724eab7ad.jpg",
+  "cid": "0x66724ca682bb4d0380d325127cce2294fd76ad95711ea2b1e4e7649fc9d4dd20",
+  "slug": "h200-average-rental-price-in-december-2026-above-6pt00",
+  "side": "BUY",
+  "out": "No",
+  "price": 0.33,
+  "usd": 80.19,
+  "shares": 243.0,
+  "ts": 1796455660,
+  "held": 511.0,
+  "heldUsd": 171.19,
+  "peak": 511.0,
+  "chip": "Exited",
+  "split": "",
+  "arrow": "\u2193",
+  "fills": [],
+  "id": 4
+ },
+ {
+  "a": "0x5a218c7ad04135830a45c41aaed7294df7809318",
+  "n": "balthazar",
+  "avatar": "https://polymarket-upload.s3.us-east-2.amazonaws.com/profile-image-1873784-90701920-ed3d-4d2c-bfee-9129b7f735a0.gif",
+  "t": "Will Bitcoin dip to $40,000 by December 31, 2026?",
+  "url": "https://polymarket.com/event/what-price-will-bitcoin-hit-before-2027/will-bitcoin-dip-to-40000-by-december-31-2026-593-522-842-874-931-776-991-167-531-959",
+  "img": "https://polymarket-upload.s3.us-east-2.amazonaws.com/BTC+fullsize.png",
+  "cid": "0x1e5564c1a2a6839cc2780a889437c63786a2c2ec5e95569b710ee659a3e8baa2",
+  "slug": "will-bitcoin-dip-to-40000-by-december-31-2026-593-522-842-874-931-776-991-167-531-959",
+  "side": "BUY",
+  "out": "Yes",
+  "price": 0.574,
+  "usd": 6.74,
+  "shares": 11.74,
+  "ts": 1796455646,
+  "held": 1251.21,
+  "heldUsd": 720.7,
+  "peak": 1251.21,
+  "chip": "First",
+  "split": "",
+  "arrow": "",
+  "fills": [],
+  "id": 5
+ },
+ {
+  "a": "0x9ad091ca2e8f1bd69f27662edcb49dceeaa5bf3d",
+  "n": "PaddyAlpha",
+  "avatar": "https://polymarket-upload.s3.us-east-2.amazonaws.com/profile-image-1240150-021c4d43-6f52-420d-a457-6c631c9d922d.gif",
+  "t": "Jensen Huang announced resignation or removal again by March 31, 2027?",
+  "url": "https://polymarket.com/event/jensen-huang-out-as-nvidia-ceo-again-byptptpt/jensen-huang-announced-resignation-or-removal-again-by-march-31-2027",
+  "img": "https://polymarket-upload.s3.us-east-2.amazonaws.com/will-jensen-huang-be-richest-person-on-december-31-iU8eWlv0KU_b.jpg",
+  "cid": "0x128e8e725fff25f7ab942cbdae8eca9ed287ea8efc6cfa1cc9b1230f2fca2162",
+  "slug": "jensen-huang-announced-resignation-or-removal-again-by-march-31-2027",
+  "side": "BUY",
+  "out": "Yes",
+  "price": 0.37,
+  "usd": 1.17,
+  "shares": 3.17,
+  "ts": 1796455595,
+  "held": 686.6,
+  "heldUsd": 257.47,
+  "peak": 686.6,
+  "chip": "With",
+  "split": "3/5",
+  "arrow": "",
+  "fills": [],
+  "id": 6
+ },
+ {
+  "a": "0x9ad091ca2e8f1bd69f27662edcb49dceeaa5bf3d",
+  "n": "PaddyAlpha",
+  "avatar": "https://polymarket-upload.s3.us-east-2.amazonaws.com/profile-image-1240150-021c4d43-6f52-420d-a457-6c631c9d922d.gif",
+  "t": "Jensen Huang announced resignation or removal again by December 31, 2027?",
+  "url": "https://polymarket.com/event/jensen-huang-out-as-nvidia-ceo-again-byptptpt/jensen-huang-announced-resignation-or-removal-again-by-december-31-2027",
+  "img": "https://polymarket-upload.s3.us-east-2.amazonaws.com/will-jensen-huang-be-richest-person-on-december-31-iU8eWlv0KU_b.jpg",
+  "cid": "0x648d2923c599233086a8b4aebf7755212c2c97a715e7994d88afc91c1d47fd7a",
+  "slug": "jensen-huang-announced-resignation-or-removal-again-by-december-31-2027",
+  "side": "BUY",
+  "out": "Yes",
+  "price": 0.52,
+  "usd": 51.34,
+  "shares": 98.74,
+  "ts": 1796455549,
+  "held": 779.91,
+  "heldUsd": 413.35,
+  "peak": 779.91,
+  "chip": "With",
+  "split": "4/7",
+  "arrow": "\u2193",
+  "fills": [],
+  "id": 7
+ },
+ {
+  "a": "0x7c3db723f1d4d8cb9c550095203b686cb11e5c6b",
+  "n": "Car",
+  "avatar": "https://polymarket-upload.s3.us-east-2.amazonaws.com/profile-image-501613-aa434e55-7732-41b1-9650-83a9d1d716ef.png",
+  "t": "Bitcoin Up or Down - December 5, 2:00AM-3:00AM ET",
+  "url": "https://polymarket.com/event/btc-updown-1h-1796454000",
+  "img": "https://polymarket-upload.s3.us-east-2.amazonaws.com/BTC+fullsize.png",
+  "cid": "0x0154d9a0f790419fcaabd42678bc41a6e2000000000000000000000000000000",
+  "slug": "btc-updown-1h-1796454000",
+  "side": "SELL",
+  "out": "Down",
+  "price": 0.3958,
+  "usd": 554.17,
+  "shares": 1399.97,
+  "ts": 1796455531,
+  "held": 634.3,
+  "heldUsd": 111.0,
+  "peak": 2008.7,
+  "chip": "Against",
+  "split": "1/1",
+  "arrow": "",
+  "fills": [
+   {
+    "ts": 1796455394,
+    "usd": 67.55,
+    "shares": 200.0,
+    "price": 0.34
+   },
+   {
+    "ts": 1796455414,
+    "usd": 63.56,
+    "shares": 200.0,
+    "price": 0.32
+   },
+   {
+    "ts": 1796455439,
+    "usd": 61.57,
+    "shares": 200.0,
+    "price": 0.31
+   },
+   {
+    "ts": 1796455486,
+    "usd": 26.29,
+    "shares": 65.72,
+    "price": 0.4
+   },
+   {
+    "ts": 1796455492,
+    "usd": 16.17,
+    "shares": 35.93,
+    "price": 0.45
+   },
+   {
+    "ts": 1796455492,
+    "usd": 11.86,
+    "shares": 26.35,
+    "price": 0.45
+   },
+   {
+    "ts": 1796455492,
+    "usd": 20.16,
+    "shares": 44.8,
+    "price": 0.45
+   },
+   {
+    "ts": 1796455492,
+    "usd": 41.81,
+    "shares": 92.9,
+    "price": 0.45
+   },
+   {
+    "ts": 1796455492,
+    "usd": 3.19,
+    "shares": 7.43,
+    "price": 0.43
+   },
+   {
+    "ts": 1796455492,
+    "usd": 24.01,
+    "shares": 55.84,
+    "price": 0.43
+   },
+   {
+    "ts": 1796455492,
+    "usd": 19.26,
+    "shares": 44.8,
+    "price": 0.43
+   },
+   {
+    "ts": 1796455492,
+    "usd": 1.0,
+    "shares": 2.33,
+    "price": 0.43
+   },
+   {
+    "ts": 1796455492,
+    "usd": 19.26,
+    "shares": 44.8,
+    "price": 0.43
+   },
+   {
+    "ts": 1796455492,
+    "usd": 19.26,
+    "shares": 44.8,
+    "price": 0.43
+   },
+   {
+    "ts": 1796455492,
+    "usd": 28.11,
+    "shares": 70.28,
+    "price": 0.4
+   },
+   {
+    "ts": 1796455492,
+    "usd": 25.6,
+    "shares": 64.0,
+    "price": 0.4
+   },
+   {
+    "ts": 1796455531,
+    "usd": 105.5,
+    "shares": 199.99,
+    "price": 0.53
+   }
+  ],
+  "id": 8
+ },
+ {
+  "a": "0x9ad091ca2e8f1bd69f27662edcb49dceeaa5bf3d",
+  "n": "PaddyAlpha",
+  "avatar": "https://polymarket-upload.s3.us-east-2.amazonaws.com/profile-image-1240150-021c4d43-6f52-420d-a457-6c631c9d922d.gif",
+  "t": "AI lab announces Riemann Hypothesis solution next?",
+  "url": "https://polymarket.com/event/which-millennium-prize-problem-will-ai-solve-next/will-the-riemann-hypothesis-be-the-next-millennium-prize-problem-solved-by-ai",
+  "img": "https://polymarket-upload.s3.us-east-2.amazonaws.com/will-a-millennium-prize-problem-be-solved-before-the-end-of-2025-o952nXYzhLWZ.jpg",
+  "cid": "0x73a0ebbe09bfe1cdbf0d4deb13f55742d15dd8803845099557aa3afd776804f7",
+  "slug": "will-the-riemann-hypothesis-be-the-next-millennium-prize-problem-solved-by-ai",
+  "side": "BUY",
+  "out": "No",
+  "price": 0.537,
+  "usd": 5.8,
+  "shares": 10.8,
+  "ts": 1796455507,
+  "held": 303.69,
+  "heldUsd": 167.94,
+  "peak": 482.87,
+  "chip": "Against",
+  "split": "3/4",
+  "arrow": "",
+  "fills": [],
+  "id": 9
+ },
+ {
+  "a": "0x5a218c7ad04135830a45c41aaed7294df7809318",
+  "n": "balthazar",
+  "avatar": "https://polymarket-upload.s3.us-east-2.amazonaws.com/profile-image-1873784-90701920-ed3d-4d2c-bfee-9129b7f735a0.gif",
+  "t": "Will the highest temperature in Karachi be 30\u00b0C on December 5?",
+  "url": "https://polymarket.com/event/highest-temperature-in-karachi-on-december-5-2026/highest-temperature-in-karachi-on-december-5-2026-30c",
+  "img": "https://polymarket-upload.s3.us-east-2.amazonaws.com/karachi-dcb1d7dafc.jpg",
+  "cid": "0x02d3a7bc6286c6937c183696b30f11f758000b00000000000000000000000600",
+  "slug": "highest-temperature-in-karachi-on-december-5-2026-30c",
+  "side": "BUY",
+  "out": "Yes",
+  "price": 0.035,
+  "usd": 7.0,
+  "shares": 200.0,
+  "ts": 1796455453,
+  "held": 200.0,
+  "heldUsd": 0.1,
+  "peak": 200.0,
+  "chip": "First",
+  "split": "",
+  "arrow": "\u2191",
+  "fills": [
+   {
+    "ts": 1796455453,
+    "usd": 3.0,
+    "shares": 100.0,
+    "price": 0.03
+   },
+   {
+    "ts": 1796455453,
+    "usd": 4.0,
+    "shares": 100.0,
+    "price": 0.04
+   }
+  ],
+  "id": 10
+ },
+ {
+  "a": "0xed107a85a4585a381e48c7f7ca4144909e7dd2e5",
+  "n": "elmcap2",
+  "avatar": "https://polymarket-upload.s3.us-east-2.amazonaws.com/profile-image-117964-8791146f-a44b-45e3-8e93-466d533a616f.png",
+  "t": "Another Fed rate hike in 2026?",
+  "url": "https://polymarket.com/event/another-fed-rate-hike-in-2026",
+  "img": "https://polymarket-upload.s3.us-east-2.amazonaws.com/will-the-fed-raise-interest-rates-in-2025-PQTEYZMvmAGr.jpg",
+  "cid": "0x9b1a03b41a1a68c209e9c3caf3d8af3f878420d6dbe8cb8afffd66049e73b114",
+  "slug": "another-fed-rate-hike-in-2026",
+  "side": "BUY",
+  "out": "Yes",
+  "price": 0.981,
+  "usd": 187.73,
+  "shares": 191.37,
+  "ts": 1796455360,
+  "held": 346995.15,
+  "heldUsd": 340575.74,
+  "peak": 346995.15,
+  "chip": "With",
+  "split": "2/3",
+  "arrow": "",
+  "fills": [],
+  "id": 11
+ },
+ {
+  "a": "0x0787a58e205a70320db638113fe8da18c8800ca3",
+  "n": "melonmanm",
+  "avatar": "",
+  "t": "Will the average Ornn H100 rental price in December 2026 be above $2.70?",
+  "url": "https://polymarket.com/event/h100-average-rental-price-in-december-2026/h100-average-rental-price-in-december-2026-above-2pt70",
+  "img": "https://polymarket-upload.s3.us-east-2.amazonaws.com/h100-e59121038c.jpg",
+  "cid": "0x761ceb9a1dbb258f8583e7ad91256293a7f1a1b35972f1a06e9778c449649450",
+  "slug": "h100-average-rental-price-in-december-2026-above-2pt70",
+  "side": "BUY",
+  "out": "Yes",
+  "price": 0.84,
+  "usd": 420.0,
+  "shares": 500.0,
+  "ts": 1796455357,
+  "held": 500.0,
+  "heldUsd": 425.0,
+  "peak": 500.0,
+  "chip": "First",
+  "split": "",
+  "arrow": "\u2191",
+  "fills": [],
+  "id": 12
+ },
+ {
   "a": "0x60a92c8620846d81f5ea17b0564e0d4b7c545a71",
   "n": "paddaa",
   "avatar": "https://polymarket-upload.s3.us-east-2.amazonaws.com/profile-image-3154451-d1120fcc-6e76-4148-b6a3-3622eebeee2e.jpeg",
@@ -15,13 +506,13 @@
   "shares": 28.6,
   "ts": 1796455328,
   "held": 6207.62,
-  "heldUsd": 5577.55,
+  "heldUsd": 5574.44,
   "peak": 6267.95,
   "chip": "Against",
   "split": "1/2",
   "arrow": "",
   "fills": [],
-  "id": 0
+  "id": 13
  },
  {
   "a": "0x5a218c7ad04135830a45c41aaed7294df7809318",
@@ -39,13 +530,13 @@
   "shares": 5.05,
   "ts": 1796455318,
   "held": 5.05,
-  "heldUsd": 4.0,
+  "heldUsd": 4.01,
   "peak": 35.05,
   "chip": "Against",
   "split": "1/1",
   "arrow": "\u2193",
   "fills": [],
-  "id": 1
+  "id": 14
  },
  {
   "a": "0x9ad091ca2e8f1bd69f27662edcb49dceeaa5bf3d",
@@ -69,7 +560,7 @@
   "split": "2/4",
   "arrow": "\u2193",
   "fills": [],
-  "id": 2
+  "id": 15
  },
  {
   "a": "0x7c3db723f1d4d8cb9c550095203b686cb11e5c6b",
@@ -86,9 +577,9 @@
   "usd": 228.7,
   "shares": 600.0,
   "ts": 1796455231,
-  "held": 1399.98,
-  "heldUsd": 468.99,
-  "peak": 1999.98,
+  "held": 634.3,
+  "heldUsd": 111.0,
+  "peak": 2008.7,
   "chip": "Against",
   "split": "1/1",
   "arrow": "",
@@ -136,7 +627,7 @@
     "price": 0.38
    }
   ],
-  "id": 3
+  "id": 16
  },
  {
   "a": "0xed107a85a4585a381e48c7f7ca4144909e7dd2e5",
@@ -153,14 +644,14 @@
   "usd": 1.33,
   "shares": 2.33,
   "ts": 1796455151,
-  "held": 822.2,
-  "heldUsd": 472.77,
-  "peak": 822.2,
+  "held": 971.34,
+  "heldUsd": 558.52,
+  "peak": 971.34,
   "chip": "First",
   "split": "",
   "arrow": "",
   "fills": [],
-  "id": 4
+  "id": 17
  },
  {
   "a": "0x7c3db723f1d4d8cb9c550095203b686cb11e5c6b",
@@ -197,7 +688,7 @@
     "price": 0.47
    }
   ],
-  "id": 5
+  "id": 18
  },
  {
   "a": "0x7c3db723f1d4d8cb9c550095203b686cb11e5c6b",
@@ -214,9 +705,9 @@
   "usd": 631.52,
   "shares": 1298.95,
   "ts": 1796455142,
-  "held": 1399.98,
-  "heldUsd": 468.99,
-  "peak": 1999.98,
+  "held": 634.3,
+  "heldUsd": 111.0,
+  "peak": 2008.7,
   "chip": "First",
   "split": "",
   "arrow": "",
@@ -354,7 +845,7 @@
     "price": 0.41
    }
   ],
-  "id": 6
+  "id": 19
  },
  {
   "a": "0xa8c63f775ddbbe66b56614191747def3021444e8",
@@ -372,13 +863,13 @@
   "shares": 859.95,
   "ts": 1796455094,
   "held": 4121.53,
-  "heldUsd": 3826.84,
+  "heldUsd": 3843.33,
   "peak": 4265.59,
   "chip": "With",
   "split": "5/7",
   "arrow": "\u2193",
   "fills": [],
-  "id": 7
+  "id": 20
  },
  {
   "a": "0x5a218c7ad04135830a45c41aaed7294df7809318",
@@ -395,9 +886,9 @@
   "usd": 58.75,
   "shares": 100.0,
   "ts": 1796455084,
-  "held": 1239.47,
-  "heldUsd": 712.08,
-  "peak": 1239.47,
+  "held": 1251.21,
+  "heldUsd": 720.7,
+  "peak": 1251.21,
   "chip": "First",
   "split": "",
   "arrow": "",
@@ -415,7 +906,7 @@
     "price": 0.584
    }
   ],
-  "id": 8
+  "id": 21
  },
  {
   "a": "0xed107a85a4585a381e48c7f7ca4144909e7dd2e5",
@@ -439,7 +930,7 @@
   "split": "3/6",
   "arrow": "",
   "fills": [],
-  "id": 9
+  "id": 22
  },
  {
   "a": "0xed107a85a4585a381e48c7f7ca4144909e7dd2e5",
@@ -456,9 +947,9 @@
   "usd": 269.77,
   "shares": 275.0,
   "ts": 1796455082,
-  "held": 346803.78,
-  "heldUsd": 340387.91,
-  "peak": 346803.78,
+  "held": 346995.15,
+  "heldUsd": 340575.74,
+  "peak": 346995.15,
   "chip": "With",
   "split": "2/3",
   "arrow": "",
@@ -482,7 +973,7 @@
     "price": 0.981
    }
   ],
-  "id": 10
+  "id": 23
  },
  {
   "a": "0xed107a85a4585a381e48c7f7ca4144909e7dd2e5",
@@ -506,7 +997,7 @@
   "split": "3/6",
   "arrow": "",
   "fills": [],
-  "id": 11
+  "id": 24
  },
  {
   "a": "0xed107a85a4585a381e48c7f7ca4144909e7dd2e5",
@@ -523,9 +1014,9 @@
   "usd": 759.19,
   "shares": 773.89,
   "ts": 1796454886,
-  "held": 346803.78,
-  "heldUsd": 340387.91,
-  "peak": 346803.78,
+  "held": 346995.15,
+  "heldUsd": 340575.74,
+  "peak": 346995.15,
   "chip": "With",
   "split": "2/3",
   "arrow": "",
@@ -549,7 +1040,7 @@
     "price": 0.981
    }
   ],
-  "id": 12
+  "id": 25
  },
  {
   "a": "0x5a218c7ad04135830a45c41aaed7294df7809318",
@@ -573,7 +1064,7 @@
   "split": "2/2",
   "arrow": "",
   "fills": [],
-  "id": 13
+  "id": 26
  },
  {
   "a": "0x5a218c7ad04135830a45c41aaed7294df7809318",
@@ -597,7 +1088,7 @@
   "split": "",
   "arrow": "\u2191",
   "fills": [],
-  "id": 14
+  "id": 27
  },
  {
   "a": "0x5a218c7ad04135830a45c41aaed7294df7809318",
@@ -621,7 +1112,7 @@
   "split": "",
   "arrow": "\u2193",
   "fills": [],
-  "id": 15
+  "id": 28
  },
  {
   "a": "0x5a218c7ad04135830a45c41aaed7294df7809318",
@@ -645,7 +1136,7 @@
   "split": "",
   "arrow": "\u2191",
   "fills": [],
-  "id": 16
+  "id": 29
  },
  {
   "a": "0x5a218c7ad04135830a45c41aaed7294df7809318",
@@ -663,13 +1154,13 @@
   "shares": 60.0,
   "ts": 1796454685,
   "held": 2.2,
-  "heldUsd": 1.75,
+  "heldUsd": 1.73,
   "peak": 60.0,
   "chip": "First",
   "split": "",
   "arrow": "\u2191",
   "fills": [],
-  "id": 17
+  "id": 30
  },
  {
   "a": "0x5a218c7ad04135830a45c41aaed7294df7809318",
@@ -687,13 +1178,13 @@
   "shares": 59.98,
   "ts": 1796454685,
   "held": 2.17,
-  "heldUsd": 2.14,
+  "heldUsd": 2.15,
   "peak": 59.98,
   "chip": "First",
   "split": "",
   "arrow": "\u2191",
   "fills": [],
-  "id": 18
+  "id": 31
  },
  {
   "a": "0x5a218c7ad04135830a45c41aaed7294df7809318",
@@ -717,7 +1208,7 @@
   "split": "",
   "arrow": "\u2191",
   "fills": [],
-  "id": 19
+  "id": 32
  },
  {
   "a": "0x5a218c7ad04135830a45c41aaed7294df7809318",
@@ -735,13 +1226,13 @@
   "shares": 59.99,
   "ts": 1796454685,
   "held": 1.82,
-  "heldUsd": 1.72,
+  "heldUsd": 1.73,
   "peak": 59.99,
   "chip": "First",
   "split": "",
   "arrow": "\u2191",
   "fills": [],
-  "id": 20
+  "id": 33
  },
  {
   "a": "0x5a218c7ad04135830a45c41aaed7294df7809318",
@@ -765,7 +1256,7 @@
   "split": "",
   "arrow": "\u2191",
   "fills": [],
-  "id": 21
+  "id": 34
  },
  {
   "a": "0x5a218c7ad04135830a45c41aaed7294df7809318",
@@ -789,7 +1280,7 @@
   "split": "",
   "arrow": "\u2193",
   "fills": [],
-  "id": 22
+  "id": 35
  },
  {
   "a": "0x5a218c7ad04135830a45c41aaed7294df7809318",
@@ -807,13 +1298,13 @@
   "shares": 50.0,
   "ts": 1796454685,
   "held": 50.38,
-  "heldUsd": 43.58,
+  "heldUsd": 43.07,
   "peak": 50.38,
   "chip": "Exited",
   "split": "",
   "arrow": "",
   "fills": [],
-  "id": 23
+  "id": 36
  },
  {
   "a": "0x5a218c7ad04135830a45c41aaed7294df7809318",
@@ -837,7 +1328,7 @@
   "split": "",
   "arrow": "\u2193",
   "fills": [],
-  "id": 24
+  "id": 37
  },
  {
   "a": "0x5a218c7ad04135830a45c41aaed7294df7809318",
@@ -861,7 +1352,7 @@
   "split": "",
   "arrow": "\u2191",
   "fills": [],
-  "id": 25
+  "id": 38
  },
  {
   "a": "0x5a218c7ad04135830a45c41aaed7294df7809318",
@@ -885,7 +1376,7 @@
   "split": "",
   "arrow": "\u2191",
   "fills": [],
-  "id": 26
+  "id": 39
  },
  {
   "a": "0xed107a85a4585a381e48c7f7ca4144909e7dd2e5",
@@ -909,7 +1400,7 @@
   "split": "3/6",
   "arrow": "",
   "fills": [],
-  "id": 27
+  "id": 40
  },
  {
   "a": "0xa8c63f775ddbbe66b56614191747def3021444e8",
@@ -933,7 +1424,7 @@
   "split": "",
   "arrow": "\u2191",
   "fills": [],
-  "id": 28
+  "id": 41
  },
  {
   "a": "0x7c3db723f1d4d8cb9c550095203b686cb11e5c6b",
@@ -950,9 +1441,9 @@
   "usd": 378.65,
   "shares": 699.8,
   "ts": 1796454593,
-  "held": 1399.98,
-  "heldUsd": 468.99,
-  "peak": 1999.98,
+  "held": 634.3,
+  "heldUsd": 111.0,
+  "peak": 2008.7,
   "chip": "First",
   "split": "",
   "arrow": "",
@@ -1000,7 +1491,7 @@
     "price": 0.57
    }
   ],
-  "id": 29
+  "id": 42
  },
  {
   "a": "0x9ad091ca2e8f1bd69f27662edcb49dceeaa5bf3d",
@@ -1017,14 +1508,14 @@
   "usd": 8.21,
   "shares": 22.18,
   "ts": 1796454479,
-  "held": 683.42,
-  "heldUsd": 256.28,
-  "peak": 683.42,
+  "held": 686.6,
+  "heldUsd": 257.47,
+  "peak": 686.6,
   "chip": "With",
   "split": "3/5",
   "arrow": "",
   "fills": [],
-  "id": 30
+  "id": 43
  },
  {
   "a": "0xed107a85a4585a381e48c7f7ca4144909e7dd2e5",
@@ -1041,9 +1532,9 @@
   "usd": 466.98,
   "shares": 819.26,
   "ts": 1796454361,
-  "held": 822.2,
-  "heldUsd": 472.77,
-  "peak": 822.2,
+  "held": 971.34,
+  "heldUsd": 558.52,
+  "peak": 971.34,
   "chip": "First",
   "split": "",
   "arrow": "",
@@ -1067,7 +1558,7 @@
     "price": 0.57
    }
   ],
-  "id": 31
+  "id": 44
  },
  {
   "a": "0x7c3db723f1d4d8cb9c550095203b686cb11e5c6b",
@@ -1085,13 +1576,13 @@
   "shares": 989.99,
   "ts": 1796454349,
   "held": 9213.82,
-  "heldUsd": 391.59,
+  "heldUsd": 340.91,
   "peak": 9213.82,
   "chip": "Against",
   "split": "2/3",
   "arrow": "",
   "fills": [],
-  "id": 32
+  "id": 45
  },
  {
   "a": "0x5a218c7ad04135830a45c41aaed7294df7809318",
@@ -1146,7 +1637,7 @@
     "price": 0.62
    }
   ],
-  "id": 33
+  "id": 46
  },
  {
   "a": "0x7c3db723f1d4d8cb9c550095203b686cb11e5c6b",
@@ -1164,13 +1655,13 @@
   "shares": 500.0,
   "ts": 1796454308,
   "held": 5750.0,
-  "heldUsd": 299.0,
+  "heldUsd": 296.12,
   "peak": 5750.0,
   "chip": "With",
   "split": "1/2",
   "arrow": "\u2193",
   "fills": [],
-  "id": 34
+  "id": 47
  },
  {
   "a": "0x5a218c7ad04135830a45c41aaed7294df7809318",
@@ -1187,9 +1678,9 @@
   "usd": 56.65,
   "shares": 100.0,
   "ts": 1796454305,
-  "held": 1239.47,
-  "heldUsd": 712.08,
-  "peak": 1239.47,
+  "held": 1251.21,
+  "heldUsd": 720.7,
+  "peak": 1251.21,
   "chip": "First",
   "split": "",
   "arrow": "",
@@ -1213,7 +1704,7 @@
     "price": 0.541
    }
   ],
-  "id": 35
+  "id": 48
  },
  {
   "a": "0xa8c63f775ddbbe66b56614191747def3021444e8",
@@ -1237,7 +1728,7 @@
   "split": "1/1",
   "arrow": "\u2193",
   "fills": [],
-  "id": 36
+  "id": 49
  },
  {
   "a": "0x5a218c7ad04135830a45c41aaed7294df7809318",
@@ -1261,7 +1752,7 @@
   "split": "",
   "arrow": "",
   "fills": [],
-  "id": 37
+  "id": 50
  },
  {
   "a": "0x5a218c7ad04135830a45c41aaed7294df7809318",
@@ -1285,7 +1776,7 @@
   "split": "",
   "arrow": "",
   "fills": [],
-  "id": 38
+  "id": 51
  },
  {
   "a": "0x5a218c7ad04135830a45c41aaed7294df7809318",
@@ -1309,7 +1800,7 @@
   "split": "",
   "arrow": "",
   "fills": [],
-  "id": 39
+  "id": 52
  },
  {
   "a": "0xed107a85a4585a381e48c7f7ca4144909e7dd2e5",
@@ -1333,7 +1824,7 @@
   "split": "5/6",
   "arrow": "",
   "fills": [],
-  "id": 40
+  "id": 53
  },
  {
   "a": "0xed107a85a4585a381e48c7f7ca4144909e7dd2e5",
@@ -1370,7 +1861,7 @@
     "price": 0.981
    }
   ],
-  "id": 41
+  "id": 54
  },
  {
   "a": "0x5a218c7ad04135830a45c41aaed7294df7809318",
@@ -1394,7 +1885,7 @@
   "split": "1/2",
   "arrow": "",
   "fills": [],
-  "id": 42
+  "id": 55
  },
  {
   "a": "0x5a218c7ad04135830a45c41aaed7294df7809318",
@@ -1431,7 +1922,7 @@
     "price": 0.04
    }
   ],
-  "id": 43
+  "id": 56
  },
  {
   "a": "0x5a218c7ad04135830a45c41aaed7294df7809318",
@@ -1474,7 +1965,7 @@
     "price": 0.97
    }
   ],
-  "id": 44
+  "id": 57
  },
  {
   "a": "0x5a218c7ad04135830a45c41aaed7294df7809318",
@@ -1517,7 +2008,7 @@
     "price": 0.997
    }
   ],
-  "id": 45
+  "id": 58
  },
  {
   "a": "0x5a218c7ad04135830a45c41aaed7294df7809318",
@@ -1541,7 +2032,7 @@
   "split": "",
   "arrow": "\u2191",
   "fills": [],
-  "id": 46
+  "id": 59
  },
  {
   "a": "0x5a218c7ad04135830a45c41aaed7294df7809318",
@@ -1565,7 +2056,7 @@
   "split": "",
   "arrow": "",
   "fills": [],
-  "id": 47
+  "id": 60
  },
  {
   "a": "0x5a218c7ad04135830a45c41aaed7294df7809318",
@@ -1589,7 +2080,7 @@
   "split": "",
   "arrow": "",
   "fills": [],
-  "id": 48
+  "id": 61
  },
  {
   "a": "0x5a218c7ad04135830a45c41aaed7294df7809318",
@@ -1613,7 +2104,7 @@
   "split": "",
   "arrow": "",
   "fills": [],
-  "id": 49
+  "id": 62
  },
  {
   "a": "0x5a218c7ad04135830a45c41aaed7294df7809318",
@@ -1637,7 +2128,7 @@
   "split": "",
   "arrow": "",
   "fills": [],
-  "id": 50
+  "id": 63
  },
  {
   "a": "0xed107a85a4585a381e48c7f7ca4144909e7dd2e5",
@@ -1654,9 +2145,9 @@
   "usd": 1517.13,
   "shares": 1545.01,
   "ts": 1796453882,
-  "held": 346803.78,
-  "heldUsd": 340387.91,
-  "peak": 346803.78,
+  "held": 346995.15,
+  "heldUsd": 340575.74,
+  "peak": 346995.15,
   "chip": "With",
   "split": "2/3",
   "arrow": "",
@@ -1704,7 +2195,7 @@
     "price": 0.981
    }
   ],
-  "id": 51
+  "id": 64
  },
  {
   "a": "0x60a92c8620846d81f5ea17b0564e0d4b7c545a71",
@@ -1722,13 +2213,13 @@
   "shares": 447.38,
   "ts": 1796453792,
   "held": 1921.9,
-  "heldUsd": 345.94,
+  "heldUsd": 336.33,
   "peak": 1921.9,
   "chip": "With",
   "split": "2/3",
   "arrow": "\u2191",
   "fills": [],
-  "id": 52
+  "id": 65
  },
  {
   "a": "0xed107a85a4585a381e48c7f7ca4144909e7dd2e5",
@@ -1777,7 +2268,7 @@
     "price": 0.992
    }
   ],
-  "id": 53
+  "id": 66
  },
  {
   "a": "0x5a218c7ad04135830a45c41aaed7294df7809318",
@@ -1801,7 +2292,7 @@
   "split": "",
   "arrow": "",
   "fills": [],
-  "id": 54
+  "id": 67
  },
  {
   "a": "0x5a218c7ad04135830a45c41aaed7294df7809318",
@@ -1825,7 +2316,7 @@
   "split": "",
   "arrow": "",
   "fills": [],
-  "id": 55
+  "id": 68
  },
  {
   "a": "0x5a218c7ad04135830a45c41aaed7294df7809318",
@@ -1849,7 +2340,7 @@
   "split": "",
   "arrow": "",
   "fills": [],
-  "id": 56
+  "id": 69
  },
  {
   "a": "0x5a218c7ad04135830a45c41aaed7294df7809318",
@@ -1873,7 +2364,7 @@
   "split": "",
   "arrow": "",
   "fills": [],
-  "id": 57
+  "id": 70
  },
  {
   "a": "0x5a218c7ad04135830a45c41aaed7294df7809318",
@@ -1897,7 +2388,7 @@
   "split": "",
   "arrow": "",
   "fills": [],
-  "id": 58
+  "id": 71
  },
  {
   "a": "0xed107a85a4585a381e48c7f7ca4144909e7dd2e5",
@@ -1921,7 +2412,7 @@
   "split": "3/6",
   "arrow": "",
   "fills": [],
-  "id": 59
+  "id": 72
  },
  {
   "a": "0x5a218c7ad04135830a45c41aaed7294df7809318",
@@ -1958,7 +2449,7 @@
     "price": 0.9945
    }
   ],
-  "id": 60
+  "id": 73
  },
  {
   "a": "0x5a218c7ad04135830a45c41aaed7294df7809318",
@@ -1995,7 +2486,7 @@
     "price": 0.34
    }
   ],
-  "id": 61
+  "id": 74
  },
  {
   "a": "0x5a218c7ad04135830a45c41aaed7294df7809318",
@@ -2032,7 +2523,7 @@
     "price": 0.998
    }
   ],
-  "id": 62
+  "id": 75
  },
  {
   "a": "0x5a218c7ad04135830a45c41aaed7294df7809318",
@@ -2069,7 +2560,7 @@
     "price": 0.997
    }
   ],
-  "id": 63
+  "id": 76
  },
  {
   "a": "0x5a218c7ad04135830a45c41aaed7294df7809318",
@@ -2106,7 +2597,7 @@
     "price": 0.998
    }
   ],
-  "id": 64
+  "id": 77
  },
  {
   "a": "0x5a218c7ad04135830a45c41aaed7294df7809318",
@@ -2143,7 +2634,7 @@
     "price": 0.63
    }
   ],
-  "id": 65
+  "id": 78
  },
  {
   "a": "0x5a218c7ad04135830a45c41aaed7294df7809318",
@@ -2167,7 +2658,7 @@
   "split": "1/2",
   "arrow": "",
   "fills": [],
-  "id": 66
+  "id": 79
  },
  {
   "a": "0x5a218c7ad04135830a45c41aaed7294df7809318",
@@ -2184,14 +2675,14 @@
   "usd": 12.12,
   "shares": 20.72,
   "ts": 1796453674,
-  "held": 1239.47,
-  "heldUsd": 712.08,
-  "peak": 1239.47,
+  "held": 1251.21,
+  "heldUsd": 720.7,
+  "peak": 1251.21,
   "chip": "First",
   "split": "",
   "arrow": "",
   "fills": [],
-  "id": 67
+  "id": 80
  },
  {
   "a": "0x5a218c7ad04135830a45c41aaed7294df7809318",
@@ -2215,7 +2706,7 @@
   "split": "",
   "arrow": "\u2191",
   "fills": [],
-  "id": 68
+  "id": 81
  },
  {
   "a": "0x5a218c7ad04135830a45c41aaed7294df7809318",
@@ -2233,13 +2724,13 @@
   "shares": 29.96,
   "ts": 1796453581,
   "held": 30.52,
-  "heldUsd": 29.94,
+  "heldUsd": 29.93,
   "peak": 30.52,
   "chip": "First",
   "split": "",
   "arrow": "",
   "fills": [],
-  "id": 69
+  "id": 82
  },
  {
   "a": "0x5a218c7ad04135830a45c41aaed7294df7809318",
@@ -2263,7 +2754,7 @@
   "split": "",
   "arrow": "",
   "fills": [],
-  "id": 70
+  "id": 83
  },
  {
   "a": "0x5a218c7ad04135830a45c41aaed7294df7809318",
@@ -2287,7 +2778,7 @@
   "split": "",
   "arrow": "",
   "fills": [],
-  "id": 71
+  "id": 84
  },
  {
   "a": "0x5a218c7ad04135830a45c41aaed7294df7809318",
@@ -2336,7 +2827,7 @@
     "price": 0.48
    }
   ],
-  "id": 72
+  "id": 85
  },
  {
   "a": "0x5a218c7ad04135830a45c41aaed7294df7809318",
@@ -2385,7 +2876,7 @@
     "price": 0.5618
    }
   ],
-  "id": 73
+  "id": 86
  },
  {
   "a": "0xed107a85a4585a381e48c7f7ca4144909e7dd2e5",
@@ -2402,9 +2893,9 @@
   "usd": 98.83,
   "shares": 100.64,
   "ts": 1796453515,
-  "held": 346803.78,
-  "heldUsd": 340387.91,
-  "peak": 346803.78,
+  "held": 346995.15,
+  "heldUsd": 340575.74,
+  "peak": 346995.15,
   "chip": "With",
   "split": "2/3",
   "arrow": "",
@@ -2446,7 +2937,7 @@
     "price": 0.982
    }
   ],
-  "id": 74
+  "id": 87
  },
  {
   "a": "0x5a218c7ad04135830a45c41aaed7294df7809318",
@@ -2513,7 +3004,7 @@
     "price": 0.75
    }
   ],
-  "id": 75
+  "id": 88
  },
  {
   "a": "0x5a218c7ad04135830a45c41aaed7294df7809318",
@@ -2580,7 +3071,7 @@
     "price": 0.34
    }
   ],
-  "id": 76
+  "id": 89
  },
  {
   "a": "0x5a218c7ad04135830a45c41aaed7294df7809318",
@@ -2604,7 +3095,7 @@
   "split": "2/3",
   "arrow": "",
   "fills": [],
-  "id": 77
+  "id": 90
  },
  {
   "a": "0x5a218c7ad04135830a45c41aaed7294df7809318",
@@ -2628,7 +3119,7 @@
   "split": "2/3",
   "arrow": "\u2193",
   "fills": [],
-  "id": 78
+  "id": 91
  },
  {
   "a": "0xed107a85a4585a381e48c7f7ca4144909e7dd2e5",
@@ -2652,7 +3143,7 @@
   "split": "5/6",
   "arrow": "",
   "fills": [],
-  "id": 79
+  "id": 92
  },
  {
   "a": "0x5a218c7ad04135830a45c41aaed7294df7809318",
@@ -2676,7 +3167,7 @@
   "split": "",
   "arrow": "",
   "fills": [],
-  "id": 80
+  "id": 93
  },
  {
   "a": "0x5a218c7ad04135830a45c41aaed7294df7809318",
@@ -2700,7 +3191,7 @@
   "split": "",
   "arrow": "",
   "fills": [],
-  "id": 81
+  "id": 94
  },
  {
   "a": "0x0787a58e205a70320db638113fe8da18c8800ca3",
@@ -2724,7 +3215,7 @@
   "split": "2/3",
   "arrow": "",
   "fills": [],
-  "id": 82
+  "id": 95
  },
  {
   "a": "0xed107a85a4585a381e48c7f7ca4144909e7dd2e5",
@@ -2741,9 +3232,9 @@
   "usd": 292.01,
   "shares": 297.36,
   "ts": 1796453291,
-  "held": 346803.78,
-  "heldUsd": 340387.91,
-  "peak": 346803.78,
+  "held": 346995.15,
+  "heldUsd": 340575.74,
+  "peak": 346995.15,
   "chip": "With",
   "split": "2/3",
   "arrow": "",
@@ -2761,7 +3252,7 @@
     "price": 0.982
    }
   ],
-  "id": 83
+  "id": 96
  },
  {
   "a": "0xed107a85a4585a381e48c7f7ca4144909e7dd2e5",
@@ -2804,7 +3295,7 @@
     "price": 0.992
    }
   ],
-  "id": 84
+  "id": 97
  },
  {
   "a": "0x5a218c7ad04135830a45c41aaed7294df7809318",
@@ -2821,9 +3312,9 @@
   "usd": 60.45,
   "shares": 100.0,
   "ts": 1796453278,
-  "held": 1239.47,
-  "heldUsd": 712.08,
-  "peak": 1239.47,
+  "held": 1251.21,
+  "heldUsd": 720.7,
+  "peak": 1251.21,
   "chip": "First",
   "split": "",
   "arrow": "",
@@ -2841,7 +3332,7 @@
     "price": 0.583
    }
   ],
-  "id": 85
+  "id": 98
  },
  {
   "a": "0x5a218c7ad04135830a45c41aaed7294df7809318",
@@ -2859,13 +3350,13 @@
   "shares": 30.0,
   "ts": 1796453224,
   "held": 0.27,
-  "heldUsd": 0.04,
+  "heldUsd": 0.14,
   "peak": 150.0,
   "chip": "First",
   "split": "",
   "arrow": "\u2191",
   "fills": [],
-  "id": 86
+  "id": 99
  },
  {
   "a": "0x5a218c7ad04135830a45c41aaed7294df7809318",
@@ -2908,7 +3399,7 @@
     "price": 0.9378
    }
   ],
-  "id": 87
+  "id": 100
  },
  {
   "a": "0x5a218c7ad04135830a45c41aaed7294df7809318",
@@ -2945,7 +3436,7 @@
     "price": 0.643
    }
   ],
-  "id": 88
+  "id": 101
  },
  {
   "a": "0x5a218c7ad04135830a45c41aaed7294df7809318",
@@ -2969,7 +3460,7 @@
   "split": "",
   "arrow": "",
   "fills": [],
-  "id": 89
+  "id": 102
  },
  {
   "a": "0x5a218c7ad04135830a45c41aaed7294df7809318",
@@ -2993,7 +3484,7 @@
   "split": "",
   "arrow": "",
   "fills": [],
-  "id": 90
+  "id": 103
  },
  {
   "a": "0x5a218c7ad04135830a45c41aaed7294df7809318",
@@ -3017,7 +3508,7 @@
   "split": "",
   "arrow": "",
   "fills": [],
-  "id": 91
+  "id": 104
  },
  {
   "a": "0x5a218c7ad04135830a45c41aaed7294df7809318",
@@ -3041,7 +3532,7 @@
   "split": "",
   "arrow": "",
   "fills": [],
-  "id": 92
+  "id": 105
  },
  {
   "a": "0x5a218c7ad04135830a45c41aaed7294df7809318",
@@ -3065,7 +3556,7 @@
   "split": "",
   "arrow": "",
   "fills": [],
-  "id": 93
+  "id": 106
  },
  {
   "a": "0x5a218c7ad04135830a45c41aaed7294df7809318",
@@ -3102,7 +3593,7 @@
     "price": 0.901
    }
   ],
-  "id": 94
+  "id": 107
  },
  {
   "a": "0x9ad091ca2e8f1bd69f27662edcb49dceeaa5bf3d",
@@ -3119,14 +3610,14 @@
   "usd": 54.17,
   "shares": 104.17,
   "ts": 1796453059,
-  "held": 681.17,
-  "heldUsd": 361.02,
-  "peak": 714.99,
+  "held": 779.91,
+  "heldUsd": 413.35,
+  "peak": 779.91,
   "chip": "With",
   "split": "4/7",
   "arrow": "\u2193",
   "fills": [],
-  "id": 95
+  "id": 108
  },
  {
   "a": "0xed107a85a4585a381e48c7f7ca4144909e7dd2e5",
@@ -3143,14 +3634,14 @@
   "usd": 19.64,
   "shares": 20.0,
   "ts": 1796453017,
-  "held": 346803.78,
-  "heldUsd": 340387.91,
-  "peak": 346803.78,
+  "held": 346995.15,
+  "heldUsd": 340575.74,
+  "peak": 346995.15,
   "chip": "With",
   "split": "2/3",
   "arrow": "",
   "fills": [],
-  "id": 96
+  "id": 109
  },
  {
   "a": "0xed107a85a4585a381e48c7f7ca4144909e7dd2e5",
@@ -3174,7 +3665,7 @@
   "split": "5/6",
   "arrow": "",
   "fills": [],
-  "id": 97
+  "id": 110
  },
  {
   "a": "0x0787a58e205a70320db638113fe8da18c8800ca3",
@@ -3191,14 +3682,14 @@
   "usd": 82.5,
   "shares": 250.0,
   "ts": 1796452978,
-  "held": 268.0,
-  "heldUsd": 89.78,
-  "peak": 268.0,
+  "held": 511.0,
+  "heldUsd": 171.19,
+  "peak": 511.0,
   "chip": "Exited",
   "split": "",
   "arrow": "\u2193",
   "fills": [],
-  "id": 98
+  "id": 111
  },
  {
   "a": "0x0787a58e205a70320db638113fe8da18c8800ca3",
@@ -3222,7 +3713,7 @@
   "split": "1/1",
   "arrow": "",
   "fills": [],
-  "id": 99
+  "id": 112
  },
  {
   "a": "0x0787a58e205a70320db638113fe8da18c8800ca3",
@@ -3246,7 +3737,7 @@
   "split": "",
   "arrow": "",
   "fills": [],
-  "id": 100
+  "id": 113
  },
  {
   "a": "0x7c3db723f1d4d8cb9c550095203b686cb11e5c6b",
@@ -3270,7 +3761,7 @@
   "split": "5/5",
   "arrow": "",
   "fills": [],
-  "id": 101
+  "id": 114
  },
  {
   "a": "0x9ad091ca2e8f1bd69f27662edcb49dceeaa5bf3d",
@@ -3294,7 +3785,7 @@
   "split": "7/13",
   "arrow": "",
   "fills": [],
-  "id": 102
+  "id": 115
  },
  {
   "a": "0xed107a85a4585a381e48c7f7ca4144909e7dd2e5",
@@ -3318,7 +3809,7 @@
   "split": "3/6",
   "arrow": "",
   "fills": [],
-  "id": 103
+  "id": 116
  },
  {
   "a": "0xed107a85a4585a381e48c7f7ca4144909e7dd2e5",
@@ -3335,9 +3826,9 @@
   "usd": 2541.65,
   "shares": 2588.24,
   "ts": 1796452685,
-  "held": 346803.78,
-  "heldUsd": 340387.91,
-  "peak": 346803.78,
+  "held": 346995.15,
+  "heldUsd": 340575.74,
+  "peak": 346995.15,
   "chip": "With",
   "split": "2/3",
   "arrow": "",
@@ -3373,7 +3864,7 @@
     "price": 0.982
    }
   ],
-  "id": 104
+  "id": 117
  },
  {
   "a": "0xed107a85a4585a381e48c7f7ca4144909e7dd2e5",
@@ -3422,7 +3913,7 @@
     "price": 0.992
    }
   ],
-  "id": 105
+  "id": 118
  },
  {
   "a": "0xed107a85a4585a381e48c7f7ca4144909e7dd2e5",
@@ -3445,350 +3936,6 @@
   "chip": "Against",
   "split": "3/6",
   "arrow": "",
-  "fills": [],
-  "id": 106
- },
- {
-  "a": "0x7c3db723f1d4d8cb9c550095203b686cb11e5c6b",
-  "n": "Car",
-  "avatar": "https://polymarket-upload.s3.us-east-2.amazonaws.com/profile-image-501613-aa434e55-7732-41b1-9650-83a9d1d716ef.png",
-  "t": "Will Bitcoin dip to $15,000 by December 31, 2026?",
-  "url": "https://polymarket.com/event/what-price-will-bitcoin-hit-before-2027/will-bitcoin-dip-to-15000-by-december-31-2026-416-954-417-853-885-363-335-458-585-275-615-269-479-379-516-218-918-374-598-429-212",
-  "img": "https://polymarket-upload.s3.us-east-2.amazonaws.com/BTC+fullsize.png",
-  "cid": "0xa885bfe10688056a9d0f4e9a1523bfa18f66fda065f0400d714ba54776083713",
-  "slug": "will-bitcoin-dip-to-15000-by-december-31-2026-416-954-417-853-885-363-335-458-585-275-615-269-479-379-516-218-918-374-598-429-212",
-  "side": "BUY",
-  "out": "Yes",
-  "price": 0.05,
-  "usd": 12.5,
-  "shares": 250.0,
-  "ts": 1796452616,
-  "held": 5750.0,
-  "heldUsd": 299.0,
-  "peak": 5750.0,
-  "chip": "With",
-  "split": "1/2",
-  "arrow": "\u2193",
-  "fills": [],
-  "id": 107
- },
- {
-  "a": "0x5a218c7ad04135830a45c41aaed7294df7809318",
-  "n": "balthazar",
-  "avatar": "https://polymarket-upload.s3.us-east-2.amazonaws.com/profile-image-1873784-90701920-ed3d-4d2c-bfee-9129b7f735a0.gif",
-  "t": "Will Apple be the largest company by market cap end of January 2027?",
-  "url": "https://polymarket.com/event/largest-company-end-of-january-2027/will-apple-be-the-largest-company-in-the-world-by-market-cap-on-january-31-2027",
-  "img": "https://polymarket-upload.s3.us-east-2.amazonaws.com/will-apple-be-the-largest-company-in-the-world-by-market-cap-on-december-31-pbFWqs73s_IJ.png",
-  "cid": "0x021e8e749f6b578be3a0b9036a88f811a1008000000000000000000000000000",
-  "slug": "will-apple-be-the-largest-company-in-the-world-by-market-cap-on-january-31-2027",
-  "side": "BUY",
-  "out": "No",
-  "price": 0.3029,
-  "usd": 21.2,
-  "shares": 70.0,
-  "ts": 1796452585,
-  "held": 0.0,
-  "heldUsd": 0.0,
-  "peak": 70.0,
-  "chip": "Exited",
-  "split": "",
-  "arrow": "",
-  "fills": [
-   {
-    "ts": 1796452585,
-    "usd": 2.9,
-    "shares": 10.0,
-    "price": 0.28
-   },
-   {
-    "ts": 1796452585,
-    "usd": 9.0,
-    "shares": 30.0,
-    "price": 0.3
-   },
-   {
-    "ts": 1796452585,
-    "usd": 9.3,
-    "shares": 30.0,
-    "price": 0.31
-   }
-  ],
-  "id": 108
- },
- {
-  "a": "0x5a218c7ad04135830a45c41aaed7294df7809318",
-  "n": "balthazar",
-  "avatar": "https://polymarket-upload.s3.us-east-2.amazonaws.com/profile-image-1873784-90701920-ed3d-4d2c-bfee-9129b7f735a0.gif",
-  "t": "Will Alphabet be the largest company by market cap end of January 2027?",
-  "url": "https://polymarket.com/event/largest-company-end-of-january-2027/will-alphabet-be-the-largest-company-in-the-world-by-market-cap-on-january-31-2027",
-  "img": "https://polymarket-upload.s3.us-east-2.amazonaws.com/will-alphabet-be-the-largest-company-in-the-world-by-market-cap-on-december-31-lEzVRf5o__Mf.png",
-  "cid": "0x021e8e749f6b578be3a0b9036a88f811a1008000000000000000000000000100",
-  "slug": "will-alphabet-be-the-largest-company-in-the-world-by-market-cap-on-january-31-2027",
-  "side": "BUY",
-  "out": "No",
-  "price": 0.9715,
-  "usd": 66.6,
-  "shares": 68.56,
-  "ts": 1796452585,
-  "held": 0.0,
-  "heldUsd": 0.0,
-  "peak": 68.56,
-  "chip": "First",
-  "split": "",
-  "arrow": "",
-  "fills": [],
-  "id": 109
- },
- {
-  "a": "0x5a218c7ad04135830a45c41aaed7294df7809318",
-  "n": "balthazar",
-  "avatar": "https://polymarket-upload.s3.us-east-2.amazonaws.com/profile-image-1873784-90701920-ed3d-4d2c-bfee-9129b7f735a0.gif",
-  "t": "Will NVIDIA be the largest company by market cap end of January 2027?",
-  "url": "https://polymarket.com/event/largest-company-end-of-january-2027/will-nvidia-be-the-largest-company-in-the-world-by-market-cap-on-january-31-2027",
-  "img": "https://polymarket-upload.s3.us-east-2.amazonaws.com/will-nvidia-be-the-largest-company-in-the-world-by-market-cap-on-december-31-g6lIgsIlD7lN.jpg",
-  "cid": "0x021e8e749f6b578be3a0b9036a88f811a1008000000000000000000000000200",
-  "slug": "will-nvidia-be-the-largest-company-in-the-world-by-market-cap-on-january-31-2027",
-  "side": "BUY",
-  "out": "No",
-  "price": 0.9428,
-  "usd": 66.0,
-  "shares": 70.0,
-  "ts": 1796452585,
-  "held": 0.0,
-  "heldUsd": 0.0,
-  "peak": 70.0,
-  "chip": "Exited",
-  "split": "",
-  "arrow": "",
-  "fills": [],
-  "id": 110
- },
- {
-  "a": "0x5a218c7ad04135830a45c41aaed7294df7809318",
-  "n": "balthazar",
-  "avatar": "https://polymarket-upload.s3.us-east-2.amazonaws.com/profile-image-1873784-90701920-ed3d-4d2c-bfee-9129b7f735a0.gif",
-  "t": "Will SpaceX be the largest company by market cap end of January 2027?",
-  "url": "https://polymarket.com/event/largest-company-end-of-january-2027/will-spacex-be-the-largest-company-in-the-world-by-market-cap-on-january-31-2027",
-  "img": "https://polymarket-upload.s3.us-east-2.amazonaws.com/will-spacex-be-the-largest-company-in-the-world-by-market-cap-on-december-31-vHjnAuIpSV4w.png",
-  "cid": "0x021e8e749f6b578be3a0b9036a88f811a1008000000000000000000000000500",
-  "slug": "will-spacex-be-the-largest-company-in-the-world-by-market-cap-on-january-31-2027",
-  "side": "BUY",
-  "out": "No",
-  "price": 0.9619,
-  "usd": 66.23,
-  "shares": 68.85,
-  "ts": 1796452585,
-  "held": 0.0,
-  "heldUsd": 0.0,
-  "peak": 68.85,
-  "chip": "First",
-  "split": "",
-  "arrow": "",
-  "fills": [],
-  "id": 111
- },
- {
-  "a": "0x5a218c7ad04135830a45c41aaed7294df7809318",
-  "n": "balthazar",
-  "avatar": "https://polymarket-upload.s3.us-east-2.amazonaws.com/profile-image-1873784-90701920-ed3d-4d2c-bfee-9129b7f735a0.gif",
-  "t": "Will Anthropic be the largest company by market cap end of January 2027?",
-  "url": "https://polymarket.com/event/largest-company-end-of-january-2027/will-anthropic-be-the-largest-company-in-the-world-by-market-cap-on-january-31-2027",
-  "img": "https://polymarket-upload.s3.us-east-2.amazonaws.com/anthropic-ipo-closing-market-cap-jdfele1g0krx.png",
-  "cid": "0x021e8e749f6b578be3a0b9036a88f811a1008000000000000000000000000700",
-  "slug": "will-anthropic-be-the-largest-company-in-the-world-by-market-cap-on-january-31-2027",
-  "side": "BUY",
-  "out": "No",
-  "price": 0.9905,
-  "usd": 25.75,
-  "shares": 26.0,
-  "ts": 1796452585,
-  "held": 0.0,
-  "heldUsd": 0.0,
-  "peak": 26.0,
-  "chip": "First",
-  "split": "",
-  "arrow": "",
-  "fills": [],
-  "id": 112
- },
- {
-  "a": "0x5a218c7ad04135830a45c41aaed7294df7809318",
-  "n": "balthazar",
-  "avatar": "https://polymarket-upload.s3.us-east-2.amazonaws.com/profile-image-1873784-90701920-ed3d-4d2c-bfee-9129b7f735a0.gif",
-  "t": "Will Tesla be the largest company by market cap end of January 2027?",
-  "url": "https://polymarket.com/event/largest-company-end-of-january-2027/will-tesla-be-the-largest-company-in-the-world-by-market-cap-on-january-31-2027",
-  "img": "https://polymarket-upload.s3.us-east-2.amazonaws.com/will-tesla-be-the-largest-company-in-the-world-by-market-cap-on-december-31-tu4lToXGy3zn.png",
-  "cid": "0x021e8e749f6b578be3a0b9036a88f811a1008000000000000000000000000800",
-  "slug": "will-tesla-be-the-largest-company-in-the-world-by-market-cap-on-january-31-2027",
-  "side": "BUY",
-  "out": "No",
-  "price": 0.9619,
-  "usd": 19.24,
-  "shares": 20.0,
-  "ts": 1796452585,
-  "held": 0.0,
-  "heldUsd": 0.0,
-  "peak": 20.0,
-  "chip": "First",
-  "split": "",
-  "arrow": "",
-  "fills": [],
-  "id": 113
- },
- {
-  "a": "0x5a218c7ad04135830a45c41aaed7294df7809318",
-  "n": "balthazar",
-  "avatar": "https://polymarket-upload.s3.us-east-2.amazonaws.com/profile-image-1873784-90701920-ed3d-4d2c-bfee-9129b7f735a0.gif",
-  "t": "Will the highest temperature in Taipei be 33\u00b0C on December 5?",
-  "url": "https://polymarket.com/event/highest-temperature-in-taipei-on-december-5-2026/highest-temperature-in-taipei-on-december-5-2026-33c",
-  "img": "https://polymarket-upload.s3.us-east-2.amazonaws.com/taipei-06ae1cc294.jpg",
-  "cid": "0x02173ea1e5b10006f15f6deec2c0717d85000b00000000000000000000000800",
-  "slug": "highest-temperature-in-taipei-on-december-5-2026-33c",
-  "side": "BUY",
-  "out": "No",
-  "price": 0.9901,
-  "usd": 50.81,
-  "shares": 51.31,
-  "ts": 1796452235,
-  "held": 0.0,
-  "heldUsd": 0.0,
-  "peak": 51.31,
-  "chip": "Exited",
-  "split": "",
-  "arrow": "",
-  "fills": [
-   {
-    "ts": 1796452234,
-    "usd": 19.8,
-    "shares": 20.0,
-    "price": 0.99
-   },
-   {
-    "ts": 1796452235,
-    "usd": 31.0,
-    "shares": 31.31,
-    "price": 0.99
-   }
-  ],
-  "id": 114
- },
- {
-  "a": "0x5a218c7ad04135830a45c41aaed7294df7809318",
-  "n": "balthazar",
-  "avatar": "https://polymarket-upload.s3.us-east-2.amazonaws.com/profile-image-1873784-90701920-ed3d-4d2c-bfee-9129b7f735a0.gif",
-  "t": "Will the highest temperature in Taipei be 34\u00b0C on December 5?",
-  "url": "https://polymarket.com/event/highest-temperature-in-taipei-on-december-5-2026/highest-temperature-in-taipei-on-december-5-2026-34c",
-  "img": "https://polymarket-upload.s3.us-east-2.amazonaws.com/taipei-06ae1cc294.jpg",
-  "cid": "0x02173ea1e5b10006f15f6deec2c0717d85000b00000000000000000000000900",
-  "slug": "highest-temperature-in-taipei-on-december-5-2026-34c",
-  "side": "BUY",
-  "out": "No",
-  "price": 0.999,
-  "usd": 29.16,
-  "shares": 29.19,
-  "ts": 1796452235,
-  "held": 0.0,
-  "heldUsd": 0.0,
-  "peak": 29.19,
-  "chip": "First",
-  "split": "",
-  "arrow": "",
-  "fills": [],
-  "id": 115
- },
- {
-  "a": "0x5a218c7ad04135830a45c41aaed7294df7809318",
-  "n": "balthazar",
-  "avatar": "https://polymarket-upload.s3.us-east-2.amazonaws.com/profile-image-1873784-90701920-ed3d-4d2c-bfee-9129b7f735a0.gif",
-  "t": "Will world GDP growth be 3.3% in 2026?",
-  "url": "https://polymarket.com/event/2026-world-gdp-growth/will-world-gdp-growth-be-3pt3-in-2026",
-  "img": "https://polymarket-upload.s3.us-east-2.amazonaws.com/2026-world-gdp-growth-pDzq521t-cVH.png",
-  "cid": "0xb8e453f1147b9ed4b0303476ca53d065137dee9ab0286e9b281e1c9eb1e3b627",
-  "slug": "will-world-gdp-growth-be-3pt3-in-2026",
-  "side": "BUY",
-  "out": "No",
-  "price": 0.779,
-  "usd": 7.79,
-  "shares": 10.0,
-  "ts": 1796452231,
-  "held": 5.05,
-  "heldUsd": 4.0,
-  "peak": 35.05,
-  "chip": "Against",
-  "split": "1/1",
-  "arrow": "\u2193",
-  "fills": [],
-  "id": 116
- },
- {
-  "a": "0xed107a85a4585a381e48c7f7ca4144909e7dd2e5",
-  "n": "elmcap2",
-  "avatar": "https://polymarket-upload.s3.us-east-2.amazonaws.com/profile-image-117964-8791146f-a44b-45e3-8e93-466d533a616f.png",
-  "t": "Another Fed rate hike in 2026?",
-  "url": "https://polymarket.com/event/another-fed-rate-hike-in-2026",
-  "img": "https://polymarket-upload.s3.us-east-2.amazonaws.com/will-the-fed-raise-interest-rates-in-2025-PQTEYZMvmAGr.jpg",
-  "cid": "0x9b1a03b41a1a68c209e9c3caf3d8af3f878420d6dbe8cb8afffd66049e73b114",
-  "slug": "another-fed-rate-hike-in-2026",
-  "side": "BUY",
-  "out": "Yes",
-  "price": 0.982,
-  "usd": 1.37,
-  "shares": 1.4,
-  "ts": 1796452147,
-  "held": 346803.78,
-  "heldUsd": 340387.91,
-  "peak": 346803.78,
-  "chip": "With",
-  "split": "2/3",
-  "arrow": "",
-  "fills": [],
-  "id": 117
- },
- {
-  "a": "0x9ad091ca2e8f1bd69f27662edcb49dceeaa5bf3d",
-  "n": "PaddyAlpha",
-  "avatar": "https://polymarket-upload.s3.us-east-2.amazonaws.com/profile-image-1240150-021c4d43-6f52-420d-a457-6c631c9d922d.gif",
-  "t": "Jensen Huang announced resignation or removal again by December 31, 2026?",
-  "url": "https://polymarket.com/event/jensen-huang-out-as-nvidia-ceo-again-byptptpt/jensen-huang-announced-resignation-or-removal-again-by-december-31-2026",
-  "img": "https://polymarket-upload.s3.us-east-2.amazonaws.com/will-jensen-huang-be-richest-person-on-december-31-iU8eWlv0KU_b.jpg",
-  "cid": "0x602bf4a63f17aaccf05e62a9884f6abd6f01ca41c4ceb657d34957ed22b00179",
-  "slug": "jensen-huang-announced-resignation-or-removal-again-by-december-31-2026",
-  "side": "SELL",
-  "out": "Yes",
-  "price": 0.189,
-  "usd": 37.8,
-  "shares": 200.0,
-  "ts": 1796452084,
-  "held": 1304.37,
-  "heldUsd": 232.83,
-  "peak": 2639.12,
-  "chip": "Against",
-  "split": "3/6",
-  "arrow": "\u2193",
-  "fills": [],
-  "id": 118
- },
- {
-  "a": "0x5a218c7ad04135830a45c41aaed7294df7809318",
-  "n": "balthazar",
-  "avatar": "https://polymarket-upload.s3.us-east-2.amazonaws.com/profile-image-1873784-90701920-ed3d-4d2c-bfee-9129b7f735a0.gif",
-  "t": "Will the highest temperature in Beijing be 5\u00b0C on December 5?",
-  "url": "https://polymarket.com/event/highest-temperature-in-beijing-on-december-5-2026/highest-temperature-in-beijing-on-december-5-2026-5c",
-  "img": "https://polymarket-upload.s3.us-east-2.amazonaws.com/beijing-5f83769b5a.jpg",
-  "cid": "0x020906a0c9d3d56e8e7955836b6459d424000b00000000000000000000000500",
-  "slug": "highest-temperature-in-beijing-on-december-5-2026-5c",
-  "side": "BUY",
-  "out": "Yes",
-  "price": 0.891,
-  "usd": 25.78,
-  "shares": 28.93,
-  "ts": 1796452061,
-  "held": 25.5,
-  "heldUsd": 23.08,
-  "peak": 28.93,
-  "chip": "First",
-  "split": "",
-  "arrow": "\u2191",
   "fills": [],
   "id": 119
  }
