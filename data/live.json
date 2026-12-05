@@ -1,5 +1,508 @@
 [
  {
+  "a": "0x7c3db723f1d4d8cb9c550095203b686cb11e5c6b",
+  "n": "Car",
+  "avatar": "https://polymarket-upload.s3.us-east-2.amazonaws.com/profile-image-501613-aa434e55-7732-41b1-9650-83a9d1d716ef.png",
+  "t": "Bitcoin Up or Down - December 5, 3:00PM-3:15PM ET",
+  "url": "https://polymarket.com/event/btc-updown-15m-1796500800",
+  "img": "https://polymarket-upload.s3.us-east-2.amazonaws.com/BTC+fullsize.png",
+  "cid": "0x01c7c8f8f5dde5f9431f257215eaa8dd7d000000000000000000000000000000",
+  "slug": "btc-updown-15m-1796500800",
+  "side": "SELL",
+  "out": "Down",
+  "price": 0.1965,
+  "usd": 117.92,
+  "shares": 599.98,
+  "ts": 1796501660,
+  "held": 200.01,
+  "heldUsd": 1.0,
+  "peak": 799.99,
+  "chip": "Against",
+  "split": "1/1",
+  "arrow": "",
+  "fills": [
+   {
+    "ts": 1796501600,
+    "usd": 46.8,
+    "shares": 194.99,
+    "price": 0.24
+   },
+   {
+    "ts": 1796501600,
+    "usd": 1.2,
+    "shares": 5.0,
+    "price": 0.24
+   },
+   {
+    "ts": 1796501608,
+    "usd": 35.83,
+    "shares": 100.0,
+    "price": 0.37
+   },
+   {
+    "ts": 1796501660,
+    "usd": 34.09,
+    "shares": 299.99,
+    "price": 0.1189
+   }
+  ],
+  "id": 0
+ },
+ {
+  "a": "0xa8c63f775ddbbe66b56614191747def3021444e8",
+  "n": "Tenebrus7",
+  "avatar": "https://polymarket-upload.s3.us-east-2.amazonaws.com/profile-image-561226-af4d2e36-9a46-4216-8305-ab6d8c97d1ce.png",
+  "t": "Jensen Huang announced resignation or removal again by December 31, 2027?",
+  "url": "https://polymarket.com/event/jensen-huang-out-as-nvidia-ceo-again-byptptpt/jensen-huang-announced-resignation-or-removal-again-by-december-31-2027",
+  "img": "https://polymarket-upload.s3.us-east-2.amazonaws.com/will-jensen-huang-be-richest-person-on-december-31-iU8eWlv0KU_b.jpg",
+  "cid": "0x648d2923c599233086a8b4aebf7755212c2c97a715e7994d88afc91c1d47fd7a",
+  "slug": "jensen-huang-announced-resignation-or-removal-again-by-december-31-2027",
+  "side": "BUY",
+  "out": "Yes",
+  "price": 0.5,
+  "usd": 32.51,
+  "shares": 65.01,
+  "ts": 1796501657,
+  "held": 65.01,
+  "heldUsd": 33.16,
+  "peak": 636.25,
+  "chip": "With",
+  "split": "4/6",
+  "arrow": "\u2191",
+  "fills": [],
+  "id": 1
+ },
+ {
+  "a": "0x9ad091ca2e8f1bd69f27662edcb49dceeaa5bf3d",
+  "n": "PaddyAlpha",
+  "avatar": "https://polymarket-upload.s3.us-east-2.amazonaws.com/profile-image-1240150-021c4d43-6f52-420d-a457-6c631c9d922d.gif",
+  "t": "Will Portugal win the UEFA EURO 2028?",
+  "url": "https://polymarket.com/event/uefa-euro-2028-winner-20260720162754434/will-portugal-win-the-uefa-euro-2028-20260720162754475",
+  "img": "https://polymarket-upload.s3.us-east-2.amazonaws.com/uefa-euro-2028-winner-20260720162754434-fNB3mHZtu0f5.jpg",
+  "cid": "0x31baced47a0c335921c4c2da7c98262236f3da16e711d2abcb904fdf6ca89747",
+  "slug": "will-portugal-win-the-uefa-euro-2028-20260720162754475",
+  "side": "BUY",
+  "out": "Yes",
+  "price": 0.07,
+  "usd": 27.27,
+  "shares": 389.58,
+  "ts": 1796501546,
+  "held": 1057.76,
+  "heldUsd": 84.62,
+  "peak": 1057.76,
+  "chip": "First",
+  "split": "",
+  "arrow": "",
+  "fills": [],
+  "id": 2
+ },
+ {
+  "a": "0x1f0a343513aa6060488fabe96960e6d1e177f7aa",
+  "n": "archaic",
+  "avatar": "https://polymarket-upload.s3.us-east-2.amazonaws.com/d_d_usepic_b134fd85-ac75-4474-b983-d5196b546338_1739983370667.webp",
+  "t": "Will Jordan Bardella win the most votes in the first round of the 2027 French presidential election?",
+  "url": "https://polymarket.com/event/french-presidential-election-first-round-winner/will-jordan-bardella-win-the-most-votes-in-the-first-round-of-the-2027-french-presidential-election",
+  "img": "https://polymarket-upload.s3.us-east-2.amazonaws.com/pf26r-jordan-bardella-q142-92d3541f03.jpg",
+  "cid": "0x7610c7847ecf3d90b429427ce17e9215e0886f94f51cbdd7c09f10d1d355b0e2",
+  "slug": "will-jordan-bardella-win-the-most-votes-in-the-first-round-of-the-2027-french-presidential-election",
+  "side": "BUY",
+  "out": "No",
+  "price": 0.948,
+  "usd": 73.63,
+  "shares": 77.67,
+  "ts": 1796501497,
+  "held": 77.68,
+  "heldUsd": 74.8,
+  "peak": 77.68,
+  "chip": "With",
+  "split": "2/2",
+  "arrow": "",
+  "fills": [],
+  "id": 3
+ },
+ {
+  "a": "0x1ee9a5fc09665909c0cce297c581703bfbb9197f",
+  "n": "vinii",
+  "avatar": "https://polymarket-upload.s3.us-east-2.amazonaws.com/profile-image-3182982-b6b5b95b-0f9e-4483-ac26-fd178a3bcfdf.jpeg",
+  "t": "Will Pakistan join the Abraham Accords before 2028?",
+  "url": "https://polymarket.com/event/which-country-will-join-abraham-accords-before-2028/will-pakistan-join-the-abraham-accords-before-2028",
+  "img": "https://polymarket-upload.s3.us-east-2.amazonaws.com/aa27-flag-pakistan-8b09bdee52.jpg",
+  "cid": "0x0112acbcaec76b0894583c61fcd3589e96000000000000000000000000000000",
+  "slug": "will-pakistan-join-the-abraham-accords-before-2028",
+  "side": "SELL",
+  "out": "Yes",
+  "price": 0.16,
+  "usd": 3.2,
+  "shares": 20.0,
+  "ts": 1796501443,
+  "held": 1642.43,
+  "heldUsd": 254.58,
+  "peak": 1662.43,
+  "chip": "Against",
+  "split": "1/2",
+  "arrow": "\u2191",
+  "fills": [],
+  "id": 4
+ },
+ {
+  "a": "0x1ee9a5fc09665909c0cce297c581703bfbb9197f",
+  "n": "vinii",
+  "avatar": "https://polymarket-upload.s3.us-east-2.amazonaws.com/profile-image-3182982-b6b5b95b-0f9e-4483-ac26-fd178a3bcfdf.jpeg",
+  "t": "Any Swedish party leader announced resignation or removal by June 30, 2027?",
+  "url": "https://polymarket.com/event/any-swedish-party-leader-announced-resignation-or-removal-byptptpt/any-swedish-party-leader-announced-resignation-or-removal-by-june-30-2027",
+  "img": "https://polymarket-upload.s3.us-east-2.amazonaws.com/sweden-parliamentary-election-winner-IocfiwWAt86R.png",
+  "cid": "0x7dd738dc1f226549130c67a7b8e88e96aa631628a559776e51d3bd0a5531c7cd",
+  "slug": "any-swedish-party-leader-announced-resignation-or-removal-by-june-30-2027",
+  "side": "BUY",
+  "out": "No",
+  "price": 0.2785,
+  "usd": 8.81,
+  "shares": 31.65,
+  "ts": 1796501386,
+  "held": 1804.38,
+  "heldUsd": 541.31,
+  "peak": 1804.38,
+  "chip": "Against",
+  "split": "1/2",
+  "arrow": "",
+  "fills": [],
+  "id": 5
+ },
+ {
+  "a": "0xa8c63f775ddbbe66b56614191747def3021444e8",
+  "n": "Tenebrus7",
+  "avatar": "https://polymarket-upload.s3.us-east-2.amazonaws.com/profile-image-561226-af4d2e36-9a46-4216-8305-ab6d8c97d1ce.png",
+  "t": "Will Zohran Mamdani be TIME Person of the Year 2026?",
+  "url": "https://polymarket.com/event/time-person-of-the-year-2026/will-zohran-mamdani-be-time-person-of-the-year-2026",
+  "img": "https://polymarket-upload.s3.us-east-2.amazonaws.com/time-2024-person-of-the-year-opFCUnLfR7Sv.png",
+  "cid": "0x9c08dd09883c33419b3dc35ee73720c0f69c33246c1c8370f9572279707a40d5",
+  "slug": "will-zohran-mamdani-be-time-person-of-the-year-2026",
+  "side": "BUY",
+  "out": "No",
+  "price": 0.84,
+  "usd": 4.2,
+  "shares": 5.0,
+  "ts": 1796501372,
+  "held": 2486.66,
+  "heldUsd": 2101.22,
+  "peak": 2486.66,
+  "chip": "With",
+  "split": "8/9",
+  "arrow": "",
+  "fills": [],
+  "id": 6
+ },
+ {
+  "a": "0x1ee9a5fc09665909c0cce297c581703bfbb9197f",
+  "n": "vinii",
+  "avatar": "https://polymarket-upload.s3.us-east-2.amazonaws.com/profile-image-3182982-b6b5b95b-0f9e-4483-ac26-fd178a3bcfdf.jpeg",
+  "t": "Any Swedish party leader announced resignation or removal by March 31, 2027?",
+  "url": "https://polymarket.com/event/any-swedish-party-leader-announced-resignation-or-removal-byptptpt/any-swedish-party-leader-announced-resignation-or-removal-by-march-31-2027",
+  "img": "https://polymarket-upload.s3.us-east-2.amazonaws.com/sweden-parliamentary-election-winner-IocfiwWAt86R.png",
+  "cid": "0x44a60a0e6cf6ee5c9489e6093b17c334139f877bd10f674d8ec045f42ad8e5d3",
+  "slug": "any-swedish-party-leader-announced-resignation-or-removal-by-march-31-2027",
+  "side": "BUY",
+  "out": "No",
+  "price": 0.3269,
+  "usd": 106.63,
+  "shares": 326.16,
+  "ts": 1796501354,
+  "held": 1185.36,
+  "heldUsd": 403.02,
+  "peak": 1185.36,
+  "chip": "With",
+  "split": "2/2",
+  "arrow": "",
+  "fills": [
+   {
+    "ts": 1796501339,
+    "usd": 40.11,
+    "shares": 141.19,
+    "price": 0.282
+   },
+   {
+    "ts": 1796501347,
+    "usd": 27.05,
+    "shares": 81.46,
+    "price": 0.3299
+   },
+   {
+    "ts": 1796501354,
+    "usd": 39.47,
+    "shares": 103.51,
+    "price": 0.379
+   }
+  ],
+  "id": 7
+ },
+ {
+  "a": "0x5a218c7ad04135830a45c41aaed7294df7809318",
+  "n": "balthazar",
+  "avatar": "https://polymarket-upload.s3.us-east-2.amazonaws.com/profile-image-1873784-90701920-ed3d-4d2c-bfee-9129b7f735a0.gif",
+  "t": "Will Bitcoin dip to $40,000 in December?",
+  "url": "https://polymarket.com/event/what-price-will-bitcoin-hit-in-december-2026/will-bitcoin-dip-to-40k-in-december-2026",
+  "img": "https://polymarket-upload.s3.us-east-2.amazonaws.com/BTC+fullsize.png",
+  "cid": "0x01b6d7316273dc8d1b6bdd7fa005f2bc7e000000000000000000000000000000",
+  "slug": "will-bitcoin-dip-to-40k-in-december-2026",
+  "side": "BUY",
+  "out": "Yes",
+  "price": 0.734,
+  "usd": 12.93,
+  "shares": 17.62,
+  "ts": 1796501308,
+  "held": 49.99,
+  "heldUsd": 36.27,
+  "peak": 469.11,
+  "chip": "Exited",
+  "split": "",
+  "arrow": "\u2193",
+  "fills": [
+   {
+    "ts": 1796501303,
+    "usd": 3.7,
+    "shares": 5.04,
+    "price": 0.734
+   },
+   {
+    "ts": 1796501303,
+    "usd": 3.7,
+    "shares": 5.04,
+    "price": 0.734
+   },
+   {
+    "ts": 1796501305,
+    "usd": 3.73,
+    "shares": 5.08,
+    "price": 0.734
+   },
+   {
+    "ts": 1796501308,
+    "usd": 1.81,
+    "shares": 2.47,
+    "price": 0.734
+   }
+  ],
+  "id": 8
+ },
+ {
+  "a": "0x5a218c7ad04135830a45c41aaed7294df7809318",
+  "n": "balthazar",
+  "avatar": "https://polymarket-upload.s3.us-east-2.amazonaws.com/profile-image-1873784-90701920-ed3d-4d2c-bfee-9129b7f735a0.gif",
+  "t": "Will Bitcoin dip to $40,000 by December 31, 2026?",
+  "url": "https://polymarket.com/event/what-price-will-bitcoin-hit-before-2027/will-bitcoin-dip-to-40000-by-december-31-2026-593-522-842-874-931-776-991-167-531-959",
+  "img": "https://polymarket-upload.s3.us-east-2.amazonaws.com/BTC+fullsize.png",
+  "cid": "0x1e5564c1a2a6839cc2780a889437c63786a2c2ec5e95569b710ee659a3e8baa2",
+  "slug": "will-bitcoin-dip-to-40000-by-december-31-2026-593-522-842-874-931-776-991-167-531-959",
+  "side": "BUY",
+  "out": "Yes",
+  "price": 0.718,
+  "usd": 14.36,
+  "shares": 20.0,
+  "ts": 1796501302,
+  "held": 3759.48,
+  "heldUsd": 2652.31,
+  "peak": 3759.48,
+  "chip": "With",
+  "split": "2/2",
+  "arrow": "\u2191",
+  "fills": [],
+  "id": 9
+ },
+ {
+  "a": "0x7c3db723f1d4d8cb9c550095203b686cb11e5c6b",
+  "n": "Car",
+  "avatar": "https://polymarket-upload.s3.us-east-2.amazonaws.com/profile-image-501613-aa434e55-7732-41b1-9650-83a9d1d716ef.png",
+  "t": "Bitcoin Up or Down - December 5, 3:00PM-4:00PM ET",
+  "url": "https://polymarket.com/event/btc-updown-1h-1796500800",
+  "img": "https://polymarket-upload.s3.us-east-2.amazonaws.com/BTC+fullsize.png",
+  "cid": "0x01e98f114608967f4eb8b850f9d5ca47b9000000000000000000000000000000",
+  "slug": "btc-updown-1h-1796500800",
+  "side": "BUY",
+  "out": "Down",
+  "price": 0.4182,
+  "usd": 417.76,
+  "shares": 998.98,
+  "ts": 1796501252,
+  "held": 999.97,
+  "heldUsd": 449.99,
+  "peak": 999.97,
+  "chip": "First",
+  "split": "",
+  "arrow": "",
+  "fills": [
+   {
+    "ts": 1796501116,
+    "usd": 92.31,
+    "shares": 200.0,
+    "price": 0.459
+   },
+   {
+    "ts": 1796501170,
+    "usd": 50.8,
+    "shares": 100.0,
+    "price": 0.5055
+   },
+   {
+    "ts": 1796501185,
+    "usd": 47.0,
+    "shares": 100.0,
+    "price": 0.47
+   },
+   {
+    "ts": 1796501200,
+    "usd": 13.19,
+    "shares": 29.98,
+    "price": 0.44
+   },
+   {
+    "ts": 1796501215,
+    "usd": 30.8,
+    "shares": 70.0,
+    "price": 0.44
+   },
+   {
+    "ts": 1796501236,
+    "usd": 40.0,
+    "shares": 100.0,
+    "price": 0.4
+   },
+   {
+    "ts": 1796501242,
+    "usd": 17.02,
+    "shares": 44.8,
+    "price": 0.38
+   },
+   {
+    "ts": 1796501242,
+    "usd": 4.21,
+    "shares": 11.07,
+    "price": 0.38
+   },
+   {
+    "ts": 1796501245,
+    "usd": 54.77,
+    "shares": 144.13,
+    "price": 0.38
+   },
+   {
+    "ts": 1796501252,
+    "usd": 67.66,
+    "shares": 199.0,
+    "price": 0.34
+   }
+  ],
+  "id": 10
+ },
+ {
+  "a": "0x7c3db723f1d4d8cb9c550095203b686cb11e5c6b",
+  "n": "Car",
+  "avatar": "https://polymarket-upload.s3.us-east-2.amazonaws.com/profile-image-501613-aa434e55-7732-41b1-9650-83a9d1d716ef.png",
+  "t": "Bitcoin Up or Down - December 5, 3:00PM-3:15PM ET",
+  "url": "https://polymarket.com/event/btc-updown-15m-1796500800",
+  "img": "https://polymarket-upload.s3.us-east-2.amazonaws.com/BTC+fullsize.png",
+  "cid": "0x01c7c8f8f5dde5f9431f257215eaa8dd7d000000000000000000000000000000",
+  "slug": "btc-updown-15m-1796500800",
+  "side": "BUY",
+  "out": "Down",
+  "price": 0.28,
+  "usd": 83.23,
+  "shares": 297.25,
+  "ts": 1796501219,
+  "held": 200.01,
+  "heldUsd": 1.0,
+  "peak": 799.99,
+  "chip": "First",
+  "split": "",
+  "arrow": "",
+  "fills": [
+   {
+    "ts": 1796501218,
+    "usd": 5.6,
+    "shares": 20.0,
+    "price": 0.28
+   },
+   {
+    "ts": 1796501218,
+    "usd": 42.0,
+    "shares": 150.0,
+    "price": 0.28
+   },
+   {
+    "ts": 1796501218,
+    "usd": 1.4,
+    "shares": 5.0,
+    "price": 0.28
+   },
+   {
+    "ts": 1796501218,
+    "usd": 8.49,
+    "shares": 30.32,
+    "price": 0.28
+   },
+   {
+    "ts": 1796501218,
+    "usd": 1.42,
+    "shares": 5.07,
+    "price": 0.28
+   },
+   {
+    "ts": 1796501218,
+    "usd": 9.45,
+    "shares": 33.75,
+    "price": 0.28
+   },
+   {
+    "ts": 1796501218,
+    "usd": 2.27,
+    "shares": 8.11,
+    "price": 0.28
+   },
+   {
+    "ts": 1796501218,
+    "usd": 5.6,
+    "shares": 20.0,
+    "price": 0.28
+   },
+   {
+    "ts": 1796501218,
+    "usd": 5.6,
+    "shares": 20.0,
+    "price": 0.28
+   },
+   {
+    "ts": 1796501219,
+    "usd": 1.4,
+    "shares": 5.0,
+    "price": 0.28
+   }
+  ],
+  "id": 11
+ },
+ {
+  "a": "0x1ee9a5fc09665909c0cce297c581703bfbb9197f",
+  "n": "vinii",
+  "avatar": "https://polymarket-upload.s3.us-east-2.amazonaws.com/profile-image-3182982-b6b5b95b-0f9e-4483-ac26-fd178a3bcfdf.jpeg",
+  "t": "Will Jorge Buxad\u00e9 be the next Spanish Minister of Foreign Affairs?",
+  "url": "https://polymarket.com/event/next-spanish-minister-of-foreign-affairs/will-jorge-buxade-be-the-next-spanish-minister-of-foreign-affairs",
+  "img": "https://polymarket-upload.s3.us-east-2.amazonaws.com/es26-min-jorge-buxade-de40e6f2eb.jpg",
+  "cid": "0x028d84046d69f2486c8d910b8b7eda8218008000000000000000000000000300",
+  "slug": "will-jorge-buxade-be-the-next-spanish-minister-of-foreign-affairs",
+  "side": "BUY",
+  "out": "No",
+  "price": 0.893,
+  "usd": 762.47,
+  "shares": 853.78,
+  "ts": 1796501167,
+  "held": 953.78,
+  "heldUsd": 895.12,
+  "peak": 953.78,
+  "chip": "First",
+  "split": "",
+  "arrow": "",
+  "fills": [],
+  "id": 12
+ },
+ {
   "a": "0x401ee31e9ebf9ab9f6315cd95faca5f950436fc9",
   "n": "Lolakis",
   "avatar": "https://polymarket-upload.s3.us-east-2.amazonaws.com/profile-image-4635510-1e9cb6ca-f3b8-4d22-b821-f3f350790ef4.png",
@@ -14,14 +517,14 @@
   "usd": 385.36,
   "shares": 502.44,
   "ts": 1796501135,
-  "held": 2074.24,
-  "heldUsd": 1566.05,
-  "peak": 2074.24,
+  "held": 2576.68,
+  "heldUsd": 2022.69,
+  "peak": 2576.68,
   "chip": "First",
   "split": "",
   "arrow": "",
   "fills": [],
-  "id": 0
+  "id": 13
  },
  {
   "a": "0x5a218c7ad04135830a45c41aaed7294df7809318",
@@ -38,14 +541,14 @@
   "usd": 16.28,
   "shares": 20.0,
   "ts": 1796501128,
-  "held": 0.0,
-  "heldUsd": 0.0,
+  "held": 20.0,
+  "heldUsd": 16.3,
   "peak": 20.0,
-  "chip": "First",
+  "chip": "Exited",
   "split": "",
-  "arrow": "",
+  "arrow": "\u2193",
   "fills": [],
-  "id": 1
+  "id": 14
  },
  {
   "a": "0x5a218c7ad04135830a45c41aaed7294df7809318",
@@ -62,14 +565,14 @@
   "usd": 23.76,
   "shares": 32.37,
   "ts": 1796501120,
-  "held": 32.37,
-  "heldUsd": 23.89,
-  "peak": 451.49,
+  "held": 49.99,
+  "heldUsd": 36.27,
+  "peak": 469.11,
   "chip": "Exited",
   "split": "",
   "arrow": "\u2193",
   "fills": [],
-  "id": 2
+  "id": 15
  },
  {
   "a": "0x401ee31e9ebf9ab9f6315cd95faca5f950436fc9",
@@ -93,31 +596,7 @@
   "split": "1/2",
   "arrow": "\u2193",
   "fills": [],
-  "id": 3
- },
- {
-  "a": "0x7c3db723f1d4d8cb9c550095203b686cb11e5c6b",
-  "n": "Car",
-  "avatar": "https://polymarket-upload.s3.us-east-2.amazonaws.com/profile-image-501613-aa434e55-7732-41b1-9650-83a9d1d716ef.png",
-  "t": "Bitcoin Up or Down - December 5, 3:00PM-4:00PM ET",
-  "url": "https://polymarket.com/event/btc-updown-1h-1796500800",
-  "img": "https://polymarket-upload.s3.us-east-2.amazonaws.com/BTC+fullsize.png",
-  "cid": "0x01e98f114608967f4eb8b850f9d5ca47b9000000000000000000000000000000",
-  "slug": "btc-updown-1h-1796500800",
-  "side": "BUY",
-  "out": "Down",
-  "price": 0.4615,
-  "usd": 92.31,
-  "shares": 200.0,
-  "ts": 1796501116,
-  "held": 200.0,
-  "heldUsd": 93.0,
-  "peak": 200.0,
-  "chip": "First",
-  "split": "",
-  "arrow": "\u2191",
-  "fills": [],
-  "id": 4
+  "id": 16
  },
  {
   "a": "0xa8c63f775ddbbe66b56614191747def3021444e8",
@@ -141,7 +620,7 @@
   "split": "5/5",
   "arrow": "",
   "fills": [],
-  "id": 5
+  "id": 17
  },
  {
   "a": "0x5a218c7ad04135830a45c41aaed7294df7809318",
@@ -159,13 +638,13 @@
   "shares": 40.0,
   "ts": 1796501090,
   "held": 46.05,
-  "heldUsd": 34.31,
+  "heldUsd": 35.21,
   "peak": 139.78,
   "chip": "First",
   "split": "",
   "arrow": "\u2191",
   "fills": [],
-  "id": 6
+  "id": 18
  },
  {
   "a": "0x5a218c7ad04135830a45c41aaed7294df7809318",
@@ -183,13 +662,13 @@
   "shares": 40.0,
   "ts": 1796501090,
   "held": 40.0,
-  "heldUsd": 14.8,
+  "heldUsd": 11.2,
   "peak": 116.0,
   "chip": "First",
   "split": "",
   "arrow": "\u2191",
   "fills": [],
-  "id": 7
+  "id": 19
  },
  {
   "a": "0x8a4c788f043023b8b28a762216d037e9f148532b",
@@ -207,13 +686,13 @@
   "shares": 3641.86,
   "ts": 1796501068,
   "held": 3641.86,
-  "heldUsd": 3368.72,
+  "heldUsd": 3405.14,
   "peak": 3641.86,
   "chip": "With",
   "split": "2/2",
   "arrow": "\u2191",
   "fills": [],
-  "id": 8
+  "id": 20
  },
  {
   "a": "0x5a218c7ad04135830a45c41aaed7294df7809318",
@@ -230,9 +709,9 @@
   "usd": 58.04,
   "shares": 80.0,
   "ts": 1796501063,
-  "held": 3739.48,
-  "heldUsd": 2690.55,
-  "peak": 3739.48,
+  "held": 3759.48,
+  "heldUsd": 2652.31,
+  "peak": 3759.48,
   "chip": "With",
   "split": "2/2",
   "arrow": "\u2191",
@@ -262,7 +741,7 @@
     "price": 0.721
    }
   ],
-  "id": 9
+  "id": 21
  },
  {
   "a": "0x7c3db723f1d4d8cb9c550095203b686cb11e5c6b",
@@ -279,12 +758,12 @@
   "usd": 72.0,
   "shares": 199.99,
   "ts": 1796501062,
-  "held": 500.0,
-  "heldUsd": 207.5,
-  "peak": 500.0,
+  "held": 200.01,
+  "heldUsd": 1.0,
+  "peak": 799.99,
   "chip": "First",
   "split": "",
-  "arrow": "\u2191",
+  "arrow": "",
   "fills": [
    {
     "ts": 1796501036,
@@ -323,7 +802,7 @@
     "price": 0.36
    }
   ],
-  "id": 10
+  "id": 22
  },
  {
   "a": "0xa8c63f775ddbbe66b56614191747def3021444e8",
@@ -347,7 +826,7 @@
   "split": "6/6",
   "arrow": "",
   "fills": [],
-  "id": 11
+  "id": 23
  },
  {
   "a": "0x5a218c7ad04135830a45c41aaed7294df7809318",
@@ -365,13 +844,13 @@
   "shares": 23.99,
   "ts": 1796501011,
   "held": 0.83,
-  "heldUsd": 0.72,
+  "heldUsd": 0.71,
   "peak": 24.82,
   "chip": "Against",
   "split": "1/1",
   "arrow": "",
   "fills": [],
-  "id": 12
+  "id": 24
  },
  {
   "a": "0x401ee31e9ebf9ab9f6315cd95faca5f950436fc9",
@@ -395,7 +874,7 @@
   "split": "1/2",
   "arrow": "\u2193",
   "fills": [],
-  "id": 13
+  "id": 25
  },
  {
   "a": "0x1f0a343513aa6060488fabe96960e6d1e177f7aa",
@@ -419,7 +898,7 @@
   "split": "1/1",
   "arrow": "\u2191",
   "fills": [],
-  "id": 14
+  "id": 26
  },
  {
   "a": "0x5a218c7ad04135830a45c41aaed7294df7809318",
@@ -437,13 +916,13 @@
   "shares": 10.0,
   "ts": 1796500897,
   "held": 10.0,
-  "heldUsd": 4.8,
+  "heldUsd": 6.35,
   "peak": 10.0,
   "chip": "First",
   "split": "",
   "arrow": "\u2191",
   "fills": [],
-  "id": 15
+  "id": 27
  },
  {
   "a": "0x5a218c7ad04135830a45c41aaed7294df7809318",
@@ -467,7 +946,7 @@
   "split": "",
   "arrow": "\u2191",
   "fills": [],
-  "id": 16
+  "id": 28
  },
  {
   "a": "0x401ee31e9ebf9ab9f6315cd95faca5f950436fc9",
@@ -504,7 +983,7 @@
     "price": 0.2793
    }
   ],
-  "id": 17
+  "id": 29
  },
  {
   "a": "0x8a4c788f043023b8b28a762216d037e9f148532b",
@@ -528,7 +1007,7 @@
   "split": "1/2",
   "arrow": "\u2193",
   "fills": [],
-  "id": 18
+  "id": 30
  },
  {
   "a": "0x0787a58e205a70320db638113fe8da18c8800ca3",
@@ -571,7 +1050,7 @@
     "price": 0.31
    }
   ],
-  "id": 19
+  "id": 31
  },
  {
   "a": "0x5a218c7ad04135830a45c41aaed7294df7809318",
@@ -589,13 +1068,13 @@
   "shares": 49.98,
   "ts": 1796500798,
   "held": 46.05,
-  "heldUsd": 34.31,
+  "heldUsd": 35.21,
   "peak": 139.78,
   "chip": "First",
   "split": "",
   "arrow": "\u2191",
   "fills": [],
-  "id": 20
+  "id": 32
  },
  {
   "a": "0x5a218c7ad04135830a45c41aaed7294df7809318",
@@ -613,13 +1092,13 @@
   "shares": 50.0,
   "ts": 1796500798,
   "held": 40.0,
-  "heldUsd": 14.8,
+  "heldUsd": 11.2,
   "peak": 116.0,
   "chip": "First",
   "split": "",
   "arrow": "\u2191",
   "fills": [],
-  "id": 21
+  "id": 33
  },
  {
   "a": "0x7c3db723f1d4d8cb9c550095203b686cb11e5c6b",
@@ -636,14 +1115,14 @@
   "usd": 159.02,
   "shares": 300.0,
   "ts": 1796500759,
-  "held": 500.0,
-  "heldUsd": 207.5,
-  "peak": 500.0,
+  "held": 200.01,
+  "heldUsd": 1.0,
+  "peak": 799.99,
   "chip": "First",
   "split": "",
-  "arrow": "\u2191",
+  "arrow": "",
   "fills": [],
-  "id": 22
+  "id": 34
  },
  {
   "a": "0x8a4c788f043023b8b28a762216d037e9f148532b",
@@ -661,7 +1140,7 @@
   "shares": 2235.6,
   "ts": 1796500741,
   "held": 11366.47,
-  "heldUsd": 1193.48,
+  "heldUsd": 1244.63,
   "peak": 13602.07,
   "chip": "Against",
   "split": "1/1",
@@ -680,7 +1159,7 @@
     "price": 0.153
    }
   ],
-  "id": 23
+  "id": 35
  },
  {
   "a": "0x5a218c7ad04135830a45c41aaed7294df7809318",
@@ -697,14 +1176,14 @@
   "usd": 14.7,
   "shares": 20.0,
   "ts": 1796500720,
-  "held": 3739.48,
-  "heldUsd": 2690.55,
-  "peak": 3739.48,
+  "held": 3759.48,
+  "heldUsd": 2652.31,
+  "peak": 3759.48,
   "chip": "With",
   "split": "2/2",
   "arrow": "\u2191",
   "fills": [],
-  "id": 24
+  "id": 36
  },
  {
   "a": "0x5a218c7ad04135830a45c41aaed7294df7809318",
@@ -722,13 +1201,13 @@
   "shares": 20.0,
   "ts": 1796500696,
   "held": 5.0,
-  "heldUsd": 2.2,
+  "heldUsd": 2.53,
   "peak": 20.0,
   "chip": "First",
   "split": "",
   "arrow": "\u2191",
   "fills": [],
-  "id": 25
+  "id": 37
  },
  {
   "a": "0x5a218c7ad04135830a45c41aaed7294df7809318",
@@ -746,13 +1225,13 @@
   "shares": 20.0,
   "ts": 1796500696,
   "held": 5.0,
-  "heldUsd": 2.92,
+  "heldUsd": 2.88,
   "peak": 20.0,
   "chip": "First",
   "split": "",
   "arrow": "\u2191",
   "fills": [],
-  "id": 26
+  "id": 38
  },
  {
   "a": "0x5a218c7ad04135830a45c41aaed7294df7809318",
@@ -776,7 +1255,7 @@
   "split": "",
   "arrow": "",
   "fills": [],
-  "id": 27
+  "id": 39
  },
  {
   "a": "0x0787a58e205a70320db638113fe8da18c8800ca3",
@@ -794,13 +1273,13 @@
   "shares": 16.0,
   "ts": 1796500661,
   "held": 168.48,
-  "heldUsd": 158.29,
+  "heldUsd": 158.46,
   "peak": 168.48,
   "chip": "With",
   "split": "2/3",
   "arrow": "\u2191",
   "fills": [],
-  "id": 28
+  "id": 40
  },
  {
   "a": "0x9ad091ca2e8f1bd69f27662edcb49dceeaa5bf3d",
@@ -824,7 +1303,7 @@
   "split": "6/6",
   "arrow": "",
   "fills": [],
-  "id": 29
+  "id": 41
  },
  {
   "a": "0x154794795d978c5890b3f69264311f0bd966d066",
@@ -848,7 +1327,7 @@
   "split": "3/5",
   "arrow": "",
   "fills": [],
-  "id": 30
+  "id": 42
  },
  {
   "a": "0x08458f7e9d2858027de579e4c3ca305475496b6f",
@@ -866,7 +1345,7 @@
   "shares": 4000.0,
   "ts": 1796500570,
   "held": 25621.99,
-  "heldUsd": 12183.26,
+  "heldUsd": 11914.23,
   "peak": 37185.8,
   "chip": "With",
   "split": "11/12",
@@ -897,7 +1376,7 @@
     "price": 0.477
    }
   ],
-  "id": 31
+  "id": 43
  },
  {
   "a": "0x7c3db723f1d4d8cb9c550095203b686cb11e5c6b",
@@ -952,7 +1431,7 @@
     "price": 0.42
    }
   ],
-  "id": 32
+  "id": 44
  },
  {
   "a": "0xa8c63f775ddbbe66b56614191747def3021444e8",
@@ -976,7 +1455,7 @@
   "split": "5/5",
   "arrow": "",
   "fills": [],
-  "id": 33
+  "id": 45
  },
  {
   "a": "0x5a218c7ad04135830a45c41aaed7294df7809318",
@@ -994,7 +1473,7 @@
   "shares": 200.0,
   "ts": 1796500546,
   "held": 200.0,
-  "heldUsd": 141.0,
+  "heldUsd": 140.0,
   "peak": 200.0,
   "chip": "With",
   "split": "2/3",
@@ -1013,7 +1492,7 @@
     "price": 0.67
    }
   ],
-  "id": 34
+  "id": 46
  },
  {
   "a": "0x5a218c7ad04135830a45c41aaed7294df7809318",
@@ -1031,7 +1510,7 @@
   "shares": 197.0,
   "ts": 1796500546,
   "held": 199.27,
-  "heldUsd": 62.77,
+  "heldUsd": 61.77,
   "peak": 199.27,
   "chip": "Against",
   "split": "1/2",
@@ -1050,7 +1529,7 @@
     "price": 0.31
    }
   ],
-  "id": 35
+  "id": 47
  },
  {
   "a": "0x1ee9a5fc09665909c0cce297c581703bfbb9197f",
@@ -1068,13 +1547,13 @@
   "shares": 420.24,
   "ts": 1796500519,
   "held": 420.24,
-  "heldUsd": 37.61,
+  "heldUsd": 37.82,
   "peak": 420.24,
   "chip": "First",
   "split": "",
   "arrow": "\u2191",
   "fills": [],
-  "id": 36
+  "id": 48
  },
  {
   "a": "0x8a4c788f043023b8b28a762216d037e9f148532b",
@@ -1098,7 +1577,7 @@
   "split": "",
   "arrow": "\u2193",
   "fills": [],
-  "id": 37
+  "id": 49
  },
  {
   "a": "0x5a218c7ad04135830a45c41aaed7294df7809318",
@@ -1116,13 +1595,13 @@
   "shares": 7.52,
   "ts": 1796500493,
   "held": 7.52,
-  "heldUsd": 5.75,
+  "heldUsd": 5.68,
   "peak": 7.52,
   "chip": "First",
   "split": "",
   "arrow": "\u2191",
   "fills": [],
-  "id": 38
+  "id": 50
  },
  {
   "a": "0x5a218c7ad04135830a45c41aaed7294df7809318",
@@ -1140,13 +1619,13 @@
   "shares": 8.21,
   "ts": 1796500493,
   "held": 7.52,
-  "heldUsd": 1.05,
+  "heldUsd": 0.64,
   "peak": 8.21,
   "chip": "First",
   "split": "",
   "arrow": "\u2191",
   "fills": [],
-  "id": 39
+  "id": 51
  },
  {
   "a": "0x5a218c7ad04135830a45c41aaed7294df7809318",
@@ -1164,13 +1643,13 @@
   "shares": 16.08,
   "ts": 1796500490,
   "held": 36.08,
-  "heldUsd": 35.68,
+  "heldUsd": 35.63,
   "peak": 36.08,
   "chip": "First",
   "split": "",
   "arrow": "\u2191",
   "fills": [],
-  "id": 40
+  "id": 52
  },
  {
   "a": "0x1ee9a5fc09665909c0cce297c581703bfbb9197f",
@@ -1194,7 +1673,7 @@
   "split": "",
   "arrow": "\u2191",
   "fills": [],
-  "id": 41
+  "id": 53
  },
  {
   "a": "0x7c3db723f1d4d8cb9c550095203b686cb11e5c6b",
@@ -1218,7 +1697,7 @@
   "split": "",
   "arrow": "",
   "fills": [],
-  "id": 42
+  "id": 54
  },
  {
   "a": "0x1f0a343513aa6060488fabe96960e6d1e177f7aa",
@@ -1242,7 +1721,7 @@
   "split": "",
   "arrow": "\u2193",
   "fills": [],
-  "id": 43
+  "id": 55
  },
  {
   "a": "0x9ad091ca2e8f1bd69f27662edcb49dceeaa5bf3d",
@@ -1261,12 +1740,12 @@
   "ts": 1796500357,
   "held": 506.83,
   "heldUsd": 304.1,
-  "peak": 619.33,
+  "peak": 606.83,
   "chip": "With",
   "split": "1/2",
   "arrow": "",
   "fills": [],
-  "id": 44
+  "id": 56
  },
  {
   "a": "0x5a218c7ad04135830a45c41aaed7294df7809318",
@@ -1290,7 +1769,7 @@
   "split": "",
   "arrow": "\u2193",
   "fills": [],
-  "id": 45
+  "id": 57
  },
  {
   "a": "0x5a218c7ad04135830a45c41aaed7294df7809318",
@@ -1308,13 +1787,13 @@
   "shares": 40.0,
   "ts": 1796500279,
   "held": 101.14,
-  "heldUsd": 92.04,
+  "heldUsd": 93.55,
   "peak": 101.14,
   "chip": "First",
   "split": "",
   "arrow": "",
   "fills": [],
-  "id": 46
+  "id": 58
  },
  {
   "a": "0x0787a58e205a70320db638113fe8da18c8800ca3",
@@ -1338,7 +1817,7 @@
   "split": "2/2",
   "arrow": "\u2191",
   "fills": [],
-  "id": 47
+  "id": 59
  },
  {
   "a": "0x401ee31e9ebf9ab9f6315cd95faca5f950436fc9",
@@ -1362,7 +1841,7 @@
   "split": "2/2",
   "arrow": "\u2191",
   "fills": [],
-  "id": 48
+  "id": 60
  },
  {
   "a": "0x8a4c788f043023b8b28a762216d037e9f148532b",
@@ -1386,7 +1865,7 @@
   "split": "2/2",
   "arrow": "\u2191",
   "fills": [],
-  "id": 49
+  "id": 61
  },
  {
   "a": "0x5a218c7ad04135830a45c41aaed7294df7809318",
@@ -1404,13 +1883,13 @@
   "shares": 20.0,
   "ts": 1796500166,
   "held": 36.08,
-  "heldUsd": 35.68,
+  "heldUsd": 35.63,
   "peak": 36.08,
   "chip": "First",
   "split": "",
   "arrow": "\u2191",
   "fills": [],
-  "id": 50
+  "id": 62
  },
  {
   "a": "0x5a218c7ad04135830a45c41aaed7294df7809318",
@@ -1428,13 +1907,13 @@
   "shares": 20.0,
   "ts": 1796500166,
   "held": 36.08,
-  "heldUsd": 1.03,
+  "heldUsd": 0.4,
   "peak": 36.08,
   "chip": "First",
   "split": "",
   "arrow": "",
   "fills": [],
-  "id": 51
+  "id": 63
  },
  {
   "a": "0x5a218c7ad04135830a45c41aaed7294df7809318",
@@ -1458,7 +1937,7 @@
   "split": "",
   "arrow": "\u2191",
   "fills": [],
-  "id": 52
+  "id": 64
  },
  {
   "a": "0xa8c63f775ddbbe66b56614191747def3021444e8",
@@ -1482,7 +1961,7 @@
   "split": "5/5",
   "arrow": "",
   "fills": [],
-  "id": 53
+  "id": 65
  },
  {
   "a": "0x7c3db723f1d4d8cb9c550095203b686cb11e5c6b",
@@ -1621,7 +2100,7 @@
     "price": 0.4
    }
   ],
-  "id": 54
+  "id": 66
  },
  {
   "a": "0x7c3db723f1d4d8cb9c550095203b686cb11e5c6b",
@@ -1658,7 +2137,7 @@
     "price": 0.2452
    }
   ],
-  "id": 55
+  "id": 67
  },
  {
   "a": "0x5a218c7ad04135830a45c41aaed7294df7809318",
@@ -1676,13 +2155,13 @@
   "shares": 30.0,
   "ts": 1796499998,
   "held": 46.05,
-  "heldUsd": 34.31,
+  "heldUsd": 35.21,
   "peak": 139.78,
   "chip": "First",
   "split": "",
   "arrow": "\u2191",
   "fills": [],
-  "id": 56
+  "id": 68
  },
  {
   "a": "0x5a218c7ad04135830a45c41aaed7294df7809318",
@@ -1700,13 +2179,13 @@
   "shares": 26.0,
   "ts": 1796499997,
   "held": 40.0,
-  "heldUsd": 14.8,
+  "heldUsd": 11.2,
   "peak": 116.0,
   "chip": "First",
   "split": "",
   "arrow": "\u2191",
   "fills": [],
-  "id": 57
+  "id": 69
  },
  {
   "a": "0x154794795d978c5890b3f69264311f0bd966d066",
@@ -1730,7 +2209,7 @@
   "split": "3/5",
   "arrow": "",
   "fills": [],
-  "id": 58
+  "id": 70
  },
  {
   "a": "0xeca0c0888e34df59589c67fbe53dc7f298b5e8f8",
@@ -1754,7 +2233,7 @@
   "split": "11/12",
   "arrow": "\u2191",
   "fills": [],
-  "id": 59
+  "id": 71
  },
  {
   "a": "0x401ee31e9ebf9ab9f6315cd95faca5f950436fc9",
@@ -1778,7 +2257,7 @@
   "split": "4/4",
   "arrow": "\u2191",
   "fills": [],
-  "id": 60
+  "id": 72
  },
  {
   "a": "0x401ee31e9ebf9ab9f6315cd95faca5f950436fc9",
@@ -1802,7 +2281,7 @@
   "split": "4/4",
   "arrow": "\u2191",
   "fills": [],
-  "id": 61
+  "id": 73
  },
  {
   "a": "0x7c3db723f1d4d8cb9c550095203b686cb11e5c6b",
@@ -1826,7 +2305,7 @@
   "split": "",
   "arrow": "",
   "fills": [],
-  "id": 62
+  "id": 74
  },
  {
   "a": "0x9ad091ca2e8f1bd69f27662edcb49dceeaa5bf3d",
@@ -1850,7 +2329,7 @@
   "split": "5/9",
   "arrow": "",
   "fills": [],
-  "id": 63
+  "id": 75
  },
  {
   "a": "0x401ee31e9ebf9ab9f6315cd95faca5f950436fc9",
@@ -1868,13 +2347,13 @@
   "shares": 2000.0,
   "ts": 1796499541,
   "held": 2000.0,
-  "heldUsd": 192.0,
+  "heldUsd": 183.0,
   "peak": 2000.0,
   "chip": "Against",
   "split": "5/8",
   "arrow": "\u2193",
   "fills": [],
-  "id": 64
+  "id": 76
  },
  {
   "a": "0xa8c63f775ddbbe66b56614191747def3021444e8",
@@ -1892,13 +2371,13 @@
   "shares": 1000.0,
   "ts": 1796499526,
   "held": 2300.0,
-  "heldUsd": 144.9,
+  "heldUsd": 150.65,
   "peak": 2300.0,
   "chip": "With",
   "split": "4/7",
   "arrow": "\u2191",
   "fills": [],
-  "id": 65
+  "id": 77
  },
  {
   "a": "0x5a218c7ad04135830a45c41aaed7294df7809318",
@@ -1916,13 +2395,13 @@
   "shares": 8.99,
   "ts": 1796499502,
   "held": 8.99,
-  "heldUsd": 8.86,
+  "heldUsd": 8.84,
   "peak": 8.99,
   "chip": "Exited",
   "split": "",
   "arrow": "\u2193",
   "fills": [],
-  "id": 66
+  "id": 78
  },
  {
   "a": "0x5a218c7ad04135830a45c41aaed7294df7809318",
@@ -1940,13 +2419,13 @@
   "shares": 9.0,
   "ts": 1796499502,
   "held": 2.29,
-  "heldUsd": 1.46,
+  "heldUsd": 1.57,
   "peak": 11.28,
   "chip": "First",
   "split": "",
   "arrow": "\u2191",
   "fills": [],
-  "id": 67
+  "id": 79
  },
  {
   "a": "0x5a218c7ad04135830a45c41aaed7294df7809318",
@@ -1964,13 +2443,13 @@
   "shares": 9.0,
   "ts": 1796499502,
   "held": 1.1,
-  "heldUsd": 0.46,
+  "heldUsd": 0.4,
   "peak": 9.0,
   "chip": "Exited",
   "split": "",
   "arrow": "\u2193",
   "fills": [],
-  "id": 68
+  "id": 80
  },
  {
   "a": "0x5a218c7ad04135830a45c41aaed7294df7809318",
@@ -1988,13 +2467,13 @@
   "shares": 2.28,
   "ts": 1796499377,
   "held": 2.29,
-  "heldUsd": 1.46,
+  "heldUsd": 1.57,
   "peak": 11.28,
   "chip": "First",
   "split": "",
   "arrow": "\u2191",
   "fills": [],
-  "id": 69
+  "id": 81
  },
  {
   "a": "0x5a218c7ad04135830a45c41aaed7294df7809318",
@@ -2031,7 +2510,7 @@
     "price": 0.83
    }
   ],
-  "id": 70
+  "id": 82
  },
  {
   "a": "0x5a218c7ad04135830a45c41aaed7294df7809318",
@@ -2055,7 +2534,7 @@
   "split": "",
   "arrow": "",
   "fills": [],
-  "id": 71
+  "id": 83
  },
  {
   "a": "0x5a218c7ad04135830a45c41aaed7294df7809318",
@@ -2079,7 +2558,7 @@
   "split": "",
   "arrow": "",
   "fills": [],
-  "id": 72
+  "id": 84
  },
  {
   "a": "0x5a218c7ad04135830a45c41aaed7294df7809318",
@@ -2103,7 +2582,7 @@
   "split": "",
   "arrow": "\u2193",
   "fills": [],
-  "id": 73
+  "id": 85
  },
  {
   "a": "0x7c3db723f1d4d8cb9c550095203b686cb11e5c6b",
@@ -2127,7 +2606,7 @@
   "split": "",
   "arrow": "",
   "fills": [],
-  "id": 74
+  "id": 86
  },
  {
   "a": "0x5a218c7ad04135830a45c41aaed7294df7809318",
@@ -2144,14 +2623,14 @@
   "usd": 13.78,
   "shares": 20.0,
   "ts": 1796499071,
-  "held": 3739.48,
-  "heldUsd": 2690.55,
-  "peak": 3739.48,
+  "held": 3759.48,
+  "heldUsd": 2652.31,
+  "peak": 3759.48,
   "chip": "With",
   "split": "2/2",
   "arrow": "\u2191",
   "fills": [],
-  "id": 75
+  "id": 87
  },
  {
   "a": "0x5a218c7ad04135830a45c41aaed7294df7809318",
@@ -2175,7 +2654,7 @@
   "split": "",
   "arrow": "",
   "fills": [],
-  "id": 76
+  "id": 88
  },
  {
   "a": "0x5a218c7ad04135830a45c41aaed7294df7809318",
@@ -2199,7 +2678,7 @@
   "split": "",
   "arrow": "",
   "fills": [],
-  "id": 77
+  "id": 89
  },
  {
   "a": "0x5a218c7ad04135830a45c41aaed7294df7809318",
@@ -2223,7 +2702,7 @@
   "split": "",
   "arrow": "",
   "fills": [],
-  "id": 78
+  "id": 90
  },
  {
   "a": "0x5a218c7ad04135830a45c41aaed7294df7809318",
@@ -2247,7 +2726,7 @@
   "split": "",
   "arrow": "",
   "fills": [],
-  "id": 79
+  "id": 91
  },
  {
   "a": "0x5a218c7ad04135830a45c41aaed7294df7809318",
@@ -2271,7 +2750,7 @@
   "split": "",
   "arrow": "",
   "fills": [],
-  "id": 80
+  "id": 92
  },
  {
   "a": "0x5a218c7ad04135830a45c41aaed7294df7809318",
@@ -2289,13 +2768,13 @@
   "shares": 20.0,
   "ts": 1796499031,
   "held": 39.64,
-  "heldUsd": 4.76,
+  "heldUsd": 8.13,
   "peak": 39.85,
   "chip": "First",
   "split": "",
   "arrow": "\u2191",
   "fills": [],
-  "id": 81
+  "id": 93
  },
  {
   "a": "0x5a218c7ad04135830a45c41aaed7294df7809318",
@@ -2319,7 +2798,7 @@
   "split": "",
   "arrow": "\u2191",
   "fills": [],
-  "id": 82
+  "id": 94
  },
  {
   "a": "0x5a218c7ad04135830a45c41aaed7294df7809318",
@@ -2343,7 +2822,7 @@
   "split": "",
   "arrow": "",
   "fills": [],
-  "id": 83
+  "id": 95
  },
  {
   "a": "0x5a218c7ad04135830a45c41aaed7294df7809318",
@@ -2367,7 +2846,7 @@
   "split": "",
   "arrow": "",
   "fills": [],
-  "id": 84
+  "id": 96
  },
  {
   "a": "0x5a218c7ad04135830a45c41aaed7294df7809318",
@@ -2391,7 +2870,7 @@
   "split": "",
   "arrow": "",
   "fills": [],
-  "id": 85
+  "id": 97
  },
  {
   "a": "0x5a218c7ad04135830a45c41aaed7294df7809318",
@@ -2408,14 +2887,14 @@
   "usd": 13.82,
   "shares": 20.0,
   "ts": 1796498926,
-  "held": 3739.48,
-  "heldUsd": 2690.55,
-  "peak": 3739.48,
+  "held": 3759.48,
+  "heldUsd": 2652.31,
+  "peak": 3759.48,
   "chip": "With",
   "split": "2/2",
   "arrow": "\u2191",
   "fills": [],
-  "id": 86
+  "id": 98
  },
  {
   "a": "0xeca0c0888e34df59589c67fbe53dc7f298b5e8f8",
@@ -2439,7 +2918,7 @@
   "split": "11/12",
   "arrow": "\u2191",
   "fills": [],
-  "id": 87
+  "id": 99
  },
  {
   "a": "0x1f0a343513aa6060488fabe96960e6d1e177f7aa",
@@ -2463,7 +2942,7 @@
   "split": "13/15",
   "arrow": "",
   "fills": [],
-  "id": 88
+  "id": 100
  },
  {
   "a": "0x5a218c7ad04135830a45c41aaed7294df7809318",
@@ -2480,9 +2959,9 @@
   "usd": 36.18,
   "shares": 49.97,
   "ts": 1796498767,
-  "held": 32.37,
-  "heldUsd": 23.89,
-  "peak": 451.49,
+  "held": 49.99,
+  "heldUsd": 36.27,
+  "peak": 469.11,
   "chip": "Exited",
   "split": "",
   "arrow": "\u2193",
@@ -2536,7 +3015,7 @@
     "price": 0.724
    }
   ],
-  "id": 89
+  "id": 101
  },
  {
   "a": "0x5a218c7ad04135830a45c41aaed7294df7809318",
@@ -2553,9 +3032,9 @@
   "usd": 62.6,
   "shares": 90.0,
   "ts": 1796498759,
-  "held": 3739.48,
-  "heldUsd": 2690.55,
-  "peak": 3739.48,
+  "held": 3759.48,
+  "heldUsd": 2652.31,
+  "peak": 3759.48,
   "chip": "With",
   "split": "2/2",
   "arrow": "\u2191",
@@ -2615,7 +3094,7 @@
     "price": 0.694
    }
   ],
-  "id": 90
+  "id": 102
  },
  {
   "a": "0x5a218c7ad04135830a45c41aaed7294df7809318",
@@ -2633,13 +3112,13 @@
   "shares": 20.0,
   "ts": 1796498695,
   "held": 2.33,
-  "heldUsd": 0.64,
+  "heldUsd": 0.65,
   "peak": 20.0,
   "chip": "With",
   "split": "2/2",
   "arrow": "\u2191",
   "fills": [],
-  "id": 91
+  "id": 103
  },
  {
   "a": "0x5a218c7ad04135830a45c41aaed7294df7809318",
@@ -2663,7 +3142,7 @@
   "split": "1/1",
   "arrow": "",
   "fills": [],
-  "id": 92
+  "id": 104
  },
  {
   "a": "0x5a218c7ad04135830a45c41aaed7294df7809318",
@@ -2681,7 +3160,7 @@
   "shares": 119.15,
   "ts": 1796498615,
   "held": 3771.24,
-  "heldUsd": 2187.32,
+  "heldUsd": 2130.75,
   "peak": 3771.24,
   "chip": "First",
   "split": "",
@@ -2706,7 +3185,7 @@
     "price": 0.56
    }
   ],
-  "id": 93
+  "id": 105
  },
  {
   "a": "0x5a218c7ad04135830a45c41aaed7294df7809318",
@@ -2724,7 +3203,7 @@
   "shares": 119.11,
   "ts": 1796498615,
   "held": 4956.07,
-  "heldUsd": 1970.04,
+  "heldUsd": 1984.9,
   "peak": 4956.07,
   "chip": "First",
   "split": "",
@@ -2749,7 +3228,7 @@
     "price": 0.4082
    }
   ],
-  "id": 94
+  "id": 106
  },
  {
   "a": "0x0787a58e205a70320db638113fe8da18c8800ca3",
@@ -2786,7 +3265,7 @@
     "price": 0.505
    }
   ],
-  "id": 95
+  "id": 107
  },
  {
   "a": "0x1f0a343513aa6060488fabe96960e6d1e177f7aa",
@@ -2810,7 +3289,7 @@
   "split": "13/15",
   "arrow": "",
   "fills": [],
-  "id": 96
+  "id": 108
  },
  {
   "a": "0x5a218c7ad04135830a45c41aaed7294df7809318",
@@ -2834,7 +3313,7 @@
   "split": "",
   "arrow": "\u2191",
   "fills": [],
-  "id": 97
+  "id": 109
  },
  {
   "a": "0x08458f7e9d2858027de579e4c3ca305475496b6f",
@@ -2852,13 +3331,13 @@
   "shares": 1555.0,
   "ts": 1796498174,
   "held": 25621.99,
-  "heldUsd": 12183.26,
+  "heldUsd": 11914.23,
   "peak": 37185.8,
   "chip": "With",
   "split": "11/12",
   "arrow": "\u2191",
   "fills": [],
-  "id": 98
+  "id": 110
  },
  {
   "a": "0x60a92c8620846d81f5ea17b0564e0d4b7c545a71",
@@ -2882,7 +3361,7 @@
   "split": "4/6",
   "arrow": "\u2193",
   "fills": [],
-  "id": 99
+  "id": 111
  },
  {
   "a": "0x7c3db723f1d4d8cb9c550095203b686cb11e5c6b",
@@ -2906,7 +3385,7 @@
   "split": "6/8",
   "arrow": "\u2193",
   "fills": [],
-  "id": 100
+  "id": 112
  },
  {
   "a": "0x5a218c7ad04135830a45c41aaed7294df7809318",
@@ -2949,7 +3428,7 @@
     "price": 0.31
    }
   ],
-  "id": 101
+  "id": 113
  },
  {
   "a": "0x5a218c7ad04135830a45c41aaed7294df7809318",
@@ -2992,7 +3471,7 @@
     "price": 0.71
    }
   ],
-  "id": 102
+  "id": 114
  },
  {
   "a": "0x5a218c7ad04135830a45c41aaed7294df7809318",
@@ -3035,7 +3514,7 @@
     "price": 0.997
    }
   ],
-  "id": 103
+  "id": 115
  },
  {
   "a": "0x5a218c7ad04135830a45c41aaed7294df7809318",
@@ -3078,7 +3557,7 @@
     "price": 0.995
    }
   ],
-  "id": 104
+  "id": 116
  },
  {
   "a": "0x5a218c7ad04135830a45c41aaed7294df7809318",
@@ -3095,14 +3574,14 @@
   "usd": 14.07,
   "shares": 19.99,
   "ts": 1796497994,
-  "held": 3739.48,
-  "heldUsd": 2690.55,
-  "peak": 3739.48,
+  "held": 3759.48,
+  "heldUsd": 2652.31,
+  "peak": 3759.48,
   "chip": "With",
   "split": "2/2",
   "arrow": "\u2191",
   "fills": [],
-  "id": 105
+  "id": 117
  },
  {
   "a": "0x60a92c8620846d81f5ea17b0564e0d4b7c545a71",
@@ -3126,7 +3605,7 @@
   "split": "4/6",
   "arrow": "\u2193",
   "fills": [],
-  "id": 106
+  "id": 118
  },
  {
   "a": "0x5a218c7ad04135830a45c41aaed7294df7809318",
@@ -3144,7 +3623,7 @@
   "shares": 2100.0,
   "ts": 1796497892,
   "held": 3771.24,
-  "heldUsd": 2187.32,
+  "heldUsd": 2130.75,
   "peak": 3771.24,
   "chip": "First",
   "split": "",
@@ -3169,294 +3648,6 @@
     "price": 0.6
    }
   ],
-  "id": 107
- },
- {
-  "a": "0x5a218c7ad04135830a45c41aaed7294df7809318",
-  "n": "balthazar",
-  "avatar": "https://polymarket-upload.s3.us-east-2.amazonaws.com/profile-image-1873784-90701920-ed3d-4d2c-bfee-9129b7f735a0.gif",
-  "t": "Will Bitcoin dip to $35,000 by December 31, 2026?",
-  "url": "https://polymarket.com/event/what-price-will-bitcoin-hit-before-2027/will-bitcoin-dip-to-35000-by-december-31-2026-744-877-748-219-467-465-646-211-122-947-537-552-555-361-972-954-635-887-657-996-643",
-  "img": "https://polymarket-upload.s3.us-east-2.amazonaws.com/BTC+fullsize.png",
-  "cid": "0x2745c38ff0617cb345c1d2df19b4f74ea777508e07411e88eeb6ab3affcda2a2",
-  "slug": "will-bitcoin-dip-to-35000-by-december-31-2026-744-877-748-219-467-465-646-211-122-947-537-552-555-361-972-954-635-887-657-996-643",
-  "side": "BUY",
-  "out": "Yes",
-  "price": 0.3816,
-  "usd": 801.43,
-  "shares": 2099.99,
-  "ts": 1796497892,
-  "held": 4956.07,
-  "heldUsd": 1970.04,
-  "peak": 4956.07,
-  "chip": "First",
-  "split": "",
-  "arrow": "",
-  "fills": [],
-  "id": 108
- },
- {
-  "a": "0x5a218c7ad04135830a45c41aaed7294df7809318",
-  "n": "balthazar",
-  "avatar": "https://polymarket-upload.s3.us-east-2.amazonaws.com/profile-image-1873784-90701920-ed3d-4d2c-bfee-9129b7f735a0.gif",
-  "t": "Will TIME\u2019s 2026 Person of the Year fall under Russia / Ukraine?",
-  "url": "https://polymarket.com/event/time-person-of-the-year-2026-which-theme/will-times-2026-person-of-the-year-fall-under-russia-ukraine",
-  "img": "https://polymarket-upload.s3.us-east-2.amazonaws.com/time-2024-person-of-the-year-opFCUnLfR7Sv.png",
-  "cid": "0x2543847b2468adc62e0f44ea7d16f12b5709170afe8d2c7d3841a18319524a63",
-  "slug": "will-times-2026-person-of-the-year-fall-under-russia-ukraine",
-  "side": "BUY",
-  "out": "No",
-  "price": 0.9881,
-  "usd": 11.26,
-  "shares": 11.4,
-  "ts": 1796497885,
-  "held": 0.0,
-  "heldUsd": 0.0,
-  "peak": 11.4,
-  "chip": "Against",
-  "split": "2/2",
-  "arrow": "",
-  "fills": [],
-  "id": 109
- },
- {
-  "a": "0x5a218c7ad04135830a45c41aaed7294df7809318",
-  "n": "balthazar",
-  "avatar": "https://polymarket-upload.s3.us-east-2.amazonaws.com/profile-image-1873784-90701920-ed3d-4d2c-bfee-9129b7f735a0.gif",
-  "t": "Will TIME\u2019s 2026 Person of the Year fall under Health / Climate?",
-  "url": "https://polymarket.com/event/time-person-of-the-year-2026-which-theme/will-times-2026-person-of-the-year-fall-under-health-climate",
-  "img": "https://polymarket-upload.s3.us-east-2.amazonaws.com/time-2024-person-of-the-year-opFCUnLfR7Sv.png",
-  "cid": "0x65b7afcb10691813512572ef92230ab964d010fcbea2e854e74d2441710c009e",
-  "slug": "will-times-2026-person-of-the-year-fall-under-health-climate",
-  "side": "BUY",
-  "out": "No",
-  "price": 0.9752,
-  "usd": 11.11,
-  "shares": 11.39,
-  "ts": 1796497885,
-  "held": 0.0,
-  "heldUsd": 0.0,
-  "peak": 11.39,
-  "chip": "First",
-  "split": "",
-  "arrow": "",
-  "fills": [],
-  "id": 110
- },
- {
-  "a": "0x5a218c7ad04135830a45c41aaed7294df7809318",
-  "n": "balthazar",
-  "avatar": "https://polymarket-upload.s3.us-east-2.amazonaws.com/profile-image-1873784-90701920-ed3d-4d2c-bfee-9129b7f735a0.gif",
-  "t": "Will TIME\u2019s 2026 Person of the Year fall under Business / Economy?",
-  "url": "https://polymarket.com/event/time-person-of-the-year-2026-which-theme/will-times-2026-person-of-the-year-fall-under-business-economy",
-  "img": "https://polymarket-upload.s3.us-east-2.amazonaws.com/time-2024-person-of-the-year-opFCUnLfR7Sv.png",
-  "cid": "0x6c4364b0a75d4c62ed85006b5a765c1988d99ea40b264979c1f769a73828e33e",
-  "slug": "will-times-2026-person-of-the-year-fall-under-business-economy",
-  "side": "BUY",
-  "out": "No",
-  "price": 0.9812,
-  "usd": 11.18,
-  "shares": 11.4,
-  "ts": 1796497885,
-  "held": 0.0,
-  "heldUsd": 0.0,
-  "peak": 11.4,
-  "chip": "Against",
-  "split": "1/1",
-  "arrow": "",
-  "fills": [],
-  "id": 111
- },
- {
-  "a": "0x5a218c7ad04135830a45c41aaed7294df7809318",
-  "n": "balthazar",
-  "avatar": "https://polymarket-upload.s3.us-east-2.amazonaws.com/profile-image-1873784-90701920-ed3d-4d2c-bfee-9129b7f735a0.gif",
-  "t": "Will TIME\u2019s 2026 Person of the Year fall under Sports?",
-  "url": "https://polymarket.com/event/time-person-of-the-year-2026-which-theme/will-times-2026-person-of-the-year-fall-under-sports",
-  "img": "https://polymarket-upload.s3.us-east-2.amazonaws.com/time-2024-person-of-the-year-opFCUnLfR7Sv.png",
-  "cid": "0x7591bfd8c076dec5e81688b5faccb78e8a7e92fb1da6fa334d1bae1173310f7c",
-  "slug": "will-times-2026-person-of-the-year-fall-under-sports",
-  "side": "BUY",
-  "out": "No",
-  "price": 0.9891,
-  "usd": 11.27,
-  "shares": 11.4,
-  "ts": 1796497885,
-  "held": 0.0,
-  "heldUsd": 0.0,
-  "peak": 11.4,
-  "chip": "Against",
-  "split": "2/2",
-  "arrow": "",
-  "fills": [],
-  "id": 112
- },
- {
-  "a": "0x5a218c7ad04135830a45c41aaed7294df7809318",
-  "n": "balthazar",
-  "avatar": "https://polymarket-upload.s3.us-east-2.amazonaws.com/profile-image-1873784-90701920-ed3d-4d2c-bfee-9129b7f735a0.gif",
-  "t": "Will TIME\u2019s 2026 Person of the Year fall under Religion?",
-  "url": "https://polymarket.com/event/time-person-of-the-year-2026-which-theme/will-times-2026-person-of-the-year-fall-under-religion",
-  "img": "https://polymarket-upload.s3.us-east-2.amazonaws.com/time-2024-person-of-the-year-opFCUnLfR7Sv.png",
-  "cid": "0x91cbd5a63bc518fe9fd0d31cd8d00cc5eca2eb77fa3eec8d5815a1c4112c7def",
-  "slug": "will-times-2026-person-of-the-year-fall-under-religion",
-  "side": "BUY",
-  "out": "No",
-  "price": 0.9614,
-  "usd": 10.95,
-  "shares": 11.39,
-  "ts": 1796497885,
-  "held": 0.0,
-  "heldUsd": 0.0,
-  "peak": 11.39,
-  "chip": "Against",
-  "split": "2/2",
-  "arrow": "",
-  "fills": [],
-  "id": 113
- },
- {
-  "a": "0x5a218c7ad04135830a45c41aaed7294df7809318",
-  "n": "balthazar",
-  "avatar": "https://polymarket-upload.s3.us-east-2.amazonaws.com/profile-image-1873784-90701920-ed3d-4d2c-bfee-9129b7f735a0.gif",
-  "t": "Will TIME\u2019s 2026 Person of the Year fall under Other World Leaders?",
-  "url": "https://polymarket.com/event/time-person-of-the-year-2026-which-theme/will-times-2026-person-of-the-year-fall-under-other-world-leaders",
-  "img": "https://polymarket-upload.s3.us-east-2.amazonaws.com/time-2024-person-of-the-year-opFCUnLfR7Sv.png",
-  "cid": "0x9c3e94694012dc800a102ac1dbb7ad83ce5b99b6bf6d5f7af81b86e4643162f3",
-  "slug": "will-times-2026-person-of-the-year-fall-under-other-world-leaders",
-  "side": "BUY",
-  "out": "No",
-  "price": 0.9406,
-  "usd": 10.72,
-  "shares": 11.39,
-  "ts": 1796497885,
-  "held": 0.1,
-  "heldUsd": 0.09,
-  "peak": 11.39,
-  "chip": "First",
-  "split": "",
-  "arrow": "\u2191",
-  "fills": [],
-  "id": 114
- },
- {
-  "a": "0x5a218c7ad04135830a45c41aaed7294df7809318",
-  "n": "balthazar",
-  "avatar": "https://polymarket-upload.s3.us-east-2.amazonaws.com/profile-image-1873784-90701920-ed3d-4d2c-bfee-9129b7f735a0.gif",
-  "t": "Will TIME\u2019s 2026 Person of the Year fall under another theme?",
-  "url": "https://polymarket.com/event/time-person-of-the-year-2026-which-theme/will-times-2026-person-of-the-year-fall-under-another-theme",
-  "img": "https://polymarket-upload.s3.us-east-2.amazonaws.com/time-2024-person-of-the-year-opFCUnLfR7Sv.png",
-  "cid": "0xf1c28f21bdfae1bc5bf4ccba7ceeef6b7063e6adffd306f3924492fd2bb52a5e",
-  "slug": "will-times-2026-person-of-the-year-fall-under-another-theme",
-  "side": "BUY",
-  "out": "No",
-  "price": 0.9733,
-  "usd": 11.09,
-  "shares": 11.4,
-  "ts": 1796497885,
-  "held": 0.0,
-  "heldUsd": 0.0,
-  "peak": 11.4,
-  "chip": "Against",
-  "split": "1/1",
-  "arrow": "",
-  "fills": [],
-  "id": 115
- },
- {
-  "a": "0x5a218c7ad04135830a45c41aaed7294df7809318",
-  "n": "balthazar",
-  "avatar": "https://polymarket-upload.s3.us-east-2.amazonaws.com/profile-image-1873784-90701920-ed3d-4d2c-bfee-9129b7f735a0.gif",
-  "t": "Will TIME\u2019s 2026 Person of the Year fall under Protest / Activism?",
-  "url": "https://polymarket.com/event/time-person-of-the-year-2026-which-theme/will-times-2026-person-of-the-year-fall-under-protest-activism",
-  "img": "https://polymarket-upload.s3.us-east-2.amazonaws.com/time-2024-person-of-the-year-opFCUnLfR7Sv.png",
-  "cid": "0xfc1fb9cc9e8780cd38b3efcc0b300a915cfd6616063f2c96fc2aa7c1d4052b8a",
-  "slug": "will-times-2026-person-of-the-year-fall-under-protest-activism",
-  "side": "BUY",
-  "out": "No",
-  "price": 0.9307,
-  "usd": 10.61,
-  "shares": 11.4,
-  "ts": 1796497885,
-  "held": 0.0,
-  "heldUsd": 0.0,
-  "peak": 11.4,
-  "chip": "Against",
-  "split": "2/2",
-  "arrow": "",
-  "fills": [],
-  "id": 116
- },
- {
-  "a": "0x5a218c7ad04135830a45c41aaed7294df7809318",
-  "n": "balthazar",
-  "avatar": "https://polymarket-upload.s3.us-east-2.amazonaws.com/profile-image-1873784-90701920-ed3d-4d2c-bfee-9129b7f735a0.gif",
-  "t": "Will TIME\u2019s 2026 Person of the Year fall under Democrats / Midterms?",
-  "url": "https://polymarket.com/event/time-person-of-the-year-2026-which-theme/will-times-2026-person-of-the-year-fall-under-democrats-midterms",
-  "img": "https://polymarket-upload.s3.us-east-2.amazonaws.com/time-2024-person-of-the-year-opFCUnLfR7Sv.png",
-  "cid": "0x46375e6b364dd2226b5026e608e931c833f9533d6be62ec56c65df95df1799b5",
-  "slug": "will-times-2026-person-of-the-year-fall-under-democrats-midterms",
-  "side": "BUY",
-  "out": "No",
-  "price": 0.6423,
-  "usd": 7.32,
-  "shares": 11.39,
-  "ts": 1796497883,
-  "held": 0.0,
-  "heldUsd": 0.0,
-  "peak": 11.39,
-  "chip": "Against",
-  "split": "4/6",
-  "arrow": "\u2193",
-  "fills": [],
-  "id": 117
- },
- {
-  "a": "0x5a218c7ad04135830a45c41aaed7294df7809318",
-  "n": "balthazar",
-  "avatar": "https://polymarket-upload.s3.us-east-2.amazonaws.com/profile-image-1873784-90701920-ed3d-4d2c-bfee-9129b7f735a0.gif",
-  "t": "Will TIME\u2019s 2026 Person of the Year fall under Tech / AI / Space?",
-  "url": "https://polymarket.com/event/time-person-of-the-year-2026-which-theme/will-times-2026-person-of-the-year-fall-under-tech-ai-space",
-  "img": "https://polymarket-upload.s3.us-east-2.amazonaws.com/time-2024-person-of-the-year-opFCUnLfR7Sv.png",
-  "cid": "0x55a24068e5ab18a424d7b39d97604c69f45b9632ef9e0e8274d47c5b4a2e385e",
-  "slug": "will-times-2026-person-of-the-year-fall-under-tech-ai-space",
-  "side": "BUY",
-  "out": "No",
-  "price": 0.85,
-  "usd": 9.69,
-  "shares": 11.4,
-  "ts": 1796497883,
-  "held": 0.15,
-  "heldUsd": 0.13,
-  "peak": 11.4,
-  "chip": "Against",
-  "split": "2/4",
-  "arrow": "\u2193",
-  "fills": [],
-  "id": 118
- },
- {
-  "a": "0x5a218c7ad04135830a45c41aaed7294df7809318",
-  "n": "balthazar",
-  "avatar": "https://polymarket-upload.s3.us-east-2.amazonaws.com/profile-image-1873784-90701920-ed3d-4d2c-bfee-9129b7f735a0.gif",
-  "t": "Will TIME\u2019s 2026 Person of the Year fall under Trump / Republicans?",
-  "url": "https://polymarket.com/event/time-person-of-the-year-2026-which-theme/will-times-2026-person-of-the-year-fall-under-trump-republicans",
-  "img": "https://polymarket-upload.s3.us-east-2.amazonaws.com/time-2024-person-of-the-year-opFCUnLfR7Sv.png",
-  "cid": "0xdcb5498b34bd6020ebd432712771d45320b6242637ffc9ea315fd5d2d4dd0019",
-  "slug": "will-times-2026-person-of-the-year-fall-under-trump-republicans",
-  "side": "BUY",
-  "out": "No",
-  "price": 0.9207,
-  "usd": 10.49,
-  "shares": 11.39,
-  "ts": 1796497883,
-  "held": 0.0,
-  "heldUsd": 0.0,
-  "peak": 11.39,
-  "chip": "Against",
-  "split": "4/4",
-  "arrow": "",
-  "fills": [],
   "id": 119
  }
 ]
