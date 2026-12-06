@@ -152,15 +152,15 @@
   ],
   "endDate": "2026-12-09",
   "icon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/fed-decision-in-september-762-c4RyWuxRPo1L.jpg",
-  "total": 1556932.7992,
+  "total": 1556263.0067,
   "holders": [
    {
     "trader": "mr.ozi",
     "outcome": "No",
     "size": 25000.0,
     "avgPrice": 0.9925,
-    "curPrice": 0.9855,
-    "currentValue": 24637.5,
+    "curPrice": 0.985,
+    "currentValue": 24625.0,
     "asset": "8077351031134730167836761678618167504307708651130165095377248922919635337796",
     "fe": 1795042906
    },
@@ -169,8 +169,8 @@
     "outcome": "Yes",
     "size": 236771.75,
     "avgPrice": 0.0333,
-    "curPrice": 0.0145,
-    "currentValue": 3433.1903,
+    "curPrice": 0.015,
+    "currentValue": 3551.5762,
     "asset": "42865728742506860386768556888821101266630139112044622335353850919229585308601",
     "fe": 1795617725
    },
@@ -179,8 +179,8 @@
     "outcome": "No",
     "size": 1376698.3564,
     "avgPrice": 0.9828,
-    "curPrice": 0.9855,
-    "currentValue": 1356736.2302,
+    "curPrice": 0.985,
+    "currentValue": 1356047.8811,
     "asset": "8077351031134730167836761678618167504307708651130165095377248922919635337796",
     "fe": 1796014050
    },
@@ -189,14 +189,14 @@
     "outcome": "No",
     "size": 174658.4258,
     "avgPrice": 0.9587,
-    "curPrice": 0.9855,
-    "currentValue": 172125.8787,
+    "curPrice": 0.985,
+    "currentValue": 172038.5494,
     "asset": "8077351031134730167836761678618167504307708651130165095377248922919635337796",
     "fe": 1795128307
    }
   ],
   "bid": 0.014,
-  "ask": 0.015
+  "ask": 0.016
  },
  {
   "conditionId": "0x8a4196617dcb703e49d9bb36d3847bf6a75fd364dbd19f8d408ac944bf1a03d8",
@@ -673,56 +673,6 @@
   "ask": 0.018
  },
  {
-  "conditionId": "0x48b0b0bca515f68fccf95af4793dbd0edbfec1f8ec6e8df2c0f69ba74f8c4722",
-  "title": "Trump out as President before 2027?",
-  "slug": "trump-out-as-president-before-2027",
-  "eventSlug": "trump-out-as-president-before-2027",
-  "tags": [
-   "Politics",
-   "Trump",
-   "Geopolitics",
-   "Elections",
-   "Epstein"
-  ],
-  "endDate": "2027-01-01",
-  "icon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/trump-out-as-president-by-march-31-c3SENQhH7Ao1.jpg",
-  "total": 441688.6896,
-  "holders": [
-   {
-    "trader": "Car",
-    "outcome": "No",
-    "size": 1108.44,
-    "avgPrice": 0.961,
-    "curPrice": 0.979,
-    "currentValue": 1085.1627,
-    "asset": "2849827372590072151380088930233312280478318575453624773762283369907909283027",
-    "fe": 1787217882
-   },
-   {
-    "trader": "elmcap2",
-    "outcome": "No",
-    "size": 444555.0354,
-    "avgPrice": 0.9379,
-    "curPrice": 0.979,
-    "currentValue": 435219.3797,
-    "asset": "2849827372590072151380088930233312280478318575453624773762283369907909283027",
-    "fe": 1774311991
-   },
-   {
-    "trader": "archaic",
-    "outcome": "No",
-    "size": 5499.6397,
-    "avgPrice": 0.98,
-    "curPrice": 0.979,
-    "currentValue": 5384.1472,
-    "asset": "2849827372590072151380088930233312280478318575453624773762283369907909283027",
-    "fe": 1762452713
-   }
-  ],
-  "bid": 0.02,
-  "ask": 0.022
- },
- {
   "conditionId": "0xa467b14d51f01b957109d9cbb1d6c124fab2a089d52ed8f471d23c2812e743b7",
   "title": "Xi Jinping out before 2027?",
   "slug": "xi-jinping-out-before-2027",
@@ -761,6 +711,56 @@
   ],
   "bid": 0.013,
   "ask": 0.014
+ },
+ {
+  "conditionId": "0x48b0b0bca515f68fccf95af4793dbd0edbfec1f8ec6e8df2c0f69ba74f8c4722",
+  "title": "Trump out as President before 2027?",
+  "slug": "trump-out-as-president-before-2027",
+  "eventSlug": "trump-out-as-president-before-2027",
+  "tags": [
+   "Politics",
+   "Trump",
+   "Geopolitics",
+   "Elections",
+   "Epstein"
+  ],
+  "endDate": "2027-01-01",
+  "icon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/trump-out-as-president-by-march-31-c3SENQhH7Ao1.jpg",
+  "total": 439432.874,
+  "holders": [
+   {
+    "trader": "Car",
+    "outcome": "No",
+    "size": 1108.44,
+    "avgPrice": 0.961,
+    "curPrice": 0.974,
+    "currentValue": 1079.6205,
+    "asset": "2849827372590072151380088930233312280478318575453624773762283369907909283027",
+    "fe": 1787217882
+   },
+   {
+    "trader": "elmcap2",
+    "outcome": "No",
+    "size": 444555.0354,
+    "avgPrice": 0.9379,
+    "curPrice": 0.974,
+    "currentValue": 432996.6045,
+    "asset": "2849827372590072151380088930233312280478318575453624773762283369907909283027",
+    "fe": 1774311991
+   },
+   {
+    "trader": "archaic",
+    "outcome": "No",
+    "size": 5499.6397,
+    "avgPrice": 0.98,
+    "curPrice": 0.974,
+    "currentValue": 5356.649,
+    "asset": "2849827372590072151380088930233312280478318575453624773762283369907909283027",
+    "fe": 1762452713
+   }
+  ],
+  "bid": 0.02,
+  "ask": 0.022
  },
  {
   "conditionId": "0x9b1a03b41a1a68c209e9c3caf3d8af3f878420d6dbe8cb8afffd66049e73b114",
@@ -1583,15 +1583,15 @@
   ],
   "endDate": "2026-10-28",
   "icon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/israel-benjamin-netanyahu-9221e795d7.jpg",
-  "total": 136407.9487,
+  "total": 136710.85220000002,
   "holders": [
    {
     "trader": "Dropper",
     "outcome": "No",
     "size": 69298.6661,
     "avgPrice": 0.6745,
-    "curPrice": 0.9195,
-    "currentValue": 63720.1234,
+    "curPrice": 0.922,
+    "currentValue": 63893.3701,
     "asset": "54533569528927082430133047556849600511985191158927477533124630301934489498530",
     "fe": 1789769089
    },
@@ -1600,8 +1600,8 @@
     "outcome": "Yes",
     "size": 25000.0,
     "avgPrice": 0.14,
-    "curPrice": 0.0805,
-    "currentValue": 2012.5,
+    "curPrice": 0.078,
+    "currentValue": 1950.0,
     "asset": "20006732765674855733524007935991362439352594042415161039767275461950712817548",
     "fe": 1793643886
    },
@@ -1610,8 +1610,8 @@
     "outcome": "No",
     "size": 70104.1768,
     "avgPrice": 0.8419,
-    "curPrice": 0.9195,
-    "currentValue": 64460.7906,
+    "curPrice": 0.922,
+    "currentValue": 64636.051,
     "asset": "54533569528927082430133047556849600511985191158927477533124630301934489498530",
     "fe": 1789715898
    },
@@ -1620,8 +1620,8 @@
     "outcome": "No",
     "size": 584.6054,
     "avgPrice": 0.9109,
-    "curPrice": 0.9195,
-    "currentValue": 537.5447,
+    "curPrice": 0.922,
+    "currentValue": 539.0062,
     "asset": "54533569528927082430133047556849600511985191158927477533124630301934489498530",
     "fe": 1792441449
    },
@@ -1630,8 +1630,8 @@
     "outcome": "No",
     "size": 4349.9727,
     "avgPrice": 0.7452,
-    "curPrice": 0.9195,
-    "currentValue": 3999.7999,
+    "curPrice": 0.922,
+    "currentValue": 4010.6748,
     "asset": "54533569528927082430133047556849600511985191158927477533124630301934489498530",
     "fe": 1790090554
    },
@@ -1640,14 +1640,14 @@
     "outcome": "No",
     "size": 1824.024,
     "avgPrice": 0.8583,
-    "curPrice": 0.9195,
-    "currentValue": 1677.1901,
+    "curPrice": 0.922,
+    "currentValue": 1681.7501,
     "asset": "54533569528927082430133047556849600511985191158927477533124630301934489498530",
     "fe": 1779575479
    }
   ],
-  "bid": 0.08,
-  "ask": 0.081
+  "bid": 0.078,
+  "ask": 0.08
  },
  {
   "conditionId": "0x67f3f8d0a0ecdfc008c99650284a4674388a8c3029b0eb7ca0abd65dde8d996f",
@@ -1872,15 +1872,15 @@
   ],
   "endDate": "2027-01-01",
   "icon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/will-russia-invade-a-nato-country-in-2025-VY0jfZfvLhyJ.jpg",
-  "total": 97740.3742,
+  "total": 92506.3814,
   "holders": [
    {
     "trader": "paddaa",
     "outcome": "No",
     "size": 22828.8512,
     "avgPrice": 0.6448,
-    "curPrice": 0.542,
-    "currentValue": 12373.2373,
+    "curPrice": 0.574,
+    "currentValue": 13103.7606,
     "asset": "51698214404532449352833914053067171075562539196210705780429668172498799481236",
     "fe": 1796403399
    },
@@ -1889,8 +1889,8 @@
     "outcome": "Yes",
     "size": 5087.79,
     "avgPrice": 0.2734,
-    "curPrice": 0.458,
-    "currentValue": 2330.2078,
+    "curPrice": 0.426,
+    "currentValue": 2167.3985,
     "asset": "89545122959011212920997741675079804936499221450180070282016623810377956112511",
     "fe": 1796313272
    },
@@ -1899,8 +1899,8 @@
     "outcome": "Yes",
     "size": 19999.5247,
     "avgPrice": 0.2343,
-    "curPrice": 0.458,
-    "currentValue": 9159.7823,
+    "curPrice": 0.426,
+    "currentValue": 8519.7975,
     "asset": "89545122959011212920997741675079804936499221450180070282016623810377956112511",
     "fe": 1790942688
    },
@@ -1909,8 +1909,8 @@
     "outcome": "Yes",
     "size": 43157.0809,
     "avgPrice": 0.1814,
-    "curPrice": 0.458,
-    "currentValue": 19765.943,
+    "curPrice": 0.426,
+    "currentValue": 18384.9165,
     "asset": "89545122959011212920997741675079804936499221450180070282016623810377956112511",
     "fe": 1790943285
    },
@@ -1919,14 +1919,14 @@
     "outcome": "Yes",
     "size": 118146.7332,
     "avgPrice": 0.1696,
-    "curPrice": 0.458,
-    "currentValue": 54111.2038,
+    "curPrice": 0.426,
+    "currentValue": 50330.5083,
     "asset": "89545122959011212920997741675079804936499221450180070282016623810377956112511",
     "fe": 1795247515
    }
   ],
-  "bid": 0.429,
-  "ask": 0.487
+  "bid": 0.432,
+  "ask": 0.475
  },
  {
   "conditionId": "0x8bdeac60c92d3bc494792fd334ca181b0cf70355f23dca4098d558280b554c81",
@@ -2681,15 +2681,15 @@
   ],
   "endDate": "2027-01-01",
   "icon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/h100-e59121038c.jpg",
-  "total": 45409.279,
+  "total": 45919.570100000004,
   "holders": [
    {
     "trader": "paddaa",
     "outcome": "No",
     "size": 5534.56,
     "avgPrice": 0.774,
-    "curPrice": 0.875,
-    "currentValue": 4842.74,
+    "curPrice": 0.885,
+    "currentValue": 4898.0856,
     "asset": "46807015768485011453353337490703995184311819415093969955388320911741004119149",
     "fe": 1796413781
    },
@@ -2698,8 +2698,8 @@
     "outcome": "No",
     "size": 45494.55,
     "avgPrice": 0.7056,
-    "curPrice": 0.875,
-    "currentValue": 39807.7312,
+    "curPrice": 0.885,
+    "currentValue": 40262.6767,
     "asset": "46807015768485011453353337490703995184311819415093969955388320911741004119149",
     "fe": 1796153087
    },
@@ -3127,15 +3127,15 @@
   ],
   "endDate": "2027-01-01",
   "icon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/us-recognizes-reza-pahlavi-as-leader-of-iran-before-august-YT6ouotabJ3S.jpg",
-  "total": 36010.6775,
+  "total": 35973.8568,
   "holders": [
    {
     "trader": "Car",
     "outcome": "No",
     "size": 2000.0212,
     "avgPrice": 0.9557,
-    "curPrice": 0.978,
-    "currentValue": 1956.0208,
+    "curPrice": 0.977,
+    "currentValue": 1954.0208,
     "asset": "16507531654323613440839711226389584097745237130431039493320761537250304112351",
     "fe": 1767822967
    },
@@ -3144,8 +3144,8 @@
     "outcome": "No",
     "size": 5592.6032,
     "avgPrice": 0.9592,
-    "curPrice": 0.978,
-    "currentValue": 5469.5659,
+    "curPrice": 0.977,
+    "currentValue": 5463.9733,
     "asset": "16507531654323613440839711226389584097745237130431039493320761537250304112351",
     "fe": 1768026372
    },
@@ -3154,8 +3154,8 @@
     "outcome": "No",
     "size": 24061.7351,
     "avgPrice": 0.8099,
-    "curPrice": 0.978,
-    "currentValue": 23532.377,
+    "curPrice": 0.977,
+    "currentValue": 23508.3152,
     "asset": "16507531654323613440839711226389584097745237130431039493320761537250304112351",
     "fe": 1767889094
    },
@@ -3164,8 +3164,8 @@
     "outcome": "No",
     "size": 4000.0,
     "avgPrice": 0.9783,
-    "curPrice": 0.978,
-    "currentValue": 3912.0,
+    "curPrice": 0.977,
+    "currentValue": 3908.0,
     "asset": "16507531654323613440839711226389584097745237130431039493320761537250304112351",
     "fe": 1794324447
    },
@@ -3174,14 +3174,14 @@
     "outcome": "No",
     "size": 1166.3741,
     "avgPrice": 0.8875,
-    "curPrice": 0.978,
-    "currentValue": 1140.7138,
+    "curPrice": 0.977,
+    "currentValue": 1139.5475,
     "asset": "16507531654323613440839711226389584097745237130431039493320761537250304112351",
     "fe": 1767903476
    }
   ],
   "bid": 0.019,
-  "ask": 0.025
+  "ask": 0.027
  },
  {
   "conditionId": "0x94b15ec92ba54c03421a54d18dc6d461ef44a942e1df80146780494259a7a7cb",
@@ -3244,7 +3244,7 @@
   ],
   "endDate": "2027-01-01",
   "icon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/venezuela-leader-end-of-2026-lOfqbUxiKAsg.png",
-  "total": 35274.5826,
+  "total": 35279.6632,
   "holders": [
    {
     "trader": "paddaa",
@@ -3269,10 +3269,10 @@
    {
     "trader": "Trump2028",
     "outcome": "No",
-    "size": 30297.0662,
+    "size": 30302.3862,
     "avgPrice": 0.9185,
     "curPrice": 0.955,
-    "currentValue": 28933.6982,
+    "currentValue": 28938.7788,
     "asset": "6638895201070039547671726076818069674458322142629985177641367819559425166288",
     "fe": 1795709455
    }
@@ -3422,15 +3422,15 @@
   ],
   "endDate": "2027-01-01",
   "icon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/will-google-have-the-top-ai-model-on-february-28-MS2LhSAdlHGk.jpg",
-  "total": 33668.105599999995,
+  "total": 33269.6664,
   "holders": [
    {
     "trader": "paddaa",
     "outcome": "Yes",
     "size": 2534.7791,
     "avgPrice": 0.8597,
-    "curPrice": 0.845,
-    "currentValue": 2141.8884,
+    "curPrice": 0.835,
+    "currentValue": 2116.5406,
     "asset": "46179164836162469124070224186387483861653666680647006036020478594822732769561",
     "fe": 1795141924
    },
@@ -3439,8 +3439,8 @@
     "outcome": "Yes",
     "size": 12524.8236,
     "avgPrice": 0.7242,
-    "curPrice": 0.845,
-    "currentValue": 10583.476,
+    "curPrice": 0.835,
+    "currentValue": 10458.2277,
     "asset": "46179164836162469124070224186387483861653666680647006036020478594822732769561",
     "fe": 1792995771
    },
@@ -3449,8 +3449,8 @@
     "outcome": "Yes",
     "size": 4271.1054,
     "avgPrice": 0.7943,
-    "curPrice": 0.845,
-    "currentValue": 3609.0841,
+    "curPrice": 0.835,
+    "currentValue": 3566.373,
     "asset": "46179164836162469124070224186387483861653666680647006036020478594822732769561",
     "fe": 1794897761
    },
@@ -3459,8 +3459,8 @@
     "outcome": "Yes",
     "size": 3333.0,
     "avgPrice": 0.79,
-    "curPrice": 0.845,
-    "currentValue": 2816.385,
+    "curPrice": 0.835,
+    "currentValue": 2783.055,
     "asset": "46179164836162469124070224186387483861653666680647006036020478594822732769561",
     "fe": 1795562885
    },
@@ -3469,8 +3469,8 @@
     "outcome": "Yes",
     "size": 1000.0,
     "avgPrice": 0.79,
-    "curPrice": 0.845,
-    "currentValue": 845.0,
+    "curPrice": 0.835,
+    "currentValue": 835.0,
     "asset": "46179164836162469124070224186387483861653666680647006036020478594822732769561",
     "fe": 1795562885
    },
@@ -3479,8 +3479,8 @@
     "outcome": "Yes",
     "size": 13025.42,
     "avgPrice": 0.5188,
-    "curPrice": 0.845,
-    "currentValue": 11006.4799,
+    "curPrice": 0.835,
+    "currentValue": 10876.2257,
     "asset": "46179164836162469124070224186387483861653666680647006036020478594822732769561",
     "fe": 1792663074
    },
@@ -3489,14 +3489,14 @@
     "outcome": "Yes",
     "size": 3154.7837,
     "avgPrice": 0.7048,
-    "curPrice": 0.845,
-    "currentValue": 2665.7922,
+    "curPrice": 0.835,
+    "currentValue": 2634.2444,
     "asset": "46179164836162469124070224186387483861653666680647006036020478594822732769561",
     "fe": 1783299061
    }
   ],
-  "bid": 0.84,
-  "ask": 0.85
+  "bid": 0.83,
+  "ask": 0.84
  },
  {
   "conditionId": "0xbac0af08637f25aae0d661b4f270626a57b2a3a65f81a26c2e4d6deee89edf51",
@@ -3639,15 +3639,15 @@
   ],
   "endDate": "2026-10-28",
   "icon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/israel-gadi-eizenkot-ccb92a000c.jpg",
-  "total": 30649.3316,
+  "total": 30666.199699999997,
   "holders": [
    {
     "trader": "denizz",
     "outcome": "Yes",
     "size": 28512.3085,
     "avgPrice": 0.8482,
-    "curPrice": 0.9085,
-    "currentValue": 25903.4323,
+    "curPrice": 0.909,
+    "currentValue": 25917.6884,
     "asset": "52487256270918227930942830546248720603566203568229607048093730748840489555808",
     "fe": 1796292989
    },
@@ -3656,8 +3656,8 @@
     "outcome": "Yes",
     "size": 623.9218,
     "avgPrice": 0.7912,
-    "curPrice": 0.9085,
-    "currentValue": 566.8329,
+    "curPrice": 0.909,
+    "currentValue": 567.1449,
     "asset": "52487256270918227930942830546248720603566203568229607048093730748840489555808",
     "fe": 1793067635
    },
@@ -3666,8 +3666,8 @@
     "outcome": "Yes",
     "size": 1999.9827,
     "avgPrice": 0.8898,
-    "curPrice": 0.9085,
-    "currentValue": 1816.9843,
+    "curPrice": 0.909,
+    "currentValue": 1817.9843,
     "asset": "52487256270918227930942830546248720603566203568229607048093730748840489555808",
     "fe": 1792334868
    },
@@ -3676,8 +3676,8 @@
     "outcome": "Yes",
     "size": 1000.0,
     "avgPrice": 0.882,
-    "curPrice": 0.9085,
-    "currentValue": 908.5,
+    "curPrice": 0.909,
+    "currentValue": 909.0,
     "asset": "52487256270918227930942830546248720603566203568229607048093730748840489555808",
     "fe": 1795939364
    },
@@ -3686,13 +3686,13 @@
     "outcome": "Yes",
     "size": 1599.9803,
     "avgPrice": 0.8257,
-    "curPrice": 0.9085,
-    "currentValue": 1453.5821,
+    "curPrice": 0.909,
+    "currentValue": 1454.3821,
     "asset": "52487256270918227930942830546248720603566203568229607048093730748840489555808",
     "fe": 1782740015
    }
   ],
-  "bid": 0.906,
+  "bid": 0.907,
   "ask": 0.911
  },
  {
@@ -4142,15 +4142,15 @@
   ],
   "endDate": "2027-01-01",
   "icon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/BTC+fullsize.png",
-  "total": 23915.398,
+  "total": 23903.0323,
   "holders": [
    {
     "trader": "classified",
     "outcome": "No",
     "size": 23120.0,
     "avgPrice": 0.9908,
-    "curPrice": 0.967,
-    "currentValue": 22357.04,
+    "curPrice": 0.9665,
+    "currentValue": 22345.48,
     "asset": "97833343862930818195227623308740578715592429030471213372464381617895673543337",
     "fe": 1793878696
    },
@@ -4159,14 +4159,14 @@
     "outcome": "No",
     "size": 1611.5388,
     "avgPrice": 0.9364,
-    "curPrice": 0.967,
-    "currentValue": 1558.358,
+    "curPrice": 0.9665,
+    "currentValue": 1557.5523,
     "asset": "97833343862930818195227623308740578715592429030471213372464381617895673543337",
     "fe": 1781339539
    }
   ],
   "bid": 0.032,
-  "ask": 0.034
+  "ask": 0.035
  },
  {
   "conditionId": "0x8db33416a2d1ebde7438c80129e898f89a5deb3852ca64b37c4bf46513204409",
@@ -4762,15 +4762,15 @@
   ],
   "endDate": "2027-01-01",
   "icon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/will-iran-withdraw-from-the-npt-before-august-zsPmD4RHKNiN.jpg",
-  "total": 19269.1335,
+  "total": 19279.1331,
   "holders": [
    {
     "trader": "denizz",
     "outcome": "No",
     "size": 4602.4456,
     "avgPrice": 0.8795,
-    "curPrice": 0.9635,
-    "currentValue": 4434.4563,
+    "curPrice": 0.964,
+    "currentValue": 4436.7576,
     "asset": "73810911392275096681812732914789906791232813410225649997085568580577931343365",
     "fe": 1776226624
    },
@@ -4779,8 +4779,8 @@
     "outcome": "No",
     "size": 12481.192,
     "avgPrice": 0.8449,
-    "curPrice": 0.9635,
-    "currentValue": 12025.6284,
+    "curPrice": 0.964,
+    "currentValue": 12031.869,
     "asset": "73810911392275096681812732914789906791232813410225649997085568580577931343365",
     "fe": 1768089638
    },
@@ -4789,8 +4789,8 @@
     "outcome": "No",
     "size": 1500.0,
     "avgPrice": 0.837,
-    "curPrice": 0.9635,
-    "currentValue": 1445.25,
+    "curPrice": 0.964,
+    "currentValue": 1446.0,
     "asset": "73810911392275096681812732914789906791232813410225649997085568580577931343365",
     "fe": 1787334934
    },
@@ -4799,8 +4799,8 @@
     "outcome": "No",
     "size": 1415.4632,
     "avgPrice": 0.9185,
-    "curPrice": 0.9635,
-    "currentValue": 1363.7988,
+    "curPrice": 0.964,
+    "currentValue": 1364.5065,
     "asset": "73810911392275096681812732914789906791232813410225649997085568580577931343365",
     "fe": 1785368447
    }
@@ -4868,15 +4868,15 @@
   ],
   "endDate": "2027-04-19",
   "icon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/pf26f-david-lisnard-v2-e72dc40e9e.jpg",
-  "total": 19109.628,
+  "total": 19152.0625,
   "holders": [
    {
     "trader": "vinii",
     "outcome": "No",
     "size": 2200.0,
     "avgPrice": 0.7991,
-    "curPrice": 0.6755,
-    "currentValue": 1486.1,
+    "curPrice": 0.677,
+    "currentValue": 1489.4,
     "asset": "79358475953126059185096320578578995575874288599466094920037110232928386404141",
     "fe": 1793416096
    },
@@ -4885,8 +4885,8 @@
     "outcome": "No",
     "size": 3999.1856,
     "avgPrice": 0.7916,
-    "curPrice": 0.6755,
-    "currentValue": 2701.4499,
+    "curPrice": 0.677,
+    "currentValue": 2707.4487,
     "asset": "79358475953126059185096320578578995575874288599466094920037110232928386404141",
     "fe": 1763113518
    },
@@ -4895,13 +4895,13 @@
     "outcome": "No",
     "size": 22090.4192,
     "avgPrice": 0.7814,
-    "curPrice": 0.6755,
-    "currentValue": 14922.0781,
+    "curPrice": 0.677,
+    "currentValue": 14955.2138,
     "asset": "79358475953126059185096320578578995575874288599466094920037110232928386404141",
     "fe": 1791754337
    }
   ],
-  "bid": 0.324,
+  "bid": 0.321,
   "ask": 0.325
  },
  {
@@ -5707,15 +5707,15 @@
   ],
   "endDate": "2027-01-01",
   "icon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/china-x-japan-military-clash-before-2027-S3WQfSEVZxJ8.jpg",
-  "total": 14214.3969,
+  "total": 14216.873800000001,
   "holders": [
    {
     "trader": "aenews2",
     "outcome": "Yes",
     "size": 16605.85,
     "avgPrice": 0.0759,
-    "curPrice": 0.0345,
-    "currentValue": 572.9018,
+    "curPrice": 0.0355,
+    "currentValue": 589.5076,
     "asset": "24359841971256354562338291910316825498086150942929460621080163666720754945761",
     "fe": 1786696695
    },
@@ -5724,13 +5724,13 @@
     "outcome": "No",
     "size": 14128.9437,
     "avgPrice": 0.9251,
-    "curPrice": 0.9655,
-    "currentValue": 13641.4951,
+    "curPrice": 0.9645,
+    "currentValue": 13627.3662,
     "asset": "102617319572539919553357676752315366758463499662855057808806666308412570450045",
     "fe": 1782588163
    }
   ],
-  "bid": 0.023,
+  "bid": 0.024,
   "ask": 0.046
  },
  {
@@ -5915,15 +5915,15 @@
   ],
   "endDate": "2028-11-08",
   "icon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/will-marco-rubio-win-the-2028-us-presidential-election-snF_pVUw4Ymx.png",
-  "total": 13269.954499999998,
+  "total": 13346.6594,
   "holders": [
    {
     "trader": "Car",
     "outcome": "Yes",
     "size": 25278.41,
     "avgPrice": 0.0862,
-    "curPrice": 0.0865,
-    "currentValue": 2186.5824,
+    "curPrice": 0.087,
+    "currentValue": 2199.2216,
     "asset": "11171618905857319805355893398009978356002287408842633593535559412449299952250",
     "fe": 1789134675
    },
@@ -5932,8 +5932,8 @@
     "outcome": "Yes",
     "size": 109991.2289,
     "avgPrice": 0.0995,
-    "curPrice": 0.0865,
-    "currentValue": 9514.2413,
+    "curPrice": 0.087,
+    "currentValue": 9569.2369,
     "asset": "11171618905857319805355893398009978356002287408842633593535559412449299952250",
     "fe": 1754984974
    },
@@ -5942,8 +5942,8 @@
     "outcome": "Yes",
     "size": 7544.5199,
     "avgPrice": 0.0761,
-    "curPrice": 0.0865,
-    "currentValue": 652.6009,
+    "curPrice": 0.087,
+    "currentValue": 656.3732,
     "asset": "11171618905857319805355893398009978356002287408842633593535559412449299952250",
     "fe": 1764219729
    },
@@ -5952,13 +5952,13 @@
     "outcome": "Yes",
     "size": 10595.7218,
     "avgPrice": 0.0935,
-    "curPrice": 0.0865,
-    "currentValue": 916.5299,
+    "curPrice": 0.087,
+    "currentValue": 921.8277,
     "asset": "11171618905857319805355893398009978356002287408842633593535559412449299952250",
     "fe": 1755247550
    }
   ],
-  "bid": 0.082,
+  "bid": 0.083,
   "ask": 0.091
  },
  {
@@ -6416,15 +6416,15 @@
   ],
   "endDate": "2027-02-01",
   "icon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/time-2024-person-of-the-year-opFCUnLfR7Sv.png",
-  "total": 11302.396599999998,
+  "total": 11269.050200000001,
   "holders": [
    {
     "trader": "paddaa",
     "outcome": "Yes",
     "size": 23443.0223,
     "avgPrice": 0.1543,
-    "curPrice": 0.133,
-    "currentValue": 3117.9219,
+    "curPrice": 0.132,
+    "currentValue": 3094.4789,
     "asset": "20314987779570155169154443779107650449986969455275720574723292714427046960012",
     "fe": 1796081216
    },
@@ -6433,8 +6433,8 @@
     "outcome": "Yes",
     "size": 6334.3912,
     "avgPrice": 0.196,
-    "curPrice": 0.133,
-    "currentValue": 842.474,
+    "curPrice": 0.132,
+    "currentValue": 836.1396,
     "asset": "20314987779570155169154443779107650449986969455275720574723292714427046960012",
     "fe": 1796156267
    },
@@ -6443,8 +6443,8 @@
     "outcome": "No",
     "size": 3667.32,
     "avgPrice": 0.7999,
-    "curPrice": 0.867,
-    "currentValue": 3179.5664,
+    "curPrice": 0.868,
+    "currentValue": 3183.2337,
     "asset": "2734353881059876794275504027994144455214066090279717680127765584400380491372",
     "fe": 1796156732
    },
@@ -6453,8 +6453,8 @@
     "outcome": "No",
     "size": 1500.0,
     "avgPrice": 0.8476,
-    "curPrice": 0.867,
-    "currentValue": 1300.5,
+    "curPrice": 0.868,
+    "currentValue": 1302.0,
     "asset": "2734353881059876794275504027994144455214066090279717680127765584400380491372",
     "fe": 1796340036
    },
@@ -6463,8 +6463,8 @@
     "outcome": "Yes",
     "size": 10436.3485,
     "avgPrice": 0.171,
-    "curPrice": 0.133,
-    "currentValue": 1388.0343,
+    "curPrice": 0.132,
+    "currentValue": 1377.598,
     "asset": "20314987779570155169154443779107650449986969455275720574723292714427046960012",
     "fe": 1796151823
    },
@@ -6473,14 +6473,14 @@
     "outcome": "No",
     "size": 1700.0,
     "avgPrice": 0.8201,
-    "curPrice": 0.867,
-    "currentValue": 1473.9,
+    "curPrice": 0.868,
+    "currentValue": 1475.6,
     "asset": "2734353881059876794275504027994144455214066090279717680127765584400380491372",
     "fe": 1796155940
    }
   ],
-  "bid": 0.126,
-  "ask": 0.14
+  "bid": 0.125,
+  "ask": 0.139
  },
  {
   "conditionId": "0x857398c4502bc725fef7efb3cd503a30d3e18e486ab8173fdf505a76cf83b168",
@@ -6496,15 +6496,15 @@
   ],
   "endDate": "2027-01-01",
   "icon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/ai-industry-downturn-by-fFNK9rGi-70Y.jpg",
-  "total": 11277.9424,
+  "total": 11254.0147,
   "holders": [
    {
     "trader": "Tenebrus7",
     "outcome": "No",
     "size": 1312.7637,
     "avgPrice": 0.8852,
-    "curPrice": 0.707,
-    "currentValue": 928.1239,
+    "curPrice": 0.7055,
+    "currentValue": 926.1548,
     "asset": "17769188746995805889009627485623784462879024540194570282917960402976991944943",
     "fe": 1794065730
    },
@@ -6513,14 +6513,14 @@
     "outcome": "No",
     "size": 14639.0643,
     "avgPrice": 0.6947,
-    "curPrice": 0.707,
-    "currentValue": 10349.8185,
+    "curPrice": 0.7055,
+    "currentValue": 10327.8599,
     "asset": "17769188746995805889009627485623784462879024540194570282917960402976991944943",
     "fe": 1793913274
    }
   ],
   "bid": 0.285,
-  "ask": 0.301
+  "ask": 0.305
  },
  {
   "conditionId": "0x357319ded51afc8843eb0ddcf345c2de1f7613e97357f7942e1e228961f4e723",
@@ -6970,15 +6970,15 @@
   ],
   "endDate": "2027-01-01",
   "icon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/pete-hegseth-impeached-by-june-30-dhxZQrHUmJ9x.jpg",
-  "total": 10203.8328,
+  "total": 10214.1868,
   "holders": [
    {
     "trader": "ImJustKen",
     "outcome": "No",
     "size": 6079.31,
     "avgPrice": 0.8703,
-    "curPrice": 0.9855,
-    "currentValue": 5991.16,
+    "curPrice": 0.9865,
+    "currentValue": 5997.2393,
     "asset": "48931692747476746364810937787089861605130081116490300590686958856958554655427",
     "fe": 1793766649
    },
@@ -6987,14 +6987,14 @@
     "outcome": "No",
     "size": 4274.6553,
     "avgPrice": 0.3658,
-    "curPrice": 0.9855,
-    "currentValue": 4212.6728,
+    "curPrice": 0.9865,
+    "currentValue": 4216.9475,
     "asset": "48931692747476746364810937787089861605130081116490300590686958856958554655427",
     "fe": 1794101022
    }
   ],
-  "bid": 0.009,
-  "ask": 0.02
+  "bid": 0.008,
+  "ask": 0.019
  },
  {
   "conditionId": "0x9d03dc73aeadaa0c31e31de3f4ac946fe1cf7c67a72020c5223aeab23a16ac9c",
@@ -7633,15 +7633,15 @@
   ],
   "endDate": "2026-11-04",
   "icon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/will-hakeem-jeffries-be-the-first-speaker-of-the-house-after-the-2026-midterms-XMrPFrkv0SQl.jpg",
-  "total": 8471.0159,
+  "total": 8475.3335,
   "holders": [
    {
     "trader": "bernardbulletin",
     "outcome": "Yes",
     "size": 6355.1724,
     "avgPrice": 0.9412,
-    "curPrice": 0.981,
-    "currentValue": 6234.4241,
+    "curPrice": 0.9815,
+    "currentValue": 6237.6017,
     "asset": "81324391717993408186762498276630470462546257831134891865137816576810224949365",
     "fe": 1794358719
    },
@@ -7650,8 +7650,8 @@
     "outcome": "Yes",
     "size": 1500.0,
     "avgPrice": 0.9587,
-    "curPrice": 0.981,
-    "currentValue": 1471.5,
+    "curPrice": 0.9815,
+    "currentValue": 1472.25,
     "asset": "81324391717993408186762498276630470462546257831134891865137816576810224949365",
     "fe": 1794597529
    },
@@ -7660,14 +7660,14 @@
     "outcome": "Yes",
     "size": 779.9101,
     "avgPrice": 0.9444,
-    "curPrice": 0.981,
-    "currentValue": 765.0918,
+    "curPrice": 0.9815,
+    "currentValue": 765.4818,
     "asset": "81324391717993408186762498276630470462546257831134891865137816576810224949365",
     "fe": 1794367732
    }
   ],
   "bid": 0.974,
-  "ask": 0.988
+  "ask": 0.989
  },
  {
   "conditionId": "0x602bf4a63f17aaccf05e62a9884f6abd6f01ca41c4ceb657d34957ed22b00179",
@@ -7811,15 +7811,15 @@
   ],
   "endDate": "2026-11-30",
   "icon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/us-strikes-iran-by-october-3-2sVnIHq3sjqF.jpg",
-  "total": 8006.2447,
+  "total": 8003.995800000001,
   "holders": [
    {
     "trader": "paddaa",
     "outcome": "No",
     "size": 1511.4221,
     "avgPrice": 0.3994,
-    "curPrice": 0.4885,
-    "currentValue": 738.3297,
+    "curPrice": 0.482,
+    "currentValue": 728.5054,
     "asset": "67001546415902637965650162505930309006671270375017451699411951061286582000620",
     "fe": 1794450402
    },
@@ -7828,8 +7828,8 @@
     "outcome": "Yes",
     "size": 3732.2306,
     "avgPrice": 0.5042,
-    "curPrice": 0.5115,
-    "currentValue": 1909.0359,
+    "curPrice": 0.518,
+    "currentValue": 1933.2954,
     "asset": "107102341432820172235727295109322197050430707851832930994589374523183241130402",
     "fe": 1794158494
    },
@@ -7838,8 +7838,8 @@
     "outcome": "Yes",
     "size": 4105.0023,
     "avgPrice": 0.5644,
-    "curPrice": 0.5115,
-    "currentValue": 2099.7086,
+    "curPrice": 0.518,
+    "currentValue": 2126.3912,
     "asset": "107102341432820172235727295109322197050430707851832930994589374523183241130402",
     "fe": 1794964538
    },
@@ -7848,14 +7848,14 @@
     "outcome": "No",
     "size": 6671.7922,
     "avgPrice": 0.42,
-    "curPrice": 0.4885,
-    "currentValue": 3259.1705,
+    "curPrice": 0.482,
+    "currentValue": 3215.8038,
     "asset": "67001546415902637965650162505930309006671270375017451699411951061286582000620",
     "fe": 1794165468
    }
   ],
-  "bid": 0.484,
-  "ask": 0.539
+  "bid": 0.496,
+  "ask": 0.54
  },
  {
   "conditionId": "0xc36f13fb975afe21daa6b863e055b80a0322186fd8af361e4c1a315c92c48d35",
@@ -7871,15 +7871,15 @@
   ],
   "endDate": "2026-12-31",
   "icon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/time-2024-person-of-the-year-opFCUnLfR7Sv.png",
-  "total": 7947.2495,
+  "total": 7942.9973,
   "holders": [
    {
     "trader": "paddaa",
     "outcome": "No",
     "size": 1123.2711,
     "avgPrice": 0.9299,
-    "curPrice": 0.9345,
-    "currentValue": 1049.6968,
+    "curPrice": 0.934,
+    "currentValue": 1049.1352,
     "asset": "95303672580215270288772409575952564223736310435417524375146690450384551256383",
     "fe": 1793762325
    },
@@ -7888,8 +7888,8 @@
     "outcome": "No",
     "size": 1000.0,
     "avgPrice": 0.9499,
-    "curPrice": 0.9345,
-    "currentValue": 934.5,
+    "curPrice": 0.934,
+    "currentValue": 934.0,
     "asset": "95303672580215270288772409575952564223736310435417524375146690450384551256383",
     "fe": 1796179813
    },
@@ -7898,14 +7898,14 @@
     "outcome": "No",
     "size": 6381.0087,
     "avgPrice": 0.9363,
-    "curPrice": 0.9345,
-    "currentValue": 5963.0527,
+    "curPrice": 0.934,
+    "currentValue": 5959.8621,
     "asset": "95303672580215270288772409575952564223736310435417524375146690450384551256383",
     "fe": 1787756985
    }
   ],
   "bid": 0.065,
-  "ask": 0.066
+  "ask": 0.067
  },
  {
   "conditionId": "0x648d2923c599233086a8b4aebf7755212c2c97a715e7994d88afc91c1d47fd7a",
@@ -8353,6 +8353,67 @@
   "ask": 0.063
  },
  {
+  "conditionId": "0x9cb23d04b2ded06147482076688b69b487a8d982c63ebdda2ab3678cf27cf390",
+  "title": "Clarity Act (H.R.3633) signed into law in 2026?",
+  "slug": "clarity-act-signed-into-law-in-2026",
+  "eventSlug": "clarity-act-signed-into-law-in-2026",
+  "tags": [
+   "Crypto",
+   "Trump",
+   "Politics",
+   "us law",
+   "Crypto Legal",
+   "Clarity Act"
+  ],
+  "endDate": "2027-01-01",
+  "icon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/clarity-act-signed-into-law-in-2025-nKCKPZK92UBU.jpg",
+  "total": 6936.7963,
+  "holders": [
+   {
+    "trader": "Dropper",
+    "outcome": "No",
+    "size": 2371.4235,
+    "avgPrice": 0.8299,
+    "curPrice": 0.991,
+    "currentValue": 2350.0807,
+    "asset": "29633826701713552120011280893309822625942861174174976276686142480636225243753",
+    "fe": 1789479583
+   },
+   {
+    "trader": "ImJustKen",
+    "outcome": "Yes",
+    "size": 310495.8124,
+    "avgPrice": 0.1277,
+    "curPrice": 0.009,
+    "currentValue": 2794.4623,
+    "asset": "35198549486569600595408965368290795524428922595732253580266052028158040373233",
+    "fe": 1771887108
+   },
+   {
+    "trader": "aenews2",
+    "outcome": "Yes",
+    "size": 134119.8613,
+    "avgPrice": 0.1255,
+    "curPrice": 0.009,
+    "currentValue": 1207.0787,
+    "asset": "35198549486569600595408965368290795524428922595732253580266052028158040373233",
+    "fe": 1788444313
+   },
+   {
+    "trader": "balthazar",
+    "outcome": "No",
+    "size": 590.489,
+    "avgPrice": 0.9485,
+    "curPrice": 0.991,
+    "currentValue": 585.1746,
+    "asset": "29633826701713552120011280893309822625942861174174976276686142480636225243753",
+    "fe": 1790172115
+   }
+  ],
+  "bid": 0.008,
+  "ask": 0.01
+ },
+ {
   "conditionId": "0x772c4295fd857463eb407023fa2c7ccfcd4293b3deb1c4beb901ec4987928203",
   "title": "Will OpenAI announce bankruptcy by December 31, 2027?",
   "slug": "will-openai-announce-bankruptcy-by-december-31-2027",
@@ -8529,67 +8590,6 @@
   "ask": 0.21
  },
  {
-  "conditionId": "0x9cb23d04b2ded06147482076688b69b487a8d982c63ebdda2ab3678cf27cf390",
-  "title": "Clarity Act (H.R.3633) signed into law in 2026?",
-  "slug": "clarity-act-signed-into-law-in-2026",
-  "eventSlug": "clarity-act-signed-into-law-in-2026",
-  "tags": [
-   "Crypto",
-   "Trump",
-   "Politics",
-   "us law",
-   "Crypto Legal",
-   "Clarity Act"
-  ],
-  "endDate": "2027-01-01",
-  "icon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/clarity-act-signed-into-law-in-2025-nKCKPZK92UBU.jpg",
-  "total": 6715.969399999999,
-  "holders": [
-   {
-    "trader": "Dropper",
-    "outcome": "No",
-    "size": 2371.4235,
-    "avgPrice": 0.8299,
-    "curPrice": 0.9915,
-    "currentValue": 2351.2664,
-    "asset": "29633826701713552120011280893309822625942861174174976276686142480636225243753",
-    "fe": 1789479583
-   },
-   {
-    "trader": "ImJustKen",
-    "outcome": "Yes",
-    "size": 310495.8124,
-    "avgPrice": 0.1277,
-    "curPrice": 0.0085,
-    "currentValue": 2639.2144,
-    "asset": "35198549486569600595408965368290795524428922595732253580266052028158040373233",
-    "fe": 1771887108
-   },
-   {
-    "trader": "aenews2",
-    "outcome": "Yes",
-    "size": 134119.8613,
-    "avgPrice": 0.1255,
-    "curPrice": 0.0085,
-    "currentValue": 1140.0188,
-    "asset": "35198549486569600595408965368290795524428922595732253580266052028158040373233",
-    "fe": 1788444313
-   },
-   {
-    "trader": "balthazar",
-    "outcome": "No",
-    "size": 590.489,
-    "avgPrice": 0.9485,
-    "curPrice": 0.9915,
-    "currentValue": 585.4698,
-    "asset": "29633826701713552120011280893309822625942861174174976276686142480636225243753",
-    "fe": 1790172115
-   }
-  ],
-  "bid": 0.008,
-  "ask": 0.009
- },
- {
   "conditionId": "0xc781e58a292d54eea740c30117a52fc6382d0aa282f286997032e7f4b6862ccd",
   "title": "Venezuela election scheduled by December 31, 2026?",
   "slug": "venezuela-election-scheduled-by-december-31-2026",
@@ -8630,46 +8630,6 @@
   "ask": 0.09
  },
  {
-  "conditionId": "0xd95009a9e2391fdc10db64f52402c6b393c6453a9e1c39fc563d336981eb702b",
-  "title": "Will Kamala Harris announce a Presidential run before 2028?",
-  "slug": "will-kamala-harris-announce-a-presidential-run-before-2028-20260803143241611",
-  "eventSlug": "who-will-announce-presidential-run-before-2028-20260803142755224",
-  "tags": [
-   "Politics",
-   "Elections",
-   "President",
-   "Celebrities",
-   "2028 Election"
-  ],
-  "endDate": "2028-01-01",
-  "icon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/will-kamala-harris-win-the-2028-us-presidential-election-9XuXzOE7K1B1.png",
-  "total": 6466.1128,
-  "holders": [
-   {
-    "trader": "bernardbulletin",
-    "outcome": "Yes",
-    "size": 1546.63,
-    "avgPrice": 0.6608,
-    "curPrice": 0.56,
-    "currentValue": 866.1128,
-    "asset": "3957190558372739276639689171438673844975671527573521462872647804995836211553",
-    "fe": 1787391097
-   },
-   {
-    "trader": "SlavaUkraini",
-    "outcome": "Yes",
-    "size": 10000.0,
-    "avgPrice": 0.45,
-    "curPrice": 0.56,
-    "currentValue": 5600.0,
-    "asset": "3957190558372739276639689171438673844975671527573521462872647804995836211553",
-    "fe": 1795234249
-   }
-  ],
-  "bid": 0.54,
-  "ask": 0.58
- },
- {
   "conditionId": "0xde2be5c360bafeb33cc43bd0a49368ed89371daca90e1cc6da8bf7f93d5bbadf",
   "title": "Will Kash Patel leave the Trump administration before 2027?",
   "slug": "will-kash-patel-leave-the-trump-administration-before-2027",
@@ -8680,15 +8640,15 @@
   ],
   "endDate": "2027-01-01",
   "icon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/will-kash-patel-leave-the-trump-administration-in-2025-XVYHMn9uVgS2.jpg",
-  "total": 6364.4938,
+  "total": 6363.7438,
   "holders": [
    {
     "trader": "StarMaster",
     "outcome": "No",
     "size": 750.0,
     "avgPrice": 0.7681,
-    "curPrice": 0.9365,
-    "currentValue": 702.375,
+    "curPrice": 0.9355,
+    "currentValue": 701.625,
     "asset": "84524307186251083540813815594864612447325455458668521950786012648177688870140",
     "fe": 1794071286
    },
@@ -8704,7 +8664,7 @@
    }
   ],
   "bid": 0.058,
-  "ask": 0.072
+  "ask": 0.071
  },
  {
   "conditionId": "0x023ba34c5930fd0d3d162daa29eaae62368f7a987c5078d63275eb89505e1c99",
@@ -8745,6 +8705,46 @@
   ],
   "bid": 0.028,
   "ask": 0.046
+ },
+ {
+  "conditionId": "0xd95009a9e2391fdc10db64f52402c6b393c6453a9e1c39fc563d336981eb702b",
+  "title": "Will Kamala Harris announce a Presidential run before 2028?",
+  "slug": "will-kamala-harris-announce-a-presidential-run-before-2028-20260803143241611",
+  "eventSlug": "who-will-announce-presidential-run-before-2028-20260803142755224",
+  "tags": [
+   "Politics",
+   "Elections",
+   "President",
+   "Celebrities",
+   "2028 Election"
+  ],
+  "endDate": "2028-01-01",
+  "icon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/will-kamala-harris-win-the-2028-us-presidential-election-9XuXzOE7K1B1.png",
+  "total": 6235.1802,
+  "holders": [
+   {
+    "trader": "bernardbulletin",
+    "outcome": "Yes",
+    "size": 1546.63,
+    "avgPrice": 0.6608,
+    "curPrice": 0.54,
+    "currentValue": 835.1802,
+    "asset": "3957190558372739276639689171438673844975671527573521462872647804995836211553",
+    "fe": 1787391097
+   },
+   {
+    "trader": "SlavaUkraini",
+    "outcome": "Yes",
+    "size": 10000.0,
+    "avgPrice": 0.45,
+    "curPrice": 0.54,
+    "currentValue": 5400.0,
+    "asset": "3957190558372739276639689171438673844975671527573521462872647804995836211553",
+    "fe": 1795234249
+   }
+  ],
+  "bid": 0.5,
+  "ask": 0.58
  },
  {
   "conditionId": "0x8126317d621047fb13d508a2651eecc8d38305904671822a62309c5aabd353aa",
@@ -9764,15 +9764,15 @@
   ],
   "endDate": "2027-01-01",
   "icon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/will-anyone-be-jailed-over-epstein-disclosures-sK0R4XPWIn6U.jpg",
-  "total": 4412.0473,
+  "total": 4409.7998,
   "holders": [
    {
     "trader": "ImJustKen",
     "outcome": "No",
     "size": 3109.8966,
     "avgPrice": 0.86,
-    "curPrice": 0.9815,
-    "currentValue": 3052.3635,
+    "curPrice": 0.981,
+    "currentValue": 3050.8086,
     "asset": "76489373710834954209289647029484641061469420854759633802582671062528952502905",
     "fe": 1770063466
    },
@@ -9781,13 +9781,13 @@
     "outcome": "No",
     "size": 1385.3121,
     "avgPrice": 0.8721,
-    "curPrice": 0.9815,
-    "currentValue": 1359.6838,
+    "curPrice": 0.981,
+    "currentValue": 1358.9912,
     "asset": "76489373710834954209289647029484641061469420854759633802582671062528952502905",
     "fe": 1770018194
    }
   ],
-  "bid": 0.011,
+  "bid": 0.012,
   "ask": 0.026
  },
  {
@@ -10246,7 +10246,7 @@
   ],
   "endDate": "2026-11-30",
   "icon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/es26-pp-d0f8023be4.jpg",
-  "total": 3600.761,
+  "total": 3595.0670999999998,
   "holders": [
    {
     "trader": "paddaa",
@@ -10263,14 +10263,14 @@
     "outcome": "No",
     "size": 2846.97,
     "avgPrice": 0.5383,
-    "curPrice": 0.994,
-    "currentValue": 2829.8881,
+    "curPrice": 0.992,
+    "currentValue": 2824.1942,
     "asset": "6644014831756138636304053676780833233608441602279283462239070904564345219688",
     "fe": 1795269763
    }
   ],
   "bid": 0.003,
-  "ask": 0.015
+  "ask": 0.013
  },
  {
   "conditionId": "0x890fc3ba40458db0b67560691aa1597344c2a0560d18e80f586a4b35f510b4ce",
@@ -10927,7 +10927,7 @@
   ],
   "endDate": "2027-01-01",
   "icon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/uk-election-called-by-YBeFE9xxrUNy.jpg",
-  "total": 2943.5020999999997,
+  "total": 2944.7643,
   "holders": [
    {
     "trader": "M888",
@@ -10944,13 +10944,13 @@
     "outcome": "No",
     "size": 2524.3728,
     "avgPrice": 0.8772,
-    "curPrice": 0.9575,
-    "currentValue": 2417.0869,
+    "curPrice": 0.958,
+    "currentValue": 2418.3491,
     "asset": "37064221817179838225957455025143891294172126736355626367799841115771049178138",
     "fe": 1780389639
    }
   ],
-  "bid": 0.017,
+  "bid": 0.016,
   "ask": 0.068
  },
  {
@@ -11009,15 +11009,15 @@
   ],
   "endDate": "2027-01-01",
   "icon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/china-x-philippines-military-clash-by-snG6EYjptORn.jpg",
-  "total": 2835.3293,
+  "total": 2904.037,
   "holders": [
    {
     "trader": "Car",
     "outcome": "Yes",
     "size": 9725.9697,
     "avgPrice": 0.1923,
-    "curPrice": 0.0555,
-    "currentValue": 539.7913,
+    "curPrice": 0.058,
+    "currentValue": 564.1062,
     "asset": "12508038156079906851431809052283574738837927500364069515826542372128122174283",
     "fe": 1787292463
    },
@@ -11026,8 +11026,8 @@
     "outcome": "Yes",
     "size": 19067.16,
     "avgPrice": 0.285,
-    "curPrice": 0.0555,
-    "currentValue": 1058.2273,
+    "curPrice": 0.058,
+    "currentValue": 1105.8952,
     "asset": "12508038156079906851431809052283574738837927500364069515826542372128122174283",
     "fe": 1785304482
    },
@@ -11036,14 +11036,56 @@
     "outcome": "No",
     "size": 1310.0166,
     "avgPrice": 0.8706,
-    "curPrice": 0.9445,
-    "currentValue": 1237.3107,
+    "curPrice": 0.942,
+    "currentValue": 1234.0356,
     "asset": "55312781745086958549818693395440531431492427818819125634808790042923674294197",
     "fe": 1784957218
    }
   ],
-  "bid": 0.044,
-  "ask": 0.067
+  "bid": 0.047,
+  "ask": 0.069
+ },
+ {
+  "conditionId": "0x17fc2ae8fd1ca647756f55b6e816fae0b4e437a53f513bc61e163e02ed1cdb8c",
+  "title": "Will RZP-Zehut be in the next Israeli government?",
+  "slug": "will-rzp-zehut-be-in-the-next-israeli-government",
+  "eventSlug": "which-parties-will-be-in-the-next-israeli-government",
+  "tags": [
+   "World",
+   "Israel",
+   "Politics",
+   "Elections",
+   "Main Election",
+   "Israel Election",
+   "Global Elections"
+  ],
+  "endDate": "2027-06-30",
+  "icon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/il26-rzp-zehut-789e45194e.jpg",
+  "total": 2875.0878000000002,
+  "holders": [
+   {
+    "trader": "paddaa",
+    "outcome": "No",
+    "size": 1734.2247,
+    "avgPrice": 0.6888,
+    "curPrice": 0.875,
+    "currentValue": 1517.4466,
+    "asset": "32382311299583283602393272794044807804204198439454447453352736462803295809534",
+    "fe": 1793383041
+   },
+   {
+    "trader": "Tenebrus7",
+    "outcome": "No",
+    "size": 1551.59,
+    "avgPrice": 0.7471,
+    "curPrice": 0.875,
+    "currentValue": 1357.6412,
+    "asset": "32382311299583283602393272794044807804204198439454447453352736462803295809534",
+    "fe": 1795731585
+   }
+  ],
+  "bid": 0.07,
+  "ask": 0.18
  },
  {
   "conditionId": "0x454005ba2b2a2f3bfeb354e18d8c0cb82136009c8f39589645f9cf2af25f0d25",
@@ -11132,91 +11174,6 @@
   "ask": 0.044
  },
  {
-  "conditionId": "0x17fc2ae8fd1ca647756f55b6e816fae0b4e437a53f513bc61e163e02ed1cdb8c",
-  "title": "Will RZP-Zehut be in the next Israeli government?",
-  "slug": "will-rzp-zehut-be-in-the-next-israeli-government",
-  "eventSlug": "which-parties-will-be-in-the-next-israeli-government",
-  "tags": [
-   "World",
-   "Israel",
-   "Politics",
-   "Elections",
-   "Main Election",
-   "Israel Election",
-   "Global Elections"
-  ],
-  "endDate": "2027-06-30",
-  "icon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/il26-rzp-zehut-789e45194e.jpg",
-  "total": 2743.6552,
-  "holders": [
-   {
-    "trader": "paddaa",
-    "outcome": "No",
-    "size": 1734.2247,
-    "avgPrice": 0.6888,
-    "curPrice": 0.835,
-    "currentValue": 1448.0776,
-    "asset": "32382311299583283602393272794044807804204198439454447453352736462803295809534",
-    "fe": 1793383041
-   },
-   {
-    "trader": "Tenebrus7",
-    "outcome": "No",
-    "size": 1551.59,
-    "avgPrice": 0.7471,
-    "curPrice": 0.835,
-    "currentValue": 1295.5776,
-    "asset": "32382311299583283602393272794044807804204198439454447453352736462803295809534",
-    "fe": 1795731585
-   }
-  ],
-  "bid": 0.07,
-  "ask": 0.26
- },
- {
-  "conditionId": "0x4437c8690e2edae1ab7acb0dcb40e536109ae6366e630d97f0bd764c9545ae57",
-  "title": "Will Israel strike 4 countries in 2026?",
-  "slug": "will-israel-strike-4-countries-in-november-2025",
-  "eventSlug": "how-many-different-countries-will-israel-strike-in-2026",
-  "tags": [
-   "Israel",
-   "Iran",
-   "Middle East",
-   "Politics",
-   "Geopolitics",
-   "World",
-   "Lebanon",
-   "Israel x Iran"
-  ],
-  "endDate": "2027-01-01",
-  "icon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/israel-pops-off-iosplqP2axN2.png",
-  "total": 2686.4089,
-  "holders": [
-   {
-    "trader": "paddaa",
-    "outcome": "Yes",
-    "size": 2201.7114,
-    "avgPrice": 0.2139,
-    "curPrice": 0.931,
-    "currentValue": 2049.7933,
-    "asset": "92230933527175957699173261837562970961226561473212829507303559647834156802557",
-    "fe": 1772564813
-   },
-   {
-    "trader": "balthazar",
-    "outcome": "Yes",
-    "size": 683.7976,
-    "avgPrice": 0.0832,
-    "curPrice": 0.931,
-    "currentValue": 636.6156,
-    "asset": "92230933527175957699173261837562970961226561473212829507303559647834156802557",
-    "fe": 1780601086
-   }
-  ],
-  "bid": 0.928,
-  "ask": 0.934
- },
- {
   "conditionId": "0x83b43ec06e9566d0c8ccc8ff4c3de1dbb225a5495d68db2ab5da0d542c873f12",
   "title": "US x Iran effective ceasefire continues through December 3, 2026?",
   "slug": "us-x-iran-effective-ceasefire-continues-through-december-3-20261130",
@@ -11262,6 +11219,49 @@
   ],
   "bid": 0.916,
   "ask": 0.925
+ },
+ {
+  "conditionId": "0x4437c8690e2edae1ab7acb0dcb40e536109ae6366e630d97f0bd764c9545ae57",
+  "title": "Will Israel strike 4 countries in 2026?",
+  "slug": "will-israel-strike-4-countries-in-november-2025",
+  "eventSlug": "how-many-different-countries-will-israel-strike-in-2026",
+  "tags": [
+   "Israel",
+   "Iran",
+   "Middle East",
+   "Politics",
+   "Geopolitics",
+   "World",
+   "Lebanon",
+   "Israel x Iran"
+  ],
+  "endDate": "2027-01-01",
+  "icon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/israel-pops-off-iosplqP2axN2.png",
+  "total": 2682.0806000000002,
+  "holders": [
+   {
+    "trader": "paddaa",
+    "outcome": "Yes",
+    "size": 2201.7114,
+    "avgPrice": 0.2139,
+    "curPrice": 0.9295,
+    "currentValue": 2046.4907,
+    "asset": "92230933527175957699173261837562970961226561473212829507303559647834156802557",
+    "fe": 1772564813
+   },
+   {
+    "trader": "balthazar",
+    "outcome": "Yes",
+    "size": 683.7976,
+    "avgPrice": 0.0832,
+    "curPrice": 0.9295,
+    "currentValue": 635.5899,
+    "asset": "92230933527175957699173261837562970961226561473212829507303559647834156802557",
+    "fe": 1780601086
+   }
+  ],
+  "bid": 0.928,
+  "ask": 0.931
  },
  {
   "conditionId": "0xeed5013a4667c690e17cfd2101b8c42c55cd2fe2fcfa9f8bb27590293deb4a23",
@@ -11409,7 +11409,7 @@
   ],
   "endDate": "2027-01-01",
   "icon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/jensen-huang-divorce-in-2026-TwqKa0CMsYm6.jpg",
-  "total": 2483.9120000000003,
+  "total": 2484.3483,
   "holders": [
    {
     "trader": "aenews2",
@@ -11436,8 +11436,8 @@
     "outcome": "No",
     "size": 872.77,
     "avgPrice": 0.9071,
-    "curPrice": 0.943,
-    "currentValue": 823.0221,
+    "curPrice": 0.9435,
+    "currentValue": 823.4584,
     "asset": "84825641732214335023177844286215948495892849772857055297879841899616574639617",
     "fe": 1795860506
    }
@@ -11464,15 +11464,15 @@
   ],
   "endDate": "2027-01-05",
   "icon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/will-openai-release-a-new-frontier-model-by-december-13-sPNirq9Ogx-3.png",
-  "total": 2476.1251,
+  "total": 2483.8342000000002,
   "holders": [
    {
     "trader": "occasionalAwareness",
     "outcome": "Yes",
     "size": 15418.2,
     "avgPrice": 0.1856,
-    "curPrice": 0.095,
-    "currentValue": 1464.729,
+    "curPrice": 0.0955,
+    "currentValue": 1472.4381,
     "asset": "57333195496026454424237033463074900480377389696380124821845601596261655765770",
     "fe": 1779212329
    },
@@ -11488,7 +11488,7 @@
    }
   ],
   "bid": 0.085,
-  "ask": 0.105
+  "ask": 0.106
  },
  {
   "conditionId": "0x6ce760db5cf57e8f1e9ce68bdc214370b9284b07b978e0fb8d892908d7b393da",
@@ -11553,15 +11553,15 @@
   ],
   "endDate": "2026-09-20",
   "icon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/berlin-mayor-26-elif-eralp-ab6240134a.jpg",
-  "total": 2436.6193000000003,
+  "total": 2424.3159,
   "holders": [
    {
     "trader": "paddaa",
     "outcome": "No",
     "size": 6521.3424,
     "avgPrice": 0.4067,
-    "curPrice": 0.17,
-    "currentValue": 1108.6282,
+    "curPrice": 0.1675,
+    "currentValue": 1092.3248,
     "asset": "20933222715663249886721405462861217340975588274849975936014864877255739669337",
     "fe": 1788479566
    },
@@ -11570,14 +11570,14 @@
     "outcome": "Yes",
     "size": 1599.9893,
     "avgPrice": 0.0312,
-    "curPrice": 0.83,
-    "currentValue": 1327.9911,
+    "curPrice": 0.8325,
+    "currentValue": 1331.9911,
     "asset": "10364179379516139875811336434920805118490600353471266889887949654647087581148",
     "fe": 1788356569
    }
   ],
-  "bid": 0.8,
-  "ask": 0.86
+  "bid": 0.802,
+  "ask": 0.853
  },
  {
   "conditionId": "0x33b6a5de8545648f6abdcfdf2d4e133aae474bf0b93b9f066f3e3ea00bc35f56",
@@ -11813,15 +11813,15 @@
   ],
   "endDate": "2027-01-01",
   "icon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/us-strike-on-cuba-by-EstR5MqlPUOe.jpg",
-  "total": 2144.0225,
+  "total": 2172.3708,
   "holders": [
    {
     "trader": "aenews2",
     "outcome": "Yes",
     "size": 28947.3914,
     "avgPrice": 0.2368,
-    "curPrice": 0.0545,
-    "currentValue": 1577.6328,
+    "curPrice": 0.0555,
+    "currentValue": 1606.5802,
     "asset": "1291454874125024564913411658636854434792972068510027777552181749936579562639",
     "fe": 1777681482
    },
@@ -11830,51 +11830,14 @@
     "outcome": "No",
     "size": 599.0372,
     "avgPrice": 0.9526,
-    "curPrice": 0.9455,
-    "currentValue": 566.3897,
+    "curPrice": 0.9445,
+    "currentValue": 565.7906,
     "asset": "46036307473347147486878725188057240439237346445231099615680388314304154599904",
     "fe": 1773981787
    }
   ],
-  "bid": 0.053,
+  "bid": 0.055,
   "ask": 0.056
- },
- {
-  "conditionId": "0xe51901c28b674d46cca978bb16790dbb42e291c31ce2acc8faa7bb16960c8eda",
-  "title": "Will Scott Bessent leave the Trump administration before 2027?",
-  "slug": "will-scott-bessent-leave-the-trump-administration-before-2027",
-  "eventSlug": "who-will-leave-trump-administration-before-2027",
-  "tags": [
-   "Politics",
-   "Trump"
-  ],
-  "endDate": "2027-01-01",
-  "icon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/who-will-leave-trump-administration-in-2025-I6Rk9u0UMDav.jpg",
-  "total": 2123.2199,
-  "holders": [
-   {
-    "trader": "paddaa",
-    "outcome": "Yes",
-    "size": 20842.977,
-    "avgPrice": 0.0657,
-    "curPrice": 0.047,
-    "currentValue": 979.6199,
-    "asset": "95318256583777437631346128153654225207158579225342155308918548288152471101798",
-    "fe": 1794638138
-   },
-   {
-    "trader": "Tenebrus7",
-    "outcome": "No",
-    "size": 1200.0,
-    "avgPrice": 0.9324,
-    "curPrice": 0.953,
-    "currentValue": 1143.6,
-    "asset": "9994333081977222221307486572610159434001378244252640409029429911193067276415",
-    "fe": 1794638138
-   }
-  ],
-  "bid": 0.044,
-  "ask": 0.05
  },
  {
   "conditionId": "0x196e95d7b7da33c95c7f9ef56eef72d835f0c2510fc8c2c8742ebff5e36ce3be",
@@ -11915,6 +11878,43 @@
   ],
   "bid": 0.023,
   "ask": 0.024
+ },
+ {
+  "conditionId": "0xe51901c28b674d46cca978bb16790dbb42e291c31ce2acc8faa7bb16960c8eda",
+  "title": "Will Scott Bessent leave the Trump administration before 2027?",
+  "slug": "will-scott-bessent-leave-the-trump-administration-before-2027",
+  "eventSlug": "who-will-leave-trump-administration-before-2027",
+  "tags": [
+   "Politics",
+   "Trump"
+  ],
+  "endDate": "2027-01-01",
+  "icon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/who-will-leave-trump-administration-in-2025-I6Rk9u0UMDav.jpg",
+  "total": 2113.3984,
+  "holders": [
+   {
+    "trader": "paddaa",
+    "outcome": "Yes",
+    "size": 20842.977,
+    "avgPrice": 0.0657,
+    "curPrice": 0.0465,
+    "currentValue": 969.1984,
+    "asset": "95318256583777437631346128153654225207158579225342155308918548288152471101798",
+    "fe": 1794638138
+   },
+   {
+    "trader": "Tenebrus7",
+    "outcome": "No",
+    "size": 1200.0,
+    "avgPrice": 0.9324,
+    "curPrice": 0.9535,
+    "currentValue": 1144.2,
+    "asset": "9994333081977222221307486572610159434001378244252640409029429911193067276415",
+    "fe": 1794638138
+   }
+  ],
+  "bid": 0.044,
+  "ask": 0.05
  },
  {
   "conditionId": "0xa2886d5558f65a1cfe2ac8d7f17524c63b086d6a62b11121db8f69a53aaad854",
@@ -12102,15 +12102,15 @@
   ],
   "endDate": "2026-12-31",
   "icon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/clancy-d5993e7cf0.jpg",
-  "total": 1696.9609,
+  "total": 1709.8167,
   "holders": [
    {
     "trader": "paddaa",
     "outcome": "No",
     "size": 1571.1529,
     "avgPrice": 0.6299,
-    "curPrice": 0.66,
-    "currentValue": 1036.9609,
+    "curPrice": 0.665,
+    "currentValue": 1044.8167,
     "asset": "9148275904243619266009540619793067572025092171324082294762463307040149453663",
     "fe": 1795140488
    },
@@ -12119,13 +12119,13 @@
     "outcome": "No",
     "size": 1000.0,
     "avgPrice": 0.61,
-    "curPrice": 0.66,
-    "currentValue": 660.0,
+    "curPrice": 0.665,
+    "currentValue": 665.0,
     "asset": "9148275904243619266009540619793067572025092171324082294762463307040149453663",
     "fe": 1796162251
    }
   ],
-  "bid": 0.33,
+  "bid": 0.32,
   "ask": 0.35
  },
  {
@@ -12187,15 +12187,15 @@
   ],
   "endDate": "2026-09-14",
   "icon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/sweden-regional-3-sara-nylund-855fc65f9c.jpg",
-  "total": 1573.2613999999999,
+  "total": 1573.5522,
   "holders": [
    {
     "trader": "SnowLover7",
     "outcome": "No",
     "size": 1491.6292,
     "avgPrice": 0.3528,
-    "curPrice": 0.579,
-    "currentValue": 863.6533,
+    "curPrice": 0.5775,
+    "currentValue": 861.4158,
     "asset": "82413294593080152839141623985187307993817488209558095906358200794918501200993",
     "fe": 1789019731
    },
@@ -12204,14 +12204,14 @@
     "outcome": "Yes",
     "size": 1685.53,
     "avgPrice": 0.7849,
-    "curPrice": 0.421,
-    "currentValue": 709.6081,
+    "curPrice": 0.4225,
+    "currentValue": 712.1364,
     "asset": "89917353225541124459184069746684238990913347201674307317518613799730175230489",
     "fe": 1793984446
    }
   ],
   "bid": 0.073,
-  "ask": 0.768
+  "ask": 0.773
  },
  {
   "conditionId": "0x6eb86679303704bfc4dc014b21914063124bdd26702a77f5bc1d6d1aa6178483",
@@ -12506,45 +12506,6 @@
   ],
   "bid": 0.75,
   "ask": 0.8
- },
- {
-  "conditionId": "0x4dc5c13eb9646b10da7d5f079f77ef2480ec5466861ce1cfbc910fabed3d7d0d",
-  "title": "Kash Patel out by December 31?",
-  "slug": "kash-patel-out-by-december-31-191-341",
-  "eventSlug": "kash-patel-out-by",
-  "tags": [
-   "Politics",
-   "Trump",
-   "Trump Cabinet",
-   "Cabinet Shakeup"
-  ],
-  "endDate": "2027-01-01",
-  "icon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/kash-patel-out-by-zRaqM7vGqwHO.jpg",
-  "total": 1087.5624,
-  "holders": [
-   {
-    "trader": "Tenebrus7",
-    "outcome": "No",
-    "size": 635.81,
-    "avgPrice": 0.74,
-    "curPrice": 0.9165,
-    "currentValue": 582.7198,
-    "asset": "88694396034591219866791854890895639776336538091403265368063665870598368184045",
-    "fe": 1785648314
-   },
-   {
-    "trader": "balthazar",
-    "outcome": "Yes",
-    "size": 6046.02,
-    "avgPrice": 0.1298,
-    "curPrice": 0.0835,
-    "currentValue": 504.8426,
-    "asset": "53234778776980446933865634417069505413088346571446174643595097158969361636244",
-    "fe": 1793973151
-   }
-  ],
-  "bid": 0.074,
-  "ask": 0.093
  },
  {
   "conditionId": "0xa7b594ae07d5c1590fa86028fcc2f8705990437237416556c05837a08b2e1cda",
