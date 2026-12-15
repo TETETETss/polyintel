@@ -71,6 +71,6 @@ jobs:
         run: |
           left=$(( 600 - ( $(date +%s) - T0 ) - 30 ))
           [ $left -gt 0 ] && sleep $left
-          others=$(gh run list -R ${{ github.repository }} -w refresh.yml --json databaseId,status -q "[.[] | select((.status==\"queued\" or .status==\"in_progress\" or .status==\"pending\" or .status==\"waiting\") and .databaseId != ${{ github.run_id }})] | length")
+          others=$(gh run list -R ${{ github.repository }} -w refresh.yml --json databaseId,status,createdAt -q "[.[] | select((.status==\"queued\" or .status==\"in_progress\" or .status==\"pending\" or .status==\"waiting\") and .databaseId != ${{ github.run_id }} and ((.createdAt | fromdateiso8601) > (now - 3600)))] | length")
           if [ "${others:-0}" -gt 0 ]; then echo "another run already queued, not chaining"; exit 0; fi
           gh workflow run refresh.yml -R ${{ github.repository }} --ref main -f chain=true
