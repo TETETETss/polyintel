@@ -11,12 +11,109 @@
   "side": "BUY",
   "out": "Yes",
   "price": 0.16,
+  "usd": 32.0,
+  "shares": 200.0,
+  "ts": 1797777885,
+  "held": 2660.34,
+  "heldUsd": 441.62,
+  "peak": 2660.34,
+  "chip": "With",
+  "split": "4/5",
+  "arrow": "\u2193",
+  "fills": [],
+  "id": 0
+ },
+ {
+  "a": "0xa8c63f775ddbbe66b56614191747def3021444e8",
+  "n": "Tenebrus7",
+  "avatar": "https://polymarket-upload.s3.us-east-2.amazonaws.com/profile-image-561226-af4d2e36-9a46-4216-8305-ab6d8c97d1ce.png",
+  "t": "Will the Democrats win the 2028 US Presidential Election?",
+  "url": "https://polymarket.com/event/which-party-wins-2028-us-presidential-election/will-the-democrats-win-the-2028-us-presidential-election",
+  "img": "https://polymarket-upload.s3.us-east-2.amazonaws.com/democrats+2028+donkey.png",
+  "cid": "0xb106a3c9d1c59ed8117493dae6459a3ff79369a8f7cddaf62f4a05828b89195e",
+  "slug": "will-the-democrats-win-the-2028-us-presidential-election",
+  "side": "SELL",
+  "out": "Yes",
+  "price": 0.67,
+  "usd": 14.83,
+  "shares": 22.13,
+  "ts": 1797777795,
+  "held": 131.37,
+  "heldUsd": 87.36,
+  "peak": 1374.47,
+  "chip": "Against",
+  "split": "1/2",
+  "arrow": "",
+  "fills": [
+   {
+    "ts": 1797777795,
+    "usd": 3.35,
+    "shares": 5.0,
+    "price": 0.67
+   },
+   {
+    "ts": 1797777795,
+    "usd": 1.59,
+    "shares": 2.37,
+    "price": 0.67
+   },
+   {
+    "ts": 1797777795,
+    "usd": 1.89,
+    "shares": 2.82,
+    "price": 0.67
+   },
+   {
+    "ts": 1797777795,
+    "usd": 8.0,
+    "shares": 11.94,
+    "price": 0.67
+   }
+  ],
+  "id": 1
+ },
+ {
+  "a": "0x0787a58e205a70320db638113fe8da18c8800ca3",
+  "n": "melonmanm",
+  "avatar": "",
+  "t": "Will the average Ornn H200 rental price in December 2026 be above $5.75?",
+  "url": "https://polymarket.com/event/h200-average-rental-price-in-december-2026/h200-average-rental-price-in-december-2026-above-5pt75",
+  "img": "https://polymarket-upload.s3.us-east-2.amazonaws.com/h200-5724eab7ad.jpg",
+  "cid": "0x8694235adcf706af211f03fe0a07ea5563436994e72508e920d0b74cdc3e91b9",
+  "slug": "h200-average-rental-price-in-december-2026-above-5pt75",
+  "side": "BUY",
+  "out": "No",
+  "price": 0.75,
+  "usd": 1.09,
+  "shares": 1.46,
+  "ts": 1797777591,
+  "held": 449.1,
+  "heldUsd": 350.3,
+  "peak": 449.1,
+  "chip": "With",
+  "split": "2/3",
+  "arrow": "",
+  "fills": [],
+  "id": 2
+ },
+ {
+  "a": "0x1c144e30f405a25f991cbd8baa15d40599090869",
+  "n": "bernardbulletin",
+  "avatar": "https://polymarket-upload.s3.us-east-2.amazonaws.com/profile-image-765853-745c728b-99ca-4c24-8b78-3fc38c3477b7.png",
+  "t": "Will Russia announce a new forced mobilization by December 31, 2026?",
+  "url": "https://polymarket.com/event/will-russia-announce-a-new-forced-mobilization-byptptpt/will-russia-announce-a-new-forced-mobilization-by-december-31-2026",
+  "img": "https://polymarket-upload.s3.us-east-2.amazonaws.com/will-russia-announce-a-new-forced-mobilization-byptptpt-RKQZlLMpT7x3.jpg",
+  "cid": "0x661991ef5df3c91ae71ffca59d2e4b2fc8a4676402d4a21dfd5d4c179d6519c8",
+  "slug": "will-russia-announce-a-new-forced-mobilization-by-december-31-2026",
+  "side": "BUY",
+  "out": "Yes",
+  "price": 0.16,
   "usd": 40.12,
   "shares": 250.74,
   "ts": 1797777315,
-  "held": 2460.34,
-  "heldUsd": 412.11,
-  "peak": 2460.34,
+  "held": 2660.34,
+  "heldUsd": 441.62,
+  "peak": 2660.34,
   "chip": "With",
   "split": "4/5",
   "arrow": "\u2193",
@@ -34,7 +131,7 @@
     "price": 0.16
    }
   ],
-  "id": 0
+  "id": 3
  },
  {
   "a": "0x1c144e30f405a25f991cbd8baa15d40599090869",
@@ -51,14 +148,14 @@
   "usd": 37.14,
   "shares": 232.14,
   "ts": 1797777078,
-  "held": 2460.34,
-  "heldUsd": 412.11,
-  "peak": 2460.34,
+  "held": 2660.34,
+  "heldUsd": 441.62,
+  "peak": 2660.34,
   "chip": "With",
   "split": "4/5",
   "arrow": "\u2193",
   "fills": [],
-  "id": 1
+  "id": 4
  },
  {
   "a": "0x44c1dfe43260c94ed4f1d00de2e1f80fb113ebc1",
@@ -76,7 +173,7 @@
   "shares": 2357.31,
   "ts": 1797777060,
   "held": 3097.98,
-  "heldUsd": 3077.84,
+  "heldUsd": 3079.39,
   "peak": 3097.98,
   "chip": "With",
   "split": "3/3",
@@ -119,7 +216,7 @@
     "price": 0.991
    }
   ],
-  "id": 2
+  "id": 5
  },
  {
   "a": "0x9ad091ca2e8f1bd69f27662edcb49dceeaa5bf3d",
@@ -143,7 +240,7 @@
   "split": "",
   "arrow": "\u2193",
   "fills": [],
-  "id": 3
+  "id": 6
  },
  {
   "a": "0x9ad091ca2e8f1bd69f27662edcb49dceeaa5bf3d",
@@ -167,7 +264,7 @@
   "split": "",
   "arrow": "\u2193",
   "fills": [],
-  "id": 4
+  "id": 7
  },
  {
   "a": "0x44c1dfe43260c94ed4f1d00de2e1f80fb113ebc1",
@@ -185,7 +282,7 @@
   "shares": 740.67,
   "ts": 1797776762,
   "held": 3097.98,
-  "heldUsd": 3077.84,
+  "heldUsd": 3079.39,
   "peak": 3097.98,
   "chip": "With",
   "split": "3/3",
@@ -246,7 +343,7 @@
     "price": 0.991
    }
   ],
-  "id": 5
+  "id": 8
  },
  {
   "a": "0x1c144e30f405a25f991cbd8baa15d40599090869",
@@ -263,9 +360,9 @@
   "usd": 315.44,
   "shares": 1971.51,
   "ts": 1797776640,
-  "held": 2460.34,
-  "heldUsd": 412.11,
-  "peak": 2460.34,
+  "held": 2660.34,
+  "heldUsd": 441.62,
+  "peak": 2660.34,
   "chip": "With",
   "split": "4/5",
   "arrow": "\u2193",
@@ -289,7 +386,7 @@
     "price": 0.16
    }
   ],
-  "id": 6
+  "id": 9
  },
  {
   "a": "0x0787a58e205a70320db638113fe8da18c8800ca3",
@@ -307,7 +404,7 @@
   "shares": 499.99,
   "ts": 1797776471,
   "held": 2941.84,
-  "heldUsd": 2427.02,
+  "heldUsd": 2485.85,
   "peak": 2941.84,
   "chip": "With",
   "split": "2/2",
@@ -326,7 +423,7 @@
     "price": 0.83
    }
   ],
-  "id": 7
+  "id": 10
  },
  {
   "a": "0x8a4c788f043023b8b28a762216d037e9f148532b",
@@ -344,13 +441,13 @@
   "shares": 847.09,
   "ts": 1797776309,
   "held": 6859.65,
-  "heldUsd": 720.26,
+  "heldUsd": 583.07,
   "peak": 6859.65,
   "chip": "First",
   "split": "",
   "arrow": "",
   "fills": [],
-  "id": 8
+  "id": 11
  },
  {
   "a": "0xa8c63f775ddbbe66b56614191747def3021444e8",
@@ -367,14 +464,14 @@
   "usd": 1.69,
   "shares": 2.52,
   "ts": 1797776288,
-  "held": 153.51,
-  "heldUsd": 102.08,
+  "held": 131.37,
+  "heldUsd": 87.36,
   "peak": 1374.47,
   "chip": "Against",
   "split": "1/2",
   "arrow": "",
   "fills": [],
-  "id": 9
+  "id": 12
  },
  {
   "a": "0x0787a58e205a70320db638113fe8da18c8800ca3",
@@ -392,7 +489,7 @@
   "shares": 102.32,
   "ts": 1797776249,
   "held": 124.78,
-  "heldUsd": 90.47,
+  "heldUsd": 89.84,
   "peak": 124.78,
   "chip": "With",
   "split": "1/2",
@@ -411,7 +508,7 @@
     "price": 0.7
    }
   ],
-  "id": 10
+  "id": 13
  },
  {
   "a": "0x8a4c788f043023b8b28a762216d037e9f148532b",
@@ -435,7 +532,7 @@
   "split": "1/2",
   "arrow": "\u2193",
   "fills": [],
-  "id": 11
+  "id": 14
  },
  {
   "a": "0x9ad091ca2e8f1bd69f27662edcb49dceeaa5bf3d",
@@ -472,7 +569,7 @@
     "price": 0.144
    }
   ],
-  "id": 12
+  "id": 15
  },
  {
   "a": "0x7c3db723f1d4d8cb9c550095203b686cb11e5c6b",
@@ -496,7 +593,7 @@
   "split": "1/2",
   "arrow": "",
   "fills": [],
-  "id": 13
+  "id": 16
  },
  {
   "a": "0x9ad091ca2e8f1bd69f27662edcb49dceeaa5bf3d",
@@ -520,7 +617,7 @@
   "split": "7/12",
   "arrow": "",
   "fills": [],
-  "id": 14
+  "id": 17
  },
  {
   "a": "0xa8c63f775ddbbe66b56614191747def3021444e8",
@@ -544,7 +641,7 @@
   "split": "1/2",
   "arrow": "\u2193",
   "fills": [],
-  "id": 15
+  "id": 18
  },
  {
   "a": "0xa8c63f775ddbbe66b56614191747def3021444e8",
@@ -568,7 +665,7 @@
   "split": "3/3",
   "arrow": "",
   "fills": [],
-  "id": 16
+  "id": 19
  },
  {
   "a": "0x9ad091ca2e8f1bd69f27662edcb49dceeaa5bf3d",
@@ -605,7 +702,7 @@
     "price": 0.35
    }
   ],
-  "id": 17
+  "id": 20
  },
  {
   "a": "0x12d6cccfc7470a3f4bafc53599a4779cbf2cf2a8",
@@ -629,7 +726,7 @@
   "split": "6/9",
   "arrow": "\u2191",
   "fills": [],
-  "id": 18
+  "id": 21
  },
  {
   "a": "0xa8c63f775ddbbe66b56614191747def3021444e8",
@@ -666,7 +763,7 @@
     "price": 0.56
    }
   ],
-  "id": 19
+  "id": 22
  },
  {
   "a": "0xe639e41094bbeae18f3e6d1790c17299183f082a",
@@ -690,7 +787,7 @@
   "split": "3/4",
   "arrow": "",
   "fills": [],
-  "id": 20
+  "id": 23
  },
  {
   "a": "0x9ad091ca2e8f1bd69f27662edcb49dceeaa5bf3d",
@@ -727,7 +824,7 @@
     "price": 0.35
    }
   ],
-  "id": 21
+  "id": 24
  },
  {
   "a": "0x9ad091ca2e8f1bd69f27662edcb49dceeaa5bf3d",
@@ -751,7 +848,7 @@
   "split": "2/2",
   "arrow": "",
   "fills": [],
-  "id": 22
+  "id": 25
  },
  {
   "a": "0xed107a85a4585a381e48c7f7ca4144909e7dd2e5",
@@ -775,7 +872,7 @@
   "split": "3/4",
   "arrow": "",
   "fills": [],
-  "id": 23
+  "id": 26
  },
  {
   "a": "0xe639e41094bbeae18f3e6d1790c17299183f082a",
@@ -799,7 +896,7 @@
   "split": "3/4",
   "arrow": "",
   "fills": [],
-  "id": 24
+  "id": 27
  },
  {
   "a": "0x9ad091ca2e8f1bd69f27662edcb49dceeaa5bf3d",
@@ -823,7 +920,7 @@
   "split": "",
   "arrow": "",
   "fills": [],
-  "id": 25
+  "id": 28
  },
  {
   "a": "0x5a218c7ad04135830a45c41aaed7294df7809318",
@@ -847,7 +944,7 @@
   "split": "1/1",
   "arrow": "",
   "fills": [],
-  "id": 26
+  "id": 29
  },
  {
   "a": "0xa8c63f775ddbbe66b56614191747def3021444e8",
@@ -896,7 +993,7 @@
     "price": 0.6
    }
   ],
-  "id": 27
+  "id": 30
  },
  {
   "a": "0x9ad091ca2e8f1bd69f27662edcb49dceeaa5bf3d",
@@ -920,7 +1017,7 @@
   "split": "2/2",
   "arrow": "",
   "fills": [],
-  "id": 28
+  "id": 31
  },
  {
   "a": "0x9ad091ca2e8f1bd69f27662edcb49dceeaa5bf3d",
@@ -944,7 +1041,7 @@
   "split": "2/2",
   "arrow": "",
   "fills": [],
-  "id": 29
+  "id": 32
  },
  {
   "a": "0xe639e41094bbeae18f3e6d1790c17299183f082a",
@@ -968,7 +1065,7 @@
   "split": "3/4",
   "arrow": "",
   "fills": [],
-  "id": 30
+  "id": 33
  },
  {
   "a": "0x1ee9a5fc09665909c0cce297c581703bfbb9197f",
@@ -992,7 +1089,7 @@
   "split": "",
   "arrow": "\u2191",
   "fills": [],
-  "id": 31
+  "id": 34
  },
  {
   "a": "0x9ad091ca2e8f1bd69f27662edcb49dceeaa5bf3d",
@@ -1035,7 +1132,7 @@
     "price": 0.39
    }
   ],
-  "id": 32
+  "id": 35
  },
  {
   "a": "0x9ad091ca2e8f1bd69f27662edcb49dceeaa5bf3d",
@@ -1059,7 +1156,7 @@
   "split": "",
   "arrow": "",
   "fills": [],
-  "id": 33
+  "id": 36
  },
  {
   "a": "0x5a218c7ad04135830a45c41aaed7294df7809318",
@@ -1077,7 +1174,7 @@
   "shares": 110.0,
   "ts": 1797773604,
   "held": 110.0,
-  "heldUsd": 103.56,
+  "heldUsd": 103.51,
   "peak": 110.0,
   "chip": "With",
   "split": "2/2",
@@ -1102,7 +1199,7 @@
     "price": 0.91
    }
   ],
-  "id": 34
+  "id": 37
  },
  {
   "a": "0x5a218c7ad04135830a45c41aaed7294df7809318",
@@ -1126,7 +1223,7 @@
   "split": "3/5",
   "arrow": "\u2191",
   "fills": [],
-  "id": 35
+  "id": 38
  },
  {
   "a": "0x5a218c7ad04135830a45c41aaed7294df7809318",
@@ -1144,7 +1241,7 @@
   "shares": 55.54,
   "ts": 1797773594,
   "held": 55.54,
-  "heldUsd": 3.89,
+  "heldUsd": 3.92,
   "peak": 55.54,
   "chip": "Against",
   "split": "2/4",
@@ -1163,7 +1260,7 @@
     "price": 0.0692
    }
   ],
-  "id": 36
+  "id": 39
  },
  {
   "a": "0x9ad091ca2e8f1bd69f27662edcb49dceeaa5bf3d",
@@ -1212,7 +1309,7 @@
     "price": 0.38
    }
   ],
-  "id": 37
+  "id": 40
  },
  {
   "a": "0xa8c63f775ddbbe66b56614191747def3021444e8",
@@ -1236,7 +1333,7 @@
   "split": "4/5",
   "arrow": "",
   "fills": [],
-  "id": 38
+  "id": 41
  },
  {
   "a": "0xa8c63f775ddbbe66b56614191747def3021444e8",
@@ -1260,7 +1357,7 @@
   "split": "8/9",
   "arrow": "\u2193",
   "fills": [],
-  "id": 39
+  "id": 42
  },
  {
   "a": "0xa8c63f775ddbbe66b56614191747def3021444e8",
@@ -1284,7 +1381,7 @@
   "split": "1/1",
   "arrow": "\u2193",
   "fills": [],
-  "id": 40
+  "id": 43
  },
  {
   "a": "0xeca0c0888e34df59589c67fbe53dc7f298b5e8f8",
@@ -1308,7 +1405,7 @@
   "split": "",
   "arrow": "\u2193",
   "fills": [],
-  "id": 41
+  "id": 44
  },
  {
   "a": "0x9ad091ca2e8f1bd69f27662edcb49dceeaa5bf3d",
@@ -1351,7 +1448,7 @@
     "price": 0.38
    }
   ],
-  "id": 42
+  "id": 45
  },
  {
   "a": "0xe639e41094bbeae18f3e6d1790c17299183f082a",
@@ -1375,7 +1472,7 @@
   "split": "3/4",
   "arrow": "",
   "fills": [],
-  "id": 43
+  "id": 46
  },
  {
   "a": "0x0787a58e205a70320db638113fe8da18c8800ca3",
@@ -1399,7 +1496,7 @@
   "split": "2/2",
   "arrow": "",
   "fills": [],
-  "id": 44
+  "id": 47
  },
  {
   "a": "0xa8c63f775ddbbe66b56614191747def3021444e8",
@@ -1417,13 +1514,13 @@
   "shares": 58.47,
   "ts": 1797772215,
   "held": 1023.26,
-  "heldUsd": 963.4,
+  "heldUsd": 962.88,
   "peak": 1023.26,
   "chip": "With",
   "split": "2/2",
   "arrow": "\u2191",
   "fills": [],
-  "id": 45
+  "id": 48
  },
  {
   "a": "0xeca0c0888e34df59589c67fbe53dc7f298b5e8f8",
@@ -1447,7 +1544,7 @@
   "split": "",
   "arrow": "\u2193",
   "fills": [],
-  "id": 46
+  "id": 49
  },
  {
   "a": "0xa8c63f775ddbbe66b56614191747def3021444e8",
@@ -1496,7 +1593,7 @@
     "price": 0.318
    }
   ],
-  "id": 47
+  "id": 50
  },
  {
   "a": "0xa8c63f775ddbbe66b56614191747def3021444e8",
@@ -1520,7 +1617,7 @@
   "split": "6/9",
   "arrow": "\u2191",
   "fills": [],
-  "id": 48
+  "id": 51
  },
  {
   "a": "0xa8c63f775ddbbe66b56614191747def3021444e8",
@@ -1538,7 +1635,7 @@
   "shares": 80.0,
   "ts": 1797771641,
   "held": 1023.26,
-  "heldUsd": 963.4,
+  "heldUsd": 962.88,
   "peak": 1023.26,
   "chip": "With",
   "split": "2/2",
@@ -1557,7 +1654,7 @@
     "price": 0.971
    }
   ],
-  "id": 49
+  "id": 52
  },
  {
   "a": "0xa8c63f775ddbbe66b56614191747def3021444e8",
@@ -1575,7 +1672,7 @@
   "shares": 600.0,
   "ts": 1797771633,
   "held": 1173.8,
-  "heldUsd": 1092.22,
+  "heldUsd": 1091.05,
   "peak": 1173.8,
   "chip": "With",
   "split": "2/4",
@@ -1606,7 +1703,7 @@
     "price": 0.96
    }
   ],
-  "id": 50
+  "id": 53
  },
  {
   "a": "0xa8c63f775ddbbe66b56614191747def3021444e8",
@@ -1655,7 +1752,7 @@
     "price": 0.984
    }
   ],
-  "id": 51
+  "id": 54
  },
  {
   "a": "0xa8c63f775ddbbe66b56614191747def3021444e8",
@@ -1692,7 +1789,7 @@
     "price": 0.94
    }
   ],
-  "id": 52
+  "id": 55
  },
  {
   "a": "0xa8c63f775ddbbe66b56614191747def3021444e8",
@@ -1716,7 +1813,7 @@
   "split": "3/5",
   "arrow": "\u2191",
   "fills": [],
-  "id": 53
+  "id": 56
  },
  {
   "a": "0xed107a85a4585a381e48c7f7ca4144909e7dd2e5",
@@ -1740,7 +1837,7 @@
   "split": "3/4",
   "arrow": "",
   "fills": [],
-  "id": 54
+  "id": 57
  },
  {
   "a": "0x9ad091ca2e8f1bd69f27662edcb49dceeaa5bf3d",
@@ -1764,7 +1861,7 @@
   "split": "2/3",
   "arrow": "",
   "fills": [],
-  "id": 55
+  "id": 58
  },
  {
   "a": "0x9ad091ca2e8f1bd69f27662edcb49dceeaa5bf3d",
@@ -1788,7 +1885,7 @@
   "split": "",
   "arrow": "",
   "fills": [],
-  "id": 56
+  "id": 59
  },
  {
   "a": "0xeca0c0888e34df59589c67fbe53dc7f298b5e8f8",
@@ -1812,7 +1909,7 @@
   "split": "",
   "arrow": "",
   "fills": [],
-  "id": 57
+  "id": 60
  },
  {
   "a": "0xa8c63f775ddbbe66b56614191747def3021444e8",
@@ -1830,13 +1927,13 @@
   "shares": 190.0,
   "ts": 1797770058,
   "held": 1023.26,
-  "heldUsd": 963.4,
+  "heldUsd": 962.88,
   "peak": 1023.26,
   "chip": "With",
   "split": "2/2",
   "arrow": "\u2191",
   "fills": [],
-  "id": 58
+  "id": 61
  },
  {
   "a": "0x154794795d978c5890b3f69264311f0bd966d066",
@@ -1860,7 +1957,7 @@
   "split": "3/5",
   "arrow": "\u2191",
   "fills": [],
-  "id": 59
+  "id": 62
  },
  {
   "a": "0x9ad091ca2e8f1bd69f27662edcb49dceeaa5bf3d",
@@ -1884,7 +1981,7 @@
   "split": "2/3",
   "arrow": "",
   "fills": [],
-  "id": 60
+  "id": 63
  },
  {
   "a": "0x154794795d978c5890b3f69264311f0bd966d066",
@@ -1908,7 +2005,7 @@
   "split": "3/5",
   "arrow": "\u2191",
   "fills": [],
-  "id": 61
+  "id": 64
  },
  {
   "a": "0x8a4c788f043023b8b28a762216d037e9f148532b",
@@ -1932,7 +2029,7 @@
   "split": "2/3",
   "arrow": "",
   "fills": [],
-  "id": 62
+  "id": 65
  },
  {
   "a": "0x0787a58e205a70320db638113fe8da18c8800ca3",
@@ -1956,7 +2053,7 @@
   "split": "",
   "arrow": "\u2193",
   "fills": [],
-  "id": 63
+  "id": 66
  },
  {
   "a": "0x8a4c788f043023b8b28a762216d037e9f148532b",
@@ -1980,7 +2077,7 @@
   "split": "",
   "arrow": "\u2193",
   "fills": [],
-  "id": 64
+  "id": 67
  },
  {
   "a": "0xa8c63f775ddbbe66b56614191747def3021444e8",
@@ -2041,7 +2138,7 @@
     "price": 0.84
    }
   ],
-  "id": 65
+  "id": 68
  },
  {
   "a": "0xe639e41094bbeae18f3e6d1790c17299183f082a",
@@ -2065,7 +2162,7 @@
   "split": "3/4",
   "arrow": "",
   "fills": [],
-  "id": 66
+  "id": 69
  },
  {
   "a": "0x8a4c788f043023b8b28a762216d037e9f148532b",
@@ -2089,7 +2186,7 @@
   "split": "2/2",
   "arrow": "\u2191",
   "fills": [],
-  "id": 67
+  "id": 70
  },
  {
   "a": "0x9ad091ca2e8f1bd69f27662edcb49dceeaa5bf3d",
@@ -2113,7 +2210,7 @@
   "split": "",
   "arrow": "\u2193",
   "fills": [],
-  "id": 68
+  "id": 71
  },
  {
   "a": "0xa8c63f775ddbbe66b56614191747def3021444e8",
@@ -2131,13 +2228,13 @@
   "shares": 171.53,
   "ts": 1797768876,
   "held": 1023.26,
-  "heldUsd": 963.4,
+  "heldUsd": 962.88,
   "peak": 1023.26,
   "chip": "With",
   "split": "2/2",
   "arrow": "\u2191",
   "fills": [],
-  "id": 69
+  "id": 72
  },
  {
   "a": "0x1f0a343513aa6060488fabe96960e6d1e177f7aa",
@@ -2161,7 +2258,7 @@
   "split": "1/1",
   "arrow": "",
   "fills": [],
-  "id": 70
+  "id": 73
  },
  {
   "a": "0x5a218c7ad04135830a45c41aaed7294df7809318",
@@ -2185,7 +2282,7 @@
   "split": "2/2",
   "arrow": "",
   "fills": [],
-  "id": 71
+  "id": 74
  },
  {
   "a": "0x9ad091ca2e8f1bd69f27662edcb49dceeaa5bf3d",
@@ -2209,7 +2306,7 @@
   "split": "2/3",
   "arrow": "",
   "fills": [],
-  "id": 72
+  "id": 75
  },
  {
   "a": "0x1ee9a5fc09665909c0cce297c581703bfbb9197f",
@@ -2233,7 +2330,7 @@
   "split": "",
   "arrow": "\u2191",
   "fills": [],
-  "id": 73
+  "id": 76
  },
  {
   "a": "0x9ad091ca2e8f1bd69f27662edcb49dceeaa5bf3d",
@@ -2257,7 +2354,7 @@
   "split": "2/2",
   "arrow": "",
   "fills": [],
-  "id": 74
+  "id": 77
  },
  {
   "a": "0x154794795d978c5890b3f69264311f0bd966d066",
@@ -2281,7 +2378,7 @@
   "split": "3/5",
   "arrow": "\u2191",
   "fills": [],
-  "id": 75
+  "id": 78
  },
  {
   "a": "0x0787a58e205a70320db638113fe8da18c8800ca3",
@@ -2305,7 +2402,7 @@
   "split": "",
   "arrow": "",
   "fills": [],
-  "id": 76
+  "id": 79
  },
  {
   "a": "0x9ad091ca2e8f1bd69f27662edcb49dceeaa5bf3d",
@@ -2329,7 +2426,7 @@
   "split": "",
   "arrow": "",
   "fills": [],
-  "id": 77
+  "id": 80
  },
  {
   "a": "0x1ee9a5fc09665909c0cce297c581703bfbb9197f",
@@ -2353,7 +2450,7 @@
   "split": "4/5",
   "arrow": "",
   "fills": [],
-  "id": 78
+  "id": 81
  },
  {
   "a": "0x1ee9a5fc09665909c0cce297c581703bfbb9197f",
@@ -2377,7 +2474,7 @@
   "split": "3/3",
   "arrow": "\u2191",
   "fills": [],
-  "id": 79
+  "id": 82
  },
  {
   "a": "0x9ad091ca2e8f1bd69f27662edcb49dceeaa5bf3d",
@@ -2401,7 +2498,7 @@
   "split": "",
   "arrow": "",
   "fills": [],
-  "id": 80
+  "id": 83
  },
  {
   "a": "0x9ad091ca2e8f1bd69f27662edcb49dceeaa5bf3d",
@@ -2425,7 +2522,7 @@
   "split": "7/12",
   "arrow": "",
   "fills": [],
-  "id": 81
+  "id": 84
  },
  {
   "a": "0x9ad091ca2e8f1bd69f27662edcb49dceeaa5bf3d",
@@ -2449,7 +2546,7 @@
   "split": "7/12",
   "arrow": "",
   "fills": [],
-  "id": 82
+  "id": 85
  },
  {
   "a": "0x9ad091ca2e8f1bd69f27662edcb49dceeaa5bf3d",
@@ -2473,7 +2570,7 @@
   "split": "",
   "arrow": "",
   "fills": [],
-  "id": 83
+  "id": 86
  },
  {
   "a": "0x9ad091ca2e8f1bd69f27662edcb49dceeaa5bf3d",
@@ -2491,7 +2588,7 @@
   "shares": 117.87,
   "ts": 1797766994,
   "held": 1239.07,
-  "heldUsd": 681.49,
+  "heldUsd": 687.69,
   "peak": 1321.2,
   "chip": "With",
   "split": "1/1",
@@ -2510,7 +2607,7 @@
     "price": 0.54
    }
   ],
-  "id": 84
+  "id": 87
  },
  {
   "a": "0xed107a85a4585a381e48c7f7ca4144909e7dd2e5",
@@ -2534,7 +2631,7 @@
   "split": "",
   "arrow": "",
   "fills": [],
-  "id": 85
+  "id": 88
  },
  {
   "a": "0xed107a85a4585a381e48c7f7ca4144909e7dd2e5",
@@ -2558,7 +2655,7 @@
   "split": "",
   "arrow": "",
   "fills": [],
-  "id": 86
+  "id": 89
  },
  {
   "a": "0xeca0c0888e34df59589c67fbe53dc7f298b5e8f8",
@@ -2582,7 +2679,7 @@
   "split": "",
   "arrow": "",
   "fills": [],
-  "id": 87
+  "id": 90
  },
  {
   "a": "0xe639e41094bbeae18f3e6d1790c17299183f082a",
@@ -2606,7 +2703,7 @@
   "split": "3/4",
   "arrow": "",
   "fills": [],
-  "id": 88
+  "id": 91
  },
  {
   "a": "0x9ad091ca2e8f1bd69f27662edcb49dceeaa5bf3d",
@@ -2630,7 +2727,7 @@
   "split": "2/3",
   "arrow": "",
   "fills": [],
-  "id": 89
+  "id": 92
  },
  {
   "a": "0x9ad091ca2e8f1bd69f27662edcb49dceeaa5bf3d",
@@ -2648,13 +2745,13 @@
   "shares": 105.0,
   "ts": 1797766449,
   "held": 760.0,
-  "heldUsd": 127.3,
+  "heldUsd": 126.16,
   "peak": 1235.79,
   "chip": "With",
   "split": "4/5",
   "arrow": "\u2193",
   "fills": [],
-  "id": 90
+  "id": 93
  },
  {
   "a": "0xa8c63f775ddbbe66b56614191747def3021444e8",
@@ -2671,14 +2768,14 @@
   "usd": 2.0,
   "shares": 2.99,
   "ts": 1797766449,
-  "held": 153.51,
-  "heldUsd": 102.08,
+  "held": 131.37,
+  "heldUsd": 87.36,
   "peak": 1374.47,
   "chip": "Against",
   "split": "1/2",
   "arrow": "",
   "fills": [],
-  "id": 91
+  "id": 94
  },
  {
   "a": "0x9ad091ca2e8f1bd69f27662edcb49dceeaa5bf3d",
@@ -2702,7 +2799,7 @@
   "split": "7/12",
   "arrow": "",
   "fills": [],
-  "id": 92
+  "id": 95
  },
  {
   "a": "0xa8c63f775ddbbe66b56614191747def3021444e8",
@@ -2726,7 +2823,7 @@
   "split": "3/4",
   "arrow": "\u2193",
   "fills": [],
-  "id": 93
+  "id": 96
  },
  {
   "a": "0x9ad091ca2e8f1bd69f27662edcb49dceeaa5bf3d",
@@ -2763,7 +2860,7 @@
     "price": 0.958
    }
   ],
-  "id": 94
+  "id": 97
  },
  {
   "a": "0xa8c63f775ddbbe66b56614191747def3021444e8",
@@ -2800,7 +2897,7 @@
     "price": 0.972
    }
   ],
-  "id": 95
+  "id": 98
  },
  {
   "a": "0x9ad091ca2e8f1bd69f27662edcb49dceeaa5bf3d",
@@ -2824,7 +2921,7 @@
   "split": "",
   "arrow": "\u2193",
   "fills": [],
-  "id": 96
+  "id": 99
  },
  {
   "a": "0x7c3db723f1d4d8cb9c550095203b686cb11e5c6b",
@@ -2848,7 +2945,7 @@
   "split": "4/5",
   "arrow": "\u2191",
   "fills": [],
-  "id": 97
+  "id": 100
  },
  {
   "a": "0xed107a85a4585a381e48c7f7ca4144909e7dd2e5",
@@ -2872,7 +2969,7 @@
   "split": "",
   "arrow": "",
   "fills": [],
-  "id": 98
+  "id": 101
  },
  {
   "a": "0x0787a58e205a70320db638113fe8da18c8800ca3",
@@ -2890,13 +2987,13 @@
   "shares": 57.71,
   "ts": 1797765536,
   "held": 58.38,
-  "heldUsd": 25.98,
+  "heldUsd": 26.27,
   "peak": 58.38,
   "chip": "First",
   "split": "",
   "arrow": "",
   "fills": [],
-  "id": 99
+  "id": 102
  },
  {
   "a": "0x9ad091ca2e8f1bd69f27662edcb49dceeaa5bf3d",
@@ -2920,7 +3017,7 @@
   "split": "",
   "arrow": "\u2193",
   "fills": [],
-  "id": 100
+  "id": 103
  },
  {
   "a": "0x0787a58e205a70320db638113fe8da18c8800ca3",
@@ -2944,7 +3041,7 @@
   "split": "1/2",
   "arrow": "",
   "fills": [],
-  "id": 101
+  "id": 104
  },
  {
   "a": "0x8a4c788f043023b8b28a762216d037e9f148532b",
@@ -2968,7 +3065,7 @@
   "split": "1/2",
   "arrow": "",
   "fills": [],
-  "id": 102
+  "id": 105
  },
  {
   "a": "0x9ad091ca2e8f1bd69f27662edcb49dceeaa5bf3d",
@@ -3011,7 +3108,7 @@
     "price": 0.4
    }
   ],
-  "id": 103
+  "id": 106
  },
  {
   "a": "0x9ad091ca2e8f1bd69f27662edcb49dceeaa5bf3d",
@@ -3035,7 +3132,7 @@
   "split": "2/2",
   "arrow": "",
   "fills": [],
-  "id": 104
+  "id": 107
  },
  {
   "a": "0x6bab41a0dc40d6dd4c1a915b8c01969479fd1292",
@@ -3090,7 +3187,7 @@
     "price": 0.05
    }
   ],
-  "id": 105
+  "id": 108
  },
  {
   "a": "0xeca0c0888e34df59589c67fbe53dc7f298b5e8f8",
@@ -3114,7 +3211,7 @@
   "split": "6/9",
   "arrow": "\u2191",
   "fills": [],
-  "id": 106
+  "id": 109
  },
  {
   "a": "0x9ad091ca2e8f1bd69f27662edcb49dceeaa5bf3d",
@@ -3138,7 +3235,7 @@
   "split": "1/1",
   "arrow": "",
   "fills": [],
-  "id": 107
+  "id": 110
  },
  {
   "a": "0x0787a58e205a70320db638113fe8da18c8800ca3",
@@ -3162,7 +3259,7 @@
   "split": "4/5",
   "arrow": "\u2193",
   "fills": [],
-  "id": 108
+  "id": 111
  },
  {
   "a": "0xe639e41094bbeae18f3e6d1790c17299183f082a",
@@ -3186,7 +3283,7 @@
   "split": "3/4",
   "arrow": "",
   "fills": [],
-  "id": 109
+  "id": 112
  },
  {
   "a": "0xed107a85a4585a381e48c7f7ca4144909e7dd2e5",
@@ -3210,7 +3307,7 @@
   "split": "1/2",
   "arrow": "",
   "fills": [],
-  "id": 110
+  "id": 113
  },
  {
   "a": "0xe639e41094bbeae18f3e6d1790c17299183f082a",
@@ -3234,7 +3331,7 @@
   "split": "3/4",
   "arrow": "",
   "fills": [],
-  "id": 111
+  "id": 114
  },
  {
   "a": "0xe639e41094bbeae18f3e6d1790c17299183f082a",
@@ -3258,7 +3355,7 @@
   "split": "3/4",
   "arrow": "",
   "fills": [],
-  "id": 112
+  "id": 115
  },
  {
   "a": "0x7c3db723f1d4d8cb9c550095203b686cb11e5c6b",
@@ -3282,7 +3379,7 @@
   "split": "1/1",
   "arrow": "\u2193",
   "fills": [],
-  "id": 113
+  "id": 116
  },
  {
   "a": "0xed107a85a4585a381e48c7f7ca4144909e7dd2e5",
@@ -3306,7 +3403,7 @@
   "split": "",
   "arrow": "",
   "fills": [],
-  "id": 114
+  "id": 117
  },
  {
   "a": "0x08458f7e9d2858027de579e4c3ca305475496b6f",
@@ -3343,7 +3440,7 @@
     "price": 0.84
    }
   ],
-  "id": 115
+  "id": 118
  },
  {
   "a": "0x0787a58e205a70320db638113fe8da18c8800ca3",
@@ -3380,91 +3477,6 @@
     "price": 0.82
    }
   ],
-  "id": 116
- },
- {
-  "a": "0x0787a58e205a70320db638113fe8da18c8800ca3",
-  "n": "melonmanm",
-  "avatar": "",
-  "t": "Will the average Ornn B300 rental price in March 2027 be above $12.00?",
-  "url": "https://polymarket.com/event/b300-average-rental-price-in-march-2027/b300-average-rental-price-in-march-2027-above-12pt00",
-  "img": "https://polymarket-upload.s3.us-east-2.amazonaws.com/b300-499ae9df4e.jpg",
-  "cid": "0x472c71eddcb3efc4790df01c309ec0bfdc8913f5045772b9a6bcdca8c2e6a234",
-  "slug": "b300-average-rental-price-in-march-2027-above-12pt00",
-  "side": "BUY",
-  "out": "No",
-  "price": 0.71,
-  "usd": 314.36,
-  "shares": 442.76,
-  "ts": 1797762095,
-  "held": 846.88,
-  "heldUsd": 613.99,
-  "peak": 846.88,
-  "chip": "With",
-  "split": "2/2",
-  "arrow": "",
-  "fills": [],
-  "id": 117
- },
- {
-  "a": "0xa8c63f775ddbbe66b56614191747def3021444e8",
-  "n": "Tenebrus7",
-  "avatar": "https://polymarket-upload.s3.us-east-2.amazonaws.com/profile-image-561226-af4d2e36-9a46-4216-8305-ab6d8c97d1ce.png",
-  "t": "Will Rapha\u00ebl Glucksmann win the 2027 French presidential election?",
-  "url": "https://polymarket.com/event/next-french-presidential-election/will-raphal-glucksmann-win-the-2027-french-presidential-election",
-  "img": "https://polymarket-upload.s3.us-east-2.amazonaws.com/pf26r-raphael-glucksmann-q142-7c29e2c169.jpg",
-  "cid": "0xcfc6e088b78e695e831e094f7aa1197c16b2436e5984b12fb9286361804b8e1b",
-  "slug": "will-raphal-glucksmann-win-the-2027-french-presidential-election",
-  "side": "BUY",
-  "out": "Yes",
-  "price": 0.0314,
-  "usd": 74.49,
-  "shares": 2374.68,
-  "ts": 1797761609,
-  "held": 10585.92,
-  "heldUsd": 301.7,
-  "peak": 10585.92,
-  "chip": "With",
-  "split": "4/5",
-  "arrow": "",
-  "fills": [
-   {
-    "ts": 1797761606,
-    "usd": 64.0,
-    "shares": 2000.0,
-    "price": 0.032
-   },
-   {
-    "ts": 1797761609,
-    "usd": 10.49,
-    "shares": 374.68,
-    "price": 0.028
-   }
-  ],
-  "id": 118
- },
- {
-  "a": "0x9ad091ca2e8f1bd69f27662edcb49dceeaa5bf3d",
-  "n": "PaddyAlpha",
-  "avatar": "https://polymarket-upload.s3.us-east-2.amazonaws.com/profile-image-1240150-021c4d43-6f52-420d-a457-6c631c9d922d.gif",
-  "t": "Will 6 Jensen Huang affairs be reported by December 31?",
-  "url": "https://polymarket.com/event/how-many-jensen-huang-affairs-will-be-reported-by-december-31/will-6-jensen-huang-affairs-be-reported-by-december-31",
-  "img": "https://polymarket-upload.s3.us-east-2.amazonaws.com/jensen-huang-divorce-in-2026-TwqKa0CMsYm6.jpg",
-  "cid": "0xb55304ca8bc797d9ccaebb2284fdd1b4c21312a096c1f1806a7bb6b62720a0e8",
-  "slug": "will-6-jensen-huang-affairs-be-reported-by-december-31",
-  "side": "SELL",
-  "out": "Yes",
-  "price": 0.109,
-  "usd": 2.21,
-  "shares": 20.23,
-  "ts": 1797761522,
-  "held": 816.91,
-  "heldUsd": 78.42,
-  "peak": 837.14,
-  "chip": "Against",
-  "split": "1/2",
-  "arrow": "",
-  "fills": [],
   "id": 119
  }
 ]
