@@ -3696,7 +3696,7 @@
     "fe": 1790628912
    }
   ],
-  "bid": 0.015,
+  "bid": 0.014,
   "ask": 0.017
  },
  {
@@ -5252,74 +5252,6 @@
   "ask": 0.095
  },
  {
-  "conditionId": "0x3de0f3d7d7efb40cde68e814d40a0b232832083653c8e78260eb999baa967de0",
-  "title": "US strike on Cuba by December 31?",
-  "slug": "us-strike-on-cuba-by-december-31",
-  "eventSlug": "us-strike-on-cuba-by",
-  "tags": [
-   "Cuba",
-   "Venezuela",
-   "Geopolitics"
-  ],
-  "endDate": "2027-01-01",
-  "icon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/us-strike-on-cuba-by-december-31-pSKqauf5Hk1c.jpg",
-  "total": 15305.9148,
-  "holders": [
-   {
-    "trader": "paddaa",
-    "outcome": "Yes",
-    "size": 29368.3314,
-    "avgPrice": 0.085,
-    "curPrice": 0.1055,
-    "currentValue": 3098.3589,
-    "asset": "91347242536105459969213788769929618447748782724898414007495579710952664644740",
-    "fe": 1768169270
-   },
-   {
-    "trader": "ImJustKen",
-    "outcome": "No",
-    "size": 3176.5159,
-    "avgPrice": 0.7651,
-    "curPrice": 0.8945,
-    "currentValue": 2841.3935,
-    "asset": "55782999195478978645683058282751482473275270795090145277907596121415418369349",
-    "fe": 1767577599
-   },
-   {
-    "trader": "aenews2",
-    "outcome": "Yes",
-    "size": 31021.9756,
-    "avgPrice": 0.231,
-    "curPrice": 0.1055,
-    "currentValue": 3272.8184,
-    "asset": "91347242536105459969213788769929618447748782724898414007495579710952664644740",
-    "fe": 1779024108
-   },
-   {
-    "trader": "StarMaster",
-    "outcome": "No",
-    "size": 4999.8912,
-    "avgPrice": 0.8957,
-    "curPrice": 0.8945,
-    "currentValue": 4472.4027,
-    "asset": "55782999195478978645683058282751482473275270795090145277907596121415418369349",
-    "fe": 1773094193
-   },
-   {
-    "trader": "PaddyAlpha",
-    "outcome": "No",
-    "size": 1812.12,
-    "avgPrice": 0.9034,
-    "curPrice": 0.8945,
-    "currentValue": 1620.9413,
-    "asset": "55782999195478978645683058282751482473275270795090145277907596121415418369349",
-    "fe": 1774669413
-   }
-  ],
-  "bid": 0.103,
-  "ask": 0.111
- },
- {
   "conditionId": "0xed7a65f4096c5b4c45a854562ac259d8e42ef5094ef4ee833867d57b2df67238",
   "title": "Iran charges Hormuz fees by December 31?",
   "slug": "iran-charges-hormuz-fees-by-december-31-20260706203029175-553",
@@ -5358,6 +5290,74 @@
   ],
   "bid": 0.013,
   "ask": 0.026
+ },
+ {
+  "conditionId": "0x3de0f3d7d7efb40cde68e814d40a0b232832083653c8e78260eb999baa967de0",
+  "title": "US strike on Cuba by December 31?",
+  "slug": "us-strike-on-cuba-by-december-31",
+  "eventSlug": "us-strike-on-cuba-by",
+  "tags": [
+   "Cuba",
+   "Venezuela",
+   "Geopolitics"
+  ],
+  "endDate": "2027-01-01",
+  "icon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/us-strike-on-cuba-by-december-31-pSKqauf5Hk1c.jpg",
+  "total": 15230.312,
+  "holders": [
+   {
+    "trader": "paddaa",
+    "outcome": "Yes",
+    "size": 29368.3314,
+    "avgPrice": 0.085,
+    "curPrice": 0.104,
+    "currentValue": 3054.3064,
+    "asset": "91347242536105459969213788769929618447748782724898414007495579710952664644740",
+    "fe": 1768169270
+   },
+   {
+    "trader": "ImJustKen",
+    "outcome": "No",
+    "size": 3176.5159,
+    "avgPrice": 0.7651,
+    "curPrice": 0.896,
+    "currentValue": 2846.1582,
+    "asset": "55782999195478978645683058282751482473275270795090145277907596121415418369349",
+    "fe": 1767577599
+   },
+   {
+    "trader": "aenews2",
+    "outcome": "Yes",
+    "size": 31021.9756,
+    "avgPrice": 0.231,
+    "curPrice": 0.104,
+    "currentValue": 3226.2854,
+    "asset": "91347242536105459969213788769929618447748782724898414007495579710952664644740",
+    "fe": 1779024108
+   },
+   {
+    "trader": "StarMaster",
+    "outcome": "No",
+    "size": 4999.8912,
+    "avgPrice": 0.8957,
+    "curPrice": 0.896,
+    "currentValue": 4479.9025,
+    "asset": "55782999195478978645683058282751482473275270795090145277907596121415418369349",
+    "fe": 1773094193
+   },
+   {
+    "trader": "PaddyAlpha",
+    "outcome": "No",
+    "size": 1812.12,
+    "avgPrice": 0.9034,
+    "curPrice": 0.896,
+    "currentValue": 1623.6595,
+    "asset": "55782999195478978645683058282751482473275270795090145277907596121415418369349",
+    "fe": 1774669413
+   }
+  ],
+  "bid": 0.103,
+  "ask": 0.105
  },
  {
   "conditionId": "0x7b5a17a8d04da63f2c11a09ea3533f91a4262f4d42ebb475c0217bfd30beed3a",
@@ -6959,15 +6959,15 @@
   ],
   "endDate": "2026-12-31",
   "icon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/venezuela-de-facto-leader-end-of-2026-IENcSFP0f-uO.png",
-  "total": 8320.7609,
+  "total": 8316.5733,
   "holders": [
    {
     "trader": "vinii",
     "outcome": "Yes",
     "size": 700.0,
     "avgPrice": 0.86,
-    "curPrice": 0.9935,
-    "currentValue": 695.45,
+    "curPrice": 0.993,
+    "currentValue": 695.1,
     "asset": "20060759254072664832051559322233470251059433667570300487700203195056688923103",
     "fe": 1783275229
    },
@@ -6976,8 +6976,8 @@
     "outcome": "Yes",
     "size": 3510.58,
     "avgPrice": 0.945,
-    "curPrice": 0.9935,
-    "currentValue": 3487.7612,
+    "curPrice": 0.993,
+    "currentValue": 3486.0059,
     "asset": "20060759254072664832051559322233470251059433667570300487700203195056688923103",
     "fe": 1789868755
    },
@@ -6986,14 +6986,14 @@
     "outcome": "Yes",
     "size": 4164.6197,
     "avgPrice": 0.9899,
-    "curPrice": 0.9935,
-    "currentValue": 4137.5497,
+    "curPrice": 0.993,
+    "currentValue": 4135.4674,
     "asset": "20060759254072664832051559322233470251059433667570300487700203195056688923103",
     "fe": 1778983200
    }
   ],
   "bid": 0.992,
-  "ask": 0.995
+  "ask": 0.994
  },
  {
   "conditionId": "0x5d0adcceef0930057e2c661ed75450cb44a2a2e165bb5979472d631ae4c91a30",
@@ -7110,61 +7110,6 @@
   "ask": 0.12
  },
  {
-  "conditionId": "0x9858a10c1e101d12aa68cb2e7952e6151bb4ea7e0652aec5187a723811561bd4",
-  "title": "Will Anthropic's valuation hit (HIGH) $2.25T by December 31?",
-  "slug": "will-anthropics-valuation-hit-high-2pt25t-by-december-31",
-  "eventSlug": "will-anthropics-valuation-hit-by-december-31",
-  "tags": [
-   "Finance",
-   "Privates",
-   "llm",
-   "Anthropic",
-   "Dario Amodei",
-   "Claude",
-   "Big Tech",
-   "AI",
-   "Anthropic IPO",
-   "Recurring"
-  ],
-  "endDate": "2027-01-05",
-  "icon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/anthropic-ipo-closing-market-cap-jdfele1g0krx.png",
-  "total": 7949.4545,
-  "holders": [
-   {
-    "trader": "occasionalAwareness",
-    "outcome": "Yes",
-    "size": 16915.4021,
-    "avgPrice": 0.2128,
-    "curPrice": 0.363,
-    "currentValue": 6140.2909,
-    "asset": "99283068681105012624163998162421672564792534834993749474266818416217941374070",
-    "fe": 1797533296
-   },
-   {
-    "trader": "StarMaster",
-    "outcome": "No",
-    "size": 1000.0,
-    "avgPrice": 0.7948,
-    "curPrice": 0.637,
-    "currentValue": 637.0,
-    "asset": "16693576880267933712050388318561397344007811001763329960902802186048073148639",
-    "fe": 1796578099
-   },
-   {
-    "trader": "Tenebrus7",
-    "outcome": "No",
-    "size": 1840.1312,
-    "avgPrice": 0.8345,
-    "curPrice": 0.637,
-    "currentValue": 1172.1636,
-    "asset": "16693576880267933712050388318561397344007811001763329960902802186048073148639",
-    "fe": 1794926437
-   }
-  ],
-  "bid": 0.35,
-  "ask": 0.376
- },
- {
   "conditionId": "0x51f624dbbf14f9edb575fef1be6f7a303751de70783fa144fce27b957452c803",
   "title": "Zelenskyy out as Ukraine president by end of 2026?",
   "slug": "zelenskyy-out-as-ukraine-president-before-2027",
@@ -7203,6 +7148,61 @@
   ],
   "bid": 0.004,
   "ask": 0.005
+ },
+ {
+  "conditionId": "0x9858a10c1e101d12aa68cb2e7952e6151bb4ea7e0652aec5187a723811561bd4",
+  "title": "Will Anthropic's valuation hit (HIGH) $2.25T by December 31?",
+  "slug": "will-anthropics-valuation-hit-high-2pt25t-by-december-31",
+  "eventSlug": "will-anthropics-valuation-hit-by-december-31",
+  "tags": [
+   "Finance",
+   "Privates",
+   "llm",
+   "Anthropic",
+   "Dario Amodei",
+   "Claude",
+   "Big Tech",
+   "AI",
+   "Anthropic IPO",
+   "Recurring"
+  ],
+  "endDate": "2027-01-05",
+  "icon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/anthropic-ipo-closing-market-cap-jdfele1g0krx.png",
+  "total": 7836.8523000000005,
+  "holders": [
+   {
+    "trader": "occasionalAwareness",
+    "outcome": "Yes",
+    "size": 16915.4021,
+    "avgPrice": 0.2128,
+    "curPrice": 0.355,
+    "currentValue": 6004.9677,
+    "asset": "99283068681105012624163998162421672564792534834993749474266818416217941374070",
+    "fe": 1797533296
+   },
+   {
+    "trader": "StarMaster",
+    "outcome": "No",
+    "size": 1000.0,
+    "avgPrice": 0.7948,
+    "curPrice": 0.645,
+    "currentValue": 645.0,
+    "asset": "16693576880267933712050388318561397344007811001763329960902802186048073148639",
+    "fe": 1796578099
+   },
+   {
+    "trader": "Tenebrus7",
+    "outcome": "No",
+    "size": 1840.1312,
+    "avgPrice": 0.8345,
+    "curPrice": 0.645,
+    "currentValue": 1186.8846,
+    "asset": "16693576880267933712050388318561397344007811001763329960902802186048073148639",
+    "fe": 1794926437
+   }
+  ],
+  "bid": 0.35,
+  "ask": 0.36
  },
  {
   "conditionId": "0x7844ad013088564a11d5d4d3b1766c57ad936a55247f0ae1efe28180d7285af3",
@@ -7390,15 +7390,15 @@
   ],
   "endDate": "2027-01-01",
   "icon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/will-openai-have-the-top-ai-model-on-february-28-3eaAmSON076D.jpg",
-  "total": 7429.8025,
+  "total": 7405.6407,
   "holders": [
    {
     "trader": "paddaa",
     "outcome": "Yes",
     "size": 701.59,
     "avgPrice": 0.5961,
-    "curPrice": 0.9225,
-    "currentValue": 647.2167,
+    "curPrice": 0.9195,
+    "currentValue": 645.112,
     "asset": "11618352164642571612474787703303143172652563366398775298371663379526651448339",
     "fe": 1797880377
    },
@@ -7407,8 +7407,8 @@
     "outcome": "Yes",
     "size": 1147.8274,
     "avgPrice": 0.5717,
-    "curPrice": 0.9225,
-    "currentValue": 1058.8708,
+    "curPrice": 0.9195,
+    "currentValue": 1055.4273,
     "asset": "11618352164642571612474787703303143172652563366398775298371663379526651448339",
     "fe": 1797879926
    },
@@ -7417,8 +7417,8 @@
     "outcome": "Yes",
     "size": 5229.5792,
     "avgPrice": 0.6118,
-    "curPrice": 0.9225,
-    "currentValue": 4824.2868,
+    "curPrice": 0.9195,
+    "currentValue": 4808.5981,
     "asset": "11618352164642571612474787703303143172652563366398775298371663379526651448339",
     "fe": 1797364509
    },
@@ -7427,14 +7427,14 @@
     "outcome": "Yes",
     "size": 974.9899,
     "avgPrice": 0.6699,
-    "curPrice": 0.9225,
-    "currentValue": 899.4282,
+    "curPrice": 0.9195,
+    "currentValue": 896.5033,
     "asset": "11618352164642571612474787703303143172652563366398775298371663379526651448339",
     "fe": 1783283194
    }
   ],
-  "bid": 0.918,
-  "ask": 0.927
+  "bid": 0.919,
+  "ask": 0.92
  },
  {
   "conditionId": "0x1d519b87999e3d4e90e1e8f57b5eee73a0ba488ff3fdb70867f294733aba84a9",
@@ -8727,6 +8727,52 @@
   "ask": 0.86
  },
  {
+  "conditionId": "0xc2f06bac7d0cca90da955eb02c9e726235ab42456e8ce88f1f0a3b50fb5d9e3b",
+  "title": "Will the average Ornn B300 rental price in December 2026 be above $10.50?",
+  "slug": "b300-average-rental-price-in-december-2026-above-10pt50",
+  "eventSlug": "b300-average-rental-price-in-december-2026",
+  "tags": [
+   "AI",
+   "B300",
+   "Ornn",
+   "Tech",
+   "NVIDIA",
+   "Compute",
+   "Finance",
+   "Business",
+   "Recurring",
+   "Earn 3.25%",
+   "GPU Prices"
+  ],
+  "endDate": "2027-01-01",
+  "icon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/b300-499ae9df4e.jpg",
+  "total": 4056.9244,
+  "holders": [
+   {
+    "trader": "occasionalAwareness",
+    "outcome": "Yes",
+    "size": 11618.94,
+    "avgPrice": 0.3274,
+    "curPrice": 0.26,
+    "currentValue": 3020.9244,
+    "asset": "78276763017317731027810511779209033229124265520766650796081245167576370019338",
+    "fe": 1797488840
+   },
+   {
+    "trader": "Tenebrus7",
+    "outcome": "No",
+    "size": 1400.0,
+    "avgPrice": 0.4485,
+    "curPrice": 0.74,
+    "currentValue": 1036.0,
+    "asset": "87879458066325418175530713853952498420191028513554766631446218690134900008508",
+    "fe": 1797976661
+   }
+  ],
+  "bid": 0.25,
+  "ask": 0.27
+ },
+ {
   "conditionId": "0x0158a0b27a621f18269e094bb82b497841000000000000000000000000000000",
   "title": "Israel x Iran ceasefire continues through February 28, 2027?",
   "slug": "israel-x-iran-ceasefire-continues-through-february-28-2027",
@@ -8766,52 +8812,6 @@
   ],
   "bid": 0.74,
   "ask": 0.75
- },
- {
-  "conditionId": "0xc2f06bac7d0cca90da955eb02c9e726235ab42456e8ce88f1f0a3b50fb5d9e3b",
-  "title": "Will the average Ornn B300 rental price in December 2026 be above $10.50?",
-  "slug": "b300-average-rental-price-in-december-2026-above-10pt50",
-  "eventSlug": "b300-average-rental-price-in-december-2026",
-  "tags": [
-   "AI",
-   "B300",
-   "Ornn",
-   "Tech",
-   "NVIDIA",
-   "Compute",
-   "Finance",
-   "Business",
-   "Recurring",
-   "Earn 3.25%",
-   "GPU Prices"
-  ],
-  "endDate": "2027-01-01",
-  "icon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/b300-499ae9df4e.jpg",
-  "total": 4005.8297,
-  "holders": [
-   {
-    "trader": "occasionalAwareness",
-    "outcome": "Yes",
-    "size": 11618.94,
-    "avgPrice": 0.3274,
-    "curPrice": 0.255,
-    "currentValue": 2962.8297,
-    "asset": "78276763017317731027810511779209033229124265520766650796081245167576370019338",
-    "fe": 1797488840
-   },
-   {
-    "trader": "Tenebrus7",
-    "outcome": "No",
-    "size": 1400.0,
-    "avgPrice": 0.4485,
-    "curPrice": 0.745,
-    "currentValue": 1043.0,
-    "asset": "87879458066325418175530713853952498420191028513554766631446218690134900008508",
-    "fe": 1797976661
-   }
-  ],
-  "bid": 0.24,
-  "ask": 0.27
  },
  {
   "conditionId": "0x36db77c539bcc8c7bf0686c1b99f30c5a5eed1f53d3b3a27a071550c81f83701",
@@ -9919,15 +9919,15 @@
   ],
   "endDate": "2027-01-01",
   "icon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/will-anyone-be-charged-over-epstein-disclosures-5teyGJq9yRmw.jpg",
-  "total": 2445.1178,
+  "total": 2441.1178,
   "holders": [
    {
     "trader": "Car",
     "outcome": "No",
     "size": 1000.0,
     "avgPrice": 0.9,
-    "curPrice": 0.97,
-    "currentValue": 970.0,
+    "curPrice": 0.966,
+    "currentValue": 966.0,
     "asset": "16348483977511303883982248731369904623029757846353678607728242143168595819323",
     "fe": 1789065145
    },
@@ -9942,7 +9942,7 @@
     "fe": 1770794567
    }
   ],
-  "bid": 0.019,
+  "bid": 0.022,
   "ask": 0.046
  },
  {
@@ -10151,7 +10151,7 @@
    }
   ],
   "bid": 0.073,
-  "ask": 0.081
+  "ask": 0.08
  },
  {
   "conditionId": "0x59d7a7952ce6ce65d47764fb751734cdc620b0627527896460da6ea17651c8b2",
