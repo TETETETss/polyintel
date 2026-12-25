@@ -3127,15 +3127,15 @@
   ],
   "endDate": "2027-01-01",
   "icon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/us-strike-on-cuba-by-EstR5MqlPUOe.jpg",
-  "total": 42745.0224,
+  "total": 42787.542199999996,
   "holders": [
    {
     "trader": "paddaa",
     "outcome": "No",
     "size": 21403.2057,
     "avgPrice": 0.9409,
-    "curPrice": 0.9735,
-    "currentValue": 20836.0207,
+    "curPrice": 0.9765,
+    "currentValue": 20900.2304,
     "asset": "46036307473347147486878725188057240439237346445231099615680388314304154599904",
     "fe": 1767577925
    },
@@ -3144,8 +3144,8 @@
     "outcome": "No",
     "size": 5393.62,
     "avgPrice": 0.9719,
-    "curPrice": 0.9735,
-    "currentValue": 5250.689,
+    "curPrice": 0.9765,
+    "currentValue": 5266.8699,
     "asset": "46036307473347147486878725188057240439237346445231099615680388314304154599904",
     "fe": 1798192426
    },
@@ -3154,8 +3154,8 @@
     "outcome": "Yes",
     "size": 28947.3914,
     "avgPrice": 0.2368,
-    "curPrice": 0.0265,
-    "currentValue": 767.1058,
+    "curPrice": 0.0235,
+    "currentValue": 680.2636,
     "asset": "1291454874125024564913411658636854434792972068510027777552181749936579562639",
     "fe": 1777681482
    },
@@ -3164,8 +3164,8 @@
     "outcome": "No",
     "size": 9471.3595,
     "avgPrice": 0.9474,
-    "curPrice": 0.9735,
-    "currentValue": 9220.3685,
+    "curPrice": 0.9765,
+    "currentValue": 9248.7826,
     "asset": "46036307473347147486878725188057240439237346445231099615680388314304154599904",
     "fe": 1797382547
    },
@@ -3174,14 +3174,14 @@
     "outcome": "No",
     "size": 6852.4277,
     "avgPrice": 0.9571,
-    "curPrice": 0.9735,
-    "currentValue": 6670.8384,
+    "curPrice": 0.9765,
+    "currentValue": 6691.3957,
     "asset": "46036307473347147486878725188057240439237346445231099615680388314304154599904",
     "fe": 1767560713
    }
   ],
-  "bid": 0.025,
-  "ask": 0.028
+  "bid": 0.023,
+  "ask": 0.024
  },
  {
   "conditionId": "0xe723e5e63c14e387c03cb37b11d79fa88f46a302503175b56cd9f68ecbc00a20",
@@ -3336,6 +3336,61 @@
   "ask": 0.003
  },
  {
+  "conditionId": "0x575d41dd1659790a3d92bcd3c078d5d6a9f0f5d16c9a828e600cc85d1d08ea37",
+  "title": "Russia military action against an EU country by December 31, 2026?",
+  "slug": "russia-military-action-against-eu-country-by-december-31-2026",
+  "eventSlug": "russia-military-action-against-eu-country-byptptpt",
+  "tags": [
+   "NATO",
+   "World",
+   "Europe",
+   "Russia",
+   "Ukraine",
+   "Politics",
+   "Geopolitics",
+   "European Union ",
+   "Military Actions",
+   "Military Strikes"
+  ],
+  "endDate": "2027-01-01",
+  "icon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/will-russia-invade-a-nato-country-in-2025-VY0jfZfvLhyJ.jpg",
+  "total": 40851.2661,
+  "holders": [
+   {
+    "trader": "Car",
+    "outcome": "Yes",
+    "size": 15371.7156,
+    "avgPrice": 0.1203,
+    "curPrice": 0.0365,
+    "currentValue": 561.0676,
+    "asset": "89545122959011212920997741675079804936499221450180070282016623810377956112511",
+    "fe": 1790942688
+   },
+   {
+    "trader": "aenews2",
+    "outcome": "Yes",
+    "size": 128573.16,
+    "avgPrice": 0.2985,
+    "curPrice": 0.0365,
+    "currentValue": 4692.9203,
+    "asset": "89545122959011212920997741675079804936499221450180070282016623810377956112511",
+    "fe": 1796488618
+   },
+   {
+    "trader": "Trump2028",
+    "outcome": "No",
+    "size": 36945.7999,
+    "avgPrice": 0.965,
+    "curPrice": 0.9635,
+    "currentValue": 35597.2782,
+    "asset": "51698214404532449352833914053067171075562539196210705780429668172498799481236",
+    "fe": 1796787765
+   }
+  ],
+  "bid": 0.035,
+  "ask": 0.038
+ },
+ {
   "conditionId": "0xb7e58bb8beb863161f6e85c1ee06f1f912125bbab0f0eddf2c40f6967aecbef6",
   "title": "Will Trump pardon Jensen Huang before 2027?",
   "slug": "will-trump-pardon-jensen-huang-before-2027",
@@ -3373,61 +3428,6 @@
   ],
   "bid": 0.002,
   "ask": 0.003
- },
- {
-  "conditionId": "0x575d41dd1659790a3d92bcd3c078d5d6a9f0f5d16c9a828e600cc85d1d08ea37",
-  "title": "Russia military action against an EU country by December 31, 2026?",
-  "slug": "russia-military-action-against-eu-country-by-december-31-2026",
-  "eventSlug": "russia-military-action-against-eu-country-byptptpt",
-  "tags": [
-   "NATO",
-   "World",
-   "Europe",
-   "Russia",
-   "Ukraine",
-   "Politics",
-   "Geopolitics",
-   "European Union ",
-   "Military Actions",
-   "Military Strikes"
-  ],
-  "endDate": "2027-01-01",
-  "icon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/will-russia-invade-a-nato-country-in-2025-VY0jfZfvLhyJ.jpg",
-  "total": 40637.267900000006,
-  "holders": [
-   {
-    "trader": "Car",
-    "outcome": "Yes",
-    "size": 15371.7156,
-    "avgPrice": 0.1203,
-    "curPrice": 0.0345,
-    "currentValue": 530.3241,
-    "asset": "89545122959011212920997741675079804936499221450180070282016623810377956112511",
-    "fe": 1790942688
-   },
-   {
-    "trader": "aenews2",
-    "outcome": "Yes",
-    "size": 128573.16,
-    "avgPrice": 0.2985,
-    "curPrice": 0.0345,
-    "currentValue": 4435.774,
-    "asset": "89545122959011212920997741675079804936499221450180070282016623810377956112511",
-    "fe": 1796488618
-   },
-   {
-    "trader": "Trump2028",
-    "outcome": "No",
-    "size": 36945.7999,
-    "avgPrice": 0.965,
-    "curPrice": 0.9655,
-    "currentValue": 35671.1698,
-    "asset": "51698214404532449352833914053067171075562539196210705780429668172498799481236",
-    "fe": 1796787765
-   }
-  ],
-  "bid": 0.033,
-  "ask": 0.036
  },
  {
   "conditionId": "0x21bf9a7dae81b6bd51acae73185686ab8997b81b1401e4be10e114d472599c26",
@@ -3653,15 +3653,15 @@
   ],
   "endDate": "2026-12-31",
   "icon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/us-x-iran-meeting-by-9btZGbUg-ikA.jpg",
-  "total": 32833.8286,
+  "total": 32867.2302,
   "holders": [
    {
     "trader": "MEPP",
     "outcome": "No",
     "size": 30569.4171,
     "avgPrice": 0.6284,
-    "curPrice": 0.983,
-    "currentValue": 30049.737,
+    "curPrice": 0.984,
+    "currentValue": 30080.3064,
     "asset": "75551022246763091734855607590270811995304821212808923468996332043383609182029",
     "fe": 1790192042
    },
@@ -3670,8 +3670,8 @@
     "outcome": "No",
     "size": 1673.6172,
     "avgPrice": 0.5663,
-    "curPrice": 0.983,
-    "currentValue": 1645.1657,
+    "curPrice": 0.984,
+    "currentValue": 1646.8393,
     "asset": "75551022246763091734855607590270811995304821212808923468996332043383609182029",
     "fe": 1790720934
    },
@@ -3680,13 +3680,13 @@
     "outcome": "No",
     "size": 1158.6225,
     "avgPrice": 0.788,
-    "curPrice": 0.983,
-    "currentValue": 1138.9259,
+    "curPrice": 0.984,
+    "currentValue": 1140.0845,
     "asset": "75551022246763091734855607590270811995304821212808923468996332043383609182029",
     "fe": 1790628912
    }
   ],
-  "bid": 0.016,
+  "bid": 0.014,
   "ask": 0.018
  },
  {
@@ -4748,15 +4748,15 @@
   ],
   "endDate": "2027-04-01",
   "icon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/us-announces-blockade-on-iran-byptptpt-20260622191049039-hE3ZTZ51JJy3.jpg",
-  "total": 18892.4567,
+  "total": 18542.596400000002,
   "holders": [
    {
     "trader": "Car",
     "outcome": "Yes",
     "size": 15926.063,
     "avgPrice": 0.5563,
-    "curPrice": 0.27,
-    "currentValue": 4300.037,
+    "curPrice": 0.265,
+    "currentValue": 4220.4067,
     "asset": "85254962656314962064648492774584063365849461315753521676016468731069088672",
     "fe": 1792002397
    },
@@ -4765,8 +4765,8 @@
     "outcome": "Yes",
     "size": 29999.9411,
     "avgPrice": 0.47,
-    "curPrice": 0.27,
-    "currentValue": 8099.9841,
+    "curPrice": 0.265,
+    "currentValue": 7949.9844,
     "asset": "85254962656314962064648492774584063365849461315753521676016468731069088672",
     "fe": 1795470014
    },
@@ -4775,8 +4775,8 @@
     "outcome": "Yes",
     "size": 5407.9071,
     "avgPrice": 0.54,
-    "curPrice": 0.27,
-    "currentValue": 1460.1349,
+    "curPrice": 0.265,
+    "currentValue": 1433.0953,
     "asset": "85254962656314962064648492774584063365849461315753521676016468731069088672",
     "fe": 1793388024
    },
@@ -4785,14 +4785,14 @@
     "outcome": "Yes",
     "size": 18638.151,
     "avgPrice": 0.3429,
-    "curPrice": 0.27,
-    "currentValue": 5032.3007,
+    "curPrice": 0.265,
+    "currentValue": 4939.11,
     "asset": "85254962656314962064648492774584063365849461315753521676016468731069088672",
     "fe": 1790369676
    }
   ],
   "bid": 0.26,
-  "ask": 0.28
+  "ask": 0.27
  },
  {
   "conditionId": "0x2552e3d2bf2a98a150f909265bf7bd8365373070c2853fed90545e5204854cc1",
@@ -5050,15 +5050,15 @@
   ],
   "endDate": "2027-01-01",
   "icon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/us-strike-on-cuba-by-december-31-pSKqauf5Hk1c.jpg",
-  "total": 15813.4188,
+  "total": 15835.3996,
   "holders": [
    {
     "trader": "paddaa",
     "outcome": "Yes",
     "size": 25368.3314,
     "avgPrice": 0.085,
-    "curPrice": 0.077,
-    "currentValue": 1953.3615,
+    "curPrice": 0.0775,
+    "currentValue": 1966.0456,
     "asset": "91347242536105459969213788769929618447748782724898414007495579710952664644740",
     "fe": 1768169270
    },
@@ -5067,8 +5067,8 @@
     "outcome": "No",
     "size": 3176.5159,
     "avgPrice": 0.7651,
-    "curPrice": 0.923,
-    "currentValue": 2931.9242,
+    "curPrice": 0.9225,
+    "currentValue": 2930.3359,
     "asset": "55782999195478978645683058282751482473275270795090145277907596121415418369349",
     "fe": 1767577599
    },
@@ -5077,8 +5077,8 @@
     "outcome": "Yes",
     "size": 31021.9756,
     "avgPrice": 0.231,
-    "curPrice": 0.077,
-    "currentValue": 2388.6921,
+    "curPrice": 0.0775,
+    "currentValue": 2404.2031,
     "asset": "91347242536105459969213788769929618447748782724898414007495579710952664644740",
     "fe": 1779024108
    },
@@ -5087,8 +5087,8 @@
     "outcome": "No",
     "size": 2429.8208,
     "avgPrice": 0.89,
-    "curPrice": 0.923,
-    "currentValue": 2242.7246,
+    "curPrice": 0.9225,
+    "currentValue": 2241.5097,
     "asset": "55782999195478978645683058282751482473275270795090145277907596121415418369349",
     "fe": 1779380461
    },
@@ -5097,8 +5097,8 @@
     "outcome": "No",
     "size": 4999.8912,
     "avgPrice": 0.8957,
-    "curPrice": 0.923,
-    "currentValue": 4614.8996,
+    "curPrice": 0.9225,
+    "currentValue": 4612.3996,
     "asset": "55782999195478978645683058282751482473275270795090145277907596121415418369349",
     "fe": 1773094193
    },
@@ -5107,13 +5107,13 @@
     "outcome": "No",
     "size": 1822.12,
     "avgPrice": 0.9049,
-    "curPrice": 0.923,
-    "currentValue": 1681.8168,
+    "curPrice": 0.9225,
+    "currentValue": 1680.9057,
     "asset": "55782999195478978645683058282751482473275270795090145277907596121415418369349",
     "fe": 1774669413
    }
   ],
-  "bid": 0.075,
+  "bid": 0.076,
   "ask": 0.079
  },
  {
@@ -6199,6 +6199,58 @@
   "ask": 0.005
  },
  {
+  "conditionId": "0xf2bf04609e7458df56c9bb4b1e051286dea11da1c944bbc1dafbcc6b76904e52",
+  "title": "NATO x Russia military clash by December 31, 2026?",
+  "slug": "nato-x-russia-military-clash-by-december-31-2026-244-538-582",
+  "eventSlug": "nato-x-russia-military-clash-in-2025",
+  "tags": [
+   "NATO",
+   "Trump Presidency",
+   "Trump",
+   "Russia",
+   "Geopolitics",
+   "World",
+   "Ukraine"
+  ],
+  "endDate": "2027-01-01",
+  "icon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/nato-x-russia-military-clash-in-2025-DteCDkmbVLj_.jpg",
+  "total": 11814.8652,
+  "holders": [
+   {
+    "trader": "aenews2",
+    "outcome": "Yes",
+    "size": 100089.2821,
+    "avgPrice": 0.2053,
+    "curPrice": 0.043,
+    "currentValue": 4303.8391,
+    "asset": "105031123790227090351610621121319179238510007553875150023320472711583933704999",
+    "fe": 1779183937
+   },
+   {
+    "trader": "PaddyAlpha",
+    "outcome": "No",
+    "size": 640.0,
+    "avgPrice": 0.9401,
+    "curPrice": 0.957,
+    "currentValue": 612.48,
+    "asset": "76326875711147697076353707331532227929486722415800396469798548611383212234361",
+    "fe": 1789771102
+   },
+   {
+    "trader": "betwick",
+    "outcome": "Yes",
+    "size": 160431.3063,
+    "avgPrice": 0.201,
+    "curPrice": 0.043,
+    "currentValue": 6898.5461,
+    "asset": "105031123790227090351610621121319179238510007553875150023320472711583933704999",
+    "fe": 1789746760
+   }
+  ],
+  "bid": 0.038,
+  "ask": 0.048
+ },
+ {
   "conditionId": "0x3bef8c378a29985994caf5c2a06a6ef48df4a5100c1265d5734f50b56aaeb6f0",
   "title": "Will the RSA-2048 challenge number be factored by December 31, 2026?",
   "slug": "will-rsa-2048-be-factored-by-december-31-2026",
@@ -6238,58 +6290,6 @@
   ],
   "bid": 0.002,
   "ask": 0.003
- },
- {
-  "conditionId": "0xf2bf04609e7458df56c9bb4b1e051286dea11da1c944bbc1dafbcc6b76904e52",
-  "title": "NATO x Russia military clash by December 31, 2026?",
-  "slug": "nato-x-russia-military-clash-by-december-31-2026-244-538-582",
-  "eventSlug": "nato-x-russia-military-clash-in-2025",
-  "tags": [
-   "NATO",
-   "Trump Presidency",
-   "Trump",
-   "Russia",
-   "Geopolitics",
-   "World",
-   "Ukraine"
-  ],
-  "endDate": "2027-01-01",
-  "icon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/nato-x-russia-military-clash-in-2025-DteCDkmbVLj_.jpg",
-  "total": 11554.9846,
-  "holders": [
-   {
-    "trader": "aenews2",
-    "outcome": "Yes",
-    "size": 100089.2821,
-    "avgPrice": 0.2053,
-    "curPrice": 0.042,
-    "currentValue": 4203.7498,
-    "asset": "105031123790227090351610621121319179238510007553875150023320472711583933704999",
-    "fe": 1779183937
-   },
-   {
-    "trader": "PaddyAlpha",
-    "outcome": "No",
-    "size": 640.0,
-    "avgPrice": 0.9401,
-    "curPrice": 0.958,
-    "currentValue": 613.12,
-    "asset": "76326875711147697076353707331532227929486722415800396469798548611383212234361",
-    "fe": 1789771102
-   },
-   {
-    "trader": "betwick",
-    "outcome": "Yes",
-    "size": 160431.3063,
-    "avgPrice": 0.201,
-    "curPrice": 0.042,
-    "currentValue": 6738.1148,
-    "asset": "105031123790227090351610621121319179238510007553875150023320472711583933704999",
-    "fe": 1789746760
-   }
-  ],
-  "bid": 0.036,
-  "ask": 0.048
  },
  {
   "conditionId": "0xc1c7b5a6803c6df65d9443a780997845be9709bedb35b6ca829a57f9f55d34fc",
@@ -7200,15 +7200,15 @@
   ],
   "endDate": "2027-01-01",
   "icon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/will-openai-have-the-top-ai-model-on-february-28-3eaAmSON076D.jpg",
-  "total": 7590.8822,
+  "total": 7578.8012,
   "holders": [
    {
     "trader": "paddaa",
     "outcome": "Yes",
     "size": 701.59,
     "avgPrice": 0.5961,
-    "curPrice": 0.9425,
-    "currentValue": 661.2485,
+    "curPrice": 0.941,
+    "currentValue": 660.1961,
     "asset": "11618352164642571612474787703303143172652563366398775298371663379526651448339",
     "fe": 1797880377
    },
@@ -7217,8 +7217,8 @@
     "outcome": "Yes",
     "size": 1147.8274,
     "avgPrice": 0.5717,
-    "curPrice": 0.9425,
-    "currentValue": 1081.8273,
+    "curPrice": 0.941,
+    "currentValue": 1080.1056,
     "asset": "11618352164642571612474787703303143172652563366398775298371663379526651448339",
     "fe": 1797879926
    },
@@ -7227,8 +7227,8 @@
     "outcome": "Yes",
     "size": 5229.5792,
     "avgPrice": 0.6118,
-    "curPrice": 0.9425,
-    "currentValue": 4928.8784,
+    "curPrice": 0.941,
+    "currentValue": 4921.034,
     "asset": "11618352164642571612474787703303143172652563366398775298371663379526651448339",
     "fe": 1797364509
    },
@@ -7237,14 +7237,14 @@
     "outcome": "Yes",
     "size": 974.9899,
     "avgPrice": 0.6699,
-    "curPrice": 0.9425,
-    "currentValue": 918.928,
+    "curPrice": 0.941,
+    "currentValue": 917.4655,
     "asset": "11618352164642571612474787703303143172652563366398775298371663379526651448339",
     "fe": 1783283194
    }
   ],
   "bid": 0.937,
-  "ask": 0.948
+  "ask": 0.95
  },
  {
   "conditionId": "0xf2b892a840fafa0cdfca78c44595df5f23e651118f9f0e38d3566349412d16ee",
@@ -8261,6 +8261,48 @@
   ],
   "bid": 0.006,
   "ask": 0.007
+ },
+ {
+  "conditionId": "0x719da011baed5f543e28d07c9ce08dc8d0ea946b64f9a4609176b1c969bd4a45",
+  "title": "Houthis capture Taiz city by December 31?",
+  "slug": "houthis-capture-taiz-city-by-december-31",
+  "eventSlug": "houthis-capture-taiz-byptptpt-castle",
+  "tags": [
+   "Iran",
+   "Yemen",
+   "Houthis",
+   "Politics",
+   "Geopolitics",
+   "Middle East",
+   "Saudi Arabia"
+  ],
+  "endDate": "2027-01-01",
+  "icon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/houthis-capture-taiz-city-by-XdSIuismb5Oq.jpg",
+  "total": 4480.125,
+  "holders": [
+   {
+    "trader": "paddaa",
+    "outcome": "No",
+    "size": 4919.7309,
+    "avgPrice": 0.8559,
+    "curPrice": 0.8085,
+    "currentValue": 3977.6024,
+    "asset": "85494289623077932570542779353538752434810038211698982640294597360130202318185",
+    "fe": 1793293808
+   },
+   {
+    "trader": "whig",
+    "outcome": "Yes",
+    "size": 2716.3385,
+    "avgPrice": 0.2547,
+    "curPrice": 0.185,
+    "currentValue": 502.5226,
+    "asset": "773635540590373677497917761984705759485977007166583220220928175419083744756",
+    "fe": 1793302773
+   }
+  ],
+  "bid": 0.185,
+  "ask": 0.235
  },
  {
   "conditionId": "0xf8446923a5100797caa47c0d0502d2403568d45ccddc995f2aa56a8611dcb024",
@@ -9911,15 +9953,15 @@
   ],
   "endDate": "2027-01-01",
   "icon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/ex-cuba-leader-raul-castro-in-us-custody-by-june-30-xrWSgh7yTG4n.jpg",
-  "total": 2313.3206,
+  "total": 2315.6513,
   "holders": [
    {
     "trader": "Car",
     "outcome": "No",
     "size": 955.2716,
     "avgPrice": 0.9253,
-    "curPrice": 0.9925,
-    "currentValue": 948.1071,
+    "curPrice": 0.9935,
+    "currentValue": 949.0623,
     "asset": "114203032381872724446565929660514318812106346193116864457486120314379341267612",
     "fe": 1784917179
    },
@@ -9928,8 +9970,8 @@
     "outcome": "No",
     "size": 1375.53,
     "avgPrice": 0.9872,
-    "curPrice": 0.9925,
-    "currentValue": 1365.2135,
+    "curPrice": 0.9935,
+    "currentValue": 1366.589,
     "asset": "114203032381872724446565929660514318812106346193116864457486120314379341267612",
     "fe": 1796436418
    }
@@ -10040,15 +10082,15 @@
   ],
   "endDate": "2026-12-31",
   "icon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/us-iran-talks-2026-pete-hegseth-9c2f7c7436.jpg",
-  "total": 2200.4735,
+  "total": 2199.3666000000003,
   "holders": [
    {
     "trader": "Car",
     "outcome": "No",
     "size": 1228.0161,
     "avgPrice": 0.934,
-    "curPrice": 0.994,
-    "currentValue": 1220.648,
+    "curPrice": 0.9935,
+    "currentValue": 1220.034,
     "asset": "113877723220064260365360217704420508360905476280432254697911503458885580624666",
     "fe": 1790934107
    },
@@ -10057,8 +10099,8 @@
     "outcome": "No",
     "size": 985.74,
     "avgPrice": 0.95,
-    "curPrice": 0.994,
-    "currentValue": 979.8255,
+    "curPrice": 0.9935,
+    "currentValue": 979.3326,
     "asset": "113877723220064260365360217704420508360905476280432254697911503458885580624666",
     "fe": 1793300953
    }
@@ -10236,44 +10278,6 @@
   ],
   "bid": 0.18,
   "ask": 0.19
- },
- {
-  "conditionId": "0x2952817b1f49f7658ab3c1730fcc38a8a2fa67ca002651821870a60ee2084c1b",
-  "title": "Miguel D\u00edaz-Canel out as President of Cuba by December 31?",
-  "slug": "miguel-daz-canel-out-as-president-of-cuba-by-december-31",
-  "eventSlug": "miguel-daz-canel-out-as-president-of-cuba-by-june-30",
-  "tags": [
-   "Politics",
-   "Geopolitics",
-   "Cuba"
-  ],
-  "endDate": "2027-01-01",
-  "icon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/miguel-daz-canel-out-as-president-of-cuba-before-2027-viD_DGeGGtIp.jpg",
-  "total": 1875.4537,
-  "holders": [
-   {
-    "trader": "paddaa",
-    "outcome": "Yes",
-    "size": 10203.4631,
-    "avgPrice": 0.0811,
-    "curPrice": 0.051,
-    "currentValue": 520.3766,
-    "asset": "84013251575036609625714153358046472810975905524622446351980249299481842671853",
-    "fe": 1797026220
-   },
-   {
-    "trader": "StarMaster",
-    "outcome": "No",
-    "size": 1427.9,
-    "avgPrice": 0.917,
-    "curPrice": 0.949,
-    "currentValue": 1355.0771,
-    "asset": "2065817718576403925271454638302071141203403073897797562538909635352124388376",
-    "fe": 1797362510
-   }
-  ],
-  "bid": 0.047,
-  "ask": 0.055
  },
  {
   "conditionId": "0x90ba5eeb935da5a2e7d16ee635ae441f95b5b62fd0db9336eb9f8a59645bf714",
