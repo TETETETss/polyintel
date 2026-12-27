@@ -94,6 +94,64 @@ def _traders():
                 pv = 0
             if pv > 0: t['pv'] = round(pv, 2)
     return tr
+def _wallet_picks():
+    """Tracked traders for Wallet Lookup. Name plus address; traders.json has PnL only."""
+    ws=json.load(open('data/wallets.json'))
+    return [{'n':w['name'],'a':str(w['wallet']).lower()} for w in ws if w.get('name') and w.get('wallet')]
+def publish_xindex():
+    """Wallet Lookup "Find by X" reads pub/xindex.json. Keep the committed index, and add a
+    tracked wallet the first time it links an X account. No leaderboard recrawl on the 10-minute build."""
+    path='data/xindex.json'
+    idx={'built':0,'x':{}}
+    if os.path.exists(path):
+        try:
+            loaded=json.load(open(path))
+            if isinstance(loaded, dict) and isinstance(loaded.get('x'), dict): idx=loaded
+        except Exception:
+            pass
+    x=idx.setdefault('x', {})
+    known=set(a.lower() for a in idx.get('seen') or [] if isinstance(a, str))
+    for rows in x.values():
+        if isinstance(rows, list):
+            for r in rows:
+                if isinstance(r, list) and r and isinstance(r[0], str): known.add(r[0].lower())
+    need=[]
+    try:
+        for w in json.load(open('data/wallets.json')):
+            addr=str(w.get('wallet') or '').lower()
+            if addr and addr not in known: need.append(w)
+    except Exception:
+        need=[]
+    if need:
+        import urllib.request, concurrent.futures as cf, time
+        def one(w):
+            addr=str(w.get('wallet') or '').lower()
+            try:
+                u='https://gamma-api.polymarket.com/public-profile?address='+addr
+                d=json.load(urllib.request.urlopen(urllib.request.Request(u, headers={'User-Agent':'Mozilla/5.0'}), timeout=15))
+                return addr, (d.get('xUsername') or '').strip().lstrip('@'), d.get('name') or w.get('name') or '', bool(d.get('verifiedBadge'))
+            except Exception:
+                return addr, None, '', False
+        changed=False
+        seen=set(a.lower() for a in idx.get('seen') or [] if isinstance(a, str))
+        with cf.ThreadPoolExecutor(8) as ex:
+            for addr, handle, name, verified in ex.map(one, need):
+                if handle is None or not (addr.startswith('0x') and len(addr)==42): continue
+                if not handle:
+                    if addr not in seen:
+                        seen.add(addr); changed=True
+                    continue
+                rows=x.setdefault(handle.lower(), [])
+                if any(isinstance(r, list) and r and str(r[0]).lower()==addr for r in rows): continue
+                rows.append([addr, name, verified, handle, int(time.time())//86400]); changed=True
+        if changed:
+            idx['seen']=sorted(seen)
+            idx['built']=int(time.time())
+            json.dump(idx, open(path,'w'), separators=(',',':'))
+    os.makedirs('pub', exist_ok=True)
+    json.dump(idx, open('pub/xindex.json','w'), separators=(',',':'))
+try: publish_xindex()
+except Exception as e: print('xindex', e)
 _av=wallet_avatars()
-html=open('tpl.html').read().replace('__AV__',_js(_av)).replace('__INFLOW__',_js(_in)).replace('__NLIVE__',str(len(_live))).replace('__LIVE__',_js(_live)).replace('__DATA__',_js(out)).replace('__TRADERS__',_js(_traders())).replace('{{BUILT}}',__import__('datetime').datetime.now(__import__('datetime').timezone.utc).strftime('%Y-%m-%dT%H:%M:%SZ')).replace('{{NTRADERS}}',str(len(json.load(open('data/wallets.json')))))
+html=open('tpl.html').read().replace('__AV__',_js(_av)).replace('__INFLOW__',_js(_in)).replace('__NLIVE__',str(len(_live))).replace('__LIVE__',_js(_live)).replace('__DATA__',_js(out)).replace('__TRADERS__',_js(_traders())).replace('__WALLETS__',_js(_wallet_picks())).replace('{{BUILT}}',__import__('datetime').datetime.now(__import__('datetime').timezone.utc).strftime('%Y-%m-%dT%H:%M:%SZ')).replace('{{NTRADERS}}',str(len(json.load(open('data/wallets.json')))))
 open('index.html.new','w').write(html)
