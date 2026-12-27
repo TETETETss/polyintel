@@ -1,5 +1,334 @@
 [
  {
+  "a": "0x60a92c8620846d81f5ea17b0564e0d4b7c545a71",
+  "n": "paddaa",
+  "avatar": "https://polymarket-upload.s3.us-east-2.amazonaws.com/profile-image-3154451-d1120fcc-6e76-4148-b6a3-3622eebeee2e.jpeg",
+  "t": "Will Trump veto the chip export bill?",
+  "url": "https://polymarket.com/event/will-trump-veto-the-chip-export-bill",
+  "img": "https://polymarket-upload.s3.us-east-2.amazonaws.com/will-trump-veto-a-bill-by-february-1-2027-nCvlBkAkUQgJ.jpg",
+  "cid": "0x01774c65bcaf9050e7a6f97bbfa1a4925f000000000000000000000000000000",
+  "slug": "will-trump-veto-the-chip-export-bill",
+  "side": "SELL",
+  "out": "Yes",
+  "price": 0.2226,
+  "usd": 670.74,
+  "shares": 3012.86,
+  "ts": 1798406851,
+  "held": 3012.86,
+  "heldUsd": 1874.0,
+  "peak": 9038.57,
+  "chip": "Against",
+  "split": "3/3",
+  "arrow": "\u2191",
+  "fills": [],
+  "id": 0
+ },
+ {
+  "a": "0x7c3db723f1d4d8cb9c550095203b686cb11e5c6b",
+  "n": "Car",
+  "avatar": "https://polymarket-upload.s3.us-east-2.amazonaws.com/profile-image-501613-aa434e55-7732-41b1-9650-83a9d1d716ef.png",
+  "t": "Will Export-control chip security become law this year?",
+  "url": "https://polymarket.com/event/which-bills-will-become-law-in-2026/will-export-control-chip-security-become-law-this-year",
+  "img": "https://polymarket-upload.s3.us-east-2.amazonaws.com/save-act-signed-into-law-in-2026-2Dt-4auCal-Q.jpg",
+  "cid": "0xbd264d3ca85be3e899ba8cf8f5599369c673378b0574c83fc5dc96cc1c231f40",
+  "slug": "will-export-control-chip-security-become-law-this-year",
+  "side": "BUY",
+  "out": "Yes",
+  "price": 0.0603,
+  "usd": 51.01,
+  "shares": 845.51,
+  "ts": 1798406851,
+  "held": 985.99,
+  "heldUsd": 46.83,
+  "peak": 985.99,
+  "chip": "With",
+  "split": "2/3",
+  "arrow": "\u2193",
+  "fills": [
+   {
+    "ts": 1798406848,
+    "usd": 39.95,
+    "shares": 700.2,
+    "price": 0.0565
+   },
+   {
+    "ts": 1798406851,
+    "usd": 11.06,
+    "shares": 145.31,
+    "price": 0.0754
+   }
+  ],
+  "id": 1
+ },
+ {
+  "a": "0x7c3db723f1d4d8cb9c550095203b686cb11e5c6b",
+  "n": "Car",
+  "avatar": "https://polymarket-upload.s3.us-east-2.amazonaws.com/profile-image-501613-aa434e55-7732-41b1-9650-83a9d1d716ef.png",
+  "t": "Will Trump veto the chip export bill?",
+  "url": "https://polymarket.com/event/will-trump-veto-the-chip-export-bill",
+  "img": "https://polymarket-upload.s3.us-east-2.amazonaws.com/will-trump-veto-a-bill-by-february-1-2027-nCvlBkAkUQgJ.jpg",
+  "cid": "0x01774c65bcaf9050e7a6f97bbfa1a4925f000000000000000000000000000000",
+  "slug": "will-trump-veto-the-chip-export-bill",
+  "side": "SELL",
+  "out": "Yes",
+  "price": 0.6423,
+  "usd": 1008.89,
+  "shares": 1570.85,
+  "ts": 1798406839,
+  "held": 9.55,
+  "heldUsd": 5.94,
+  "peak": 1280.4,
+  "chip": "Against",
+  "split": "3/3",
+  "arrow": "\u2191",
+  "fills": [
+   {
+    "ts": 1798406783,
+    "usd": 132.0,
+    "shares": 300.0,
+    "price": 0.44
+   },
+   {
+    "ts": 1798406839,
+    "usd": 876.89,
+    "shares": 1270.85,
+    "price": 0.69
+   }
+  ],
+  "id": 2
+ },
+ {
+  "a": "0x7c3db723f1d4d8cb9c550095203b686cb11e5c6b",
+  "n": "Car",
+  "avatar": "https://polymarket-upload.s3.us-east-2.amazonaws.com/profile-image-501613-aa434e55-7732-41b1-9650-83a9d1d716ef.png",
+  "t": "Will Trump veto the chip export bill?",
+  "url": "https://polymarket.com/event/will-trump-veto-the-chip-export-bill",
+  "img": "https://polymarket-upload.s3.us-east-2.amazonaws.com/will-trump-veto-a-bill-by-february-1-2027-nCvlBkAkUQgJ.jpg",
+  "cid": "0x01774c65bcaf9050e7a6f97bbfa1a4925f000000000000000000000000000000",
+  "slug": "will-trump-veto-the-chip-export-bill",
+  "side": "BUY",
+  "out": "Yes",
+  "price": 0.5535,
+  "usd": 407.63,
+  "shares": 736.4,
+  "ts": 1798406822,
+  "held": 9.55,
+  "heldUsd": 5.94,
+  "peak": 1280.4,
+  "chip": "With",
+  "split": "3/3",
+  "arrow": "\u2191",
+  "fills": [
+   {
+    "ts": 1798406798,
+    "usd": 329.63,
+    "shares": 606.4,
+    "price": 0.5411
+   },
+   {
+    "ts": 1798406798,
+    "usd": 3.75,
+    "shares": 6.25,
+    "price": 0.6
+   },
+   {
+    "ts": 1798406798,
+    "usd": 24.0,
+    "shares": 40.0,
+    "price": 0.6
+   },
+   {
+    "ts": 1798406798,
+    "usd": 14.67,
+    "shares": 24.45,
+    "price": 0.6
+   },
+   {
+    "ts": 1798406798,
+    "usd": 29.85,
+    "shares": 49.75,
+    "price": 0.6
+   },
+   {
+    "ts": 1798406822,
+    "usd": 5.73,
+    "shares": 9.55,
+    "price": 0.6
+   }
+  ],
+  "id": 3
+ },
+ {
+  "a": "0x43440ab002eaac9fede6f9d21bea96d84228f90d",
+  "n": "M888",
+  "avatar": "",
+  "t": "Will Trump veto the chip export bill?",
+  "url": "https://polymarket.com/event/will-trump-veto-the-chip-export-bill",
+  "img": "https://polymarket-upload.s3.us-east-2.amazonaws.com/will-trump-veto-a-bill-by-february-1-2027-nCvlBkAkUQgJ.jpg",
+  "cid": "0x01774c65bcaf9050e7a6f97bbfa1a4925f000000000000000000000000000000",
+  "slug": "will-trump-veto-the-chip-export-bill",
+  "side": "SELL",
+  "out": "Yes",
+  "price": 0.52,
+  "usd": 178.94,
+  "shares": 344.12,
+  "ts": 1798406798,
+  "held": 0.0,
+  "heldUsd": 0.0,
+  "peak": 344.12,
+  "chip": "Against",
+  "split": "3/3",
+  "arrow": "\u2191",
+  "fills": [],
+  "id": 4
+ },
+ {
+  "a": "0x1ee9a5fc09665909c0cce297c581703bfbb9197f",
+  "n": "vinii",
+  "avatar": "https://polymarket-upload.s3.us-east-2.amazonaws.com/profile-image-3182982-59be8f6e-ef32-4fc6-a6e2-c99d5a7e0aa2.webp",
+  "t": "Will Zcash reach $2000 by December 31, 2026?",
+  "url": "https://polymarket.com/event/what-price-will-zcash-hit-before-2027/will-zcash-reach-2000-by-december-31-2026",
+  "img": "https://polymarket-upload.s3.us-east-2.amazonaws.com/will-zcash-flip-monero-by-december-31-Kgi4nfki8s9A.png",
+  "cid": "0xa83397e8d3220c49e2b3a97b7e7f7078e880f06e796185dd5a3afd1f54495c7c",
+  "slug": "will-zcash-reach-2000-by-december-31-2026",
+  "side": "SELL",
+  "out": "Yes",
+  "price": 0.001,
+  "usd": 8.13,
+  "shares": 8210.52,
+  "ts": 1798406453,
+  "held": 2862.02,
+  "heldUsd": 2.86,
+  "peak": 11072.54,
+  "chip": "Against",
+  "split": "2/3",
+  "arrow": "",
+  "fills": [],
+  "id": 5
+ },
+ {
+  "a": "0x12d6cccfc7470a3f4bafc53599a4779cbf2cf2a8",
+  "n": "classified",
+  "avatar": "https://polymarket-upload.s3.us-east-2.amazonaws.com/profile-image-2637613-f573f7f0-53b7-4a8d-b884-fec7b37d1b7d.png",
+  "t": "Will the U.S. invade Cuba in 2026?",
+  "url": "https://polymarket.com/event/will-the-us-invade-cuba-in-2026",
+  "img": "https://polymarket-upload.s3.us-east-2.amazonaws.com/us-strike-on-cuba-by-EstR5MqlPUOe.jpg",
+  "cid": "0x80ebf0a88a44bf737d4047b3accd7108285c69b84257e5c684bdc4c715c81139",
+  "slug": "will-the-us-invade-cuba-in-2026",
+  "side": "BUY",
+  "out": "No",
+  "price": 0.937,
+  "usd": 2899.33,
+  "shares": 3094.27,
+  "ts": 1798406375,
+  "held": 3372.76,
+  "heldUsd": 3172.08,
+  "peak": 3372.76,
+  "chip": "With",
+  "split": "7/8",
+  "arrow": "\u2191",
+  "fills": [],
+  "id": 6
+ },
+ {
+  "a": "0x1ee9a5fc09665909c0cce297c581703bfbb9197f",
+  "n": "vinii",
+  "avatar": "https://polymarket-upload.s3.us-east-2.amazonaws.com/profile-image-3182982-59be8f6e-ef32-4fc6-a6e2-c99d5a7e0aa2.webp",
+  "t": "Will L\u00e1zaro Alberto \u00c1lvarez Casas visit T\u00fcrkiye by June 30, 2027?",
+  "url": "https://polymarket.com/event/which-cubans-will-visit-turkiye-by-june-30-2027/will-lazaro-alberto-alvarez-casas-visit-turkiye-by-june-30-2027",
+  "img": "https://polymarket-upload.s3.us-east-2.amazonaws.com/cuba-leave-cuba-alvarez-casas-d28dc5a00c.jpg",
+  "cid": "0x012d3c255ad6c960f121c9c4466cc57755000000000000000000000000000000",
+  "slug": "will-lazaro-alberto-alvarez-casas-visit-turkiye-by-june-30-2027",
+  "side": "BUY",
+  "out": "No",
+  "price": 0.58,
+  "usd": 11.6,
+  "shares": 20.0,
+  "ts": 1798406371,
+  "held": 140.0,
+  "heldUsd": 97.3,
+  "peak": 140.0,
+  "chip": "First",
+  "split": "",
+  "arrow": "",
+  "fills": [],
+  "id": 7
+ },
+ {
+  "a": "0x5a218c7ad04135830a45c41aaed7294df7809318",
+  "n": "balthazar",
+  "avatar": "https://polymarket-upload.s3.us-east-2.amazonaws.com/profile-image-1873784-90701920-ed3d-4d2c-bfee-9129b7f735a0.gif",
+  "t": "Haley Stevens joins Trump administration by June 30, 2027?",
+  "url": "https://polymarket.com/event/haley-stevens-joins-trump-administration-by/haley-stevens-joins-trump-administration-by-june-30-2027",
+  "img": "https://polymarket-upload.s3.us-east-2.amazonaws.com/haley-6fd7132a8a.jpg",
+  "cid": "0x015900142a1fd1709e0922b52e36e084cd000000000000000000000000000000",
+  "slug": "haley-stevens-joins-trump-administration-by-june-30-2027",
+  "side": "BUY",
+  "out": "Yes",
+  "price": 0.3379,
+  "usd": 15.54,
+  "shares": 46.0,
+  "ts": 1798406296,
+  "held": 46.0,
+  "heldUsd": 14.95,
+  "peak": 46.0,
+  "chip": "With",
+  "split": "1/2",
+  "arrow": "\u2193",
+  "fills": [
+   {
+    "ts": 1798406234,
+    "usd": 6.64,
+    "shares": 20.0,
+    "price": 0.33
+   },
+   {
+    "ts": 1798406296,
+    "usd": 8.9,
+    "shares": 26.0,
+    "price": 0.34
+   }
+  ],
+  "id": 8
+ },
+ {
+  "a": "0x5a218c7ad04135830a45c41aaed7294df7809318",
+  "n": "balthazar",
+  "avatar": "https://polymarket-upload.s3.us-east-2.amazonaws.com/profile-image-1873784-90701920-ed3d-4d2c-bfee-9129b7f735a0.gif",
+  "t": "Haley Stevens joins Trump administration by March 31, 2027?",
+  "url": "https://polymarket.com/event/haley-stevens-joins-trump-administration-by/haley-stevens-joins-trump-administration-by-march-31-2027",
+  "img": "https://polymarket-upload.s3.us-east-2.amazonaws.com/haley-6fd7132a8a.jpg",
+  "cid": "0x01f6218988343fdb913e119f569ce9dbc0000000000000000000000000000000",
+  "slug": "haley-stevens-joins-trump-administration-by-march-31-2027",
+  "side": "BUY",
+  "out": "No",
+  "price": 0.6543,
+  "usd": 30.1,
+  "shares": 46.0,
+  "ts": 1798406296,
+  "held": 46.0,
+  "heldUsd": 32.66,
+  "peak": 46.0,
+  "chip": "First",
+  "split": "",
+  "arrow": "\u2191",
+  "fills": [
+   {
+    "ts": 1798406234,
+    "usd": 13.2,
+    "shares": 20.0,
+    "price": 0.66
+   },
+   {
+    "ts": 1798406296,
+    "usd": 16.9,
+    "shares": 26.0,
+    "price": 0.65
+   }
+  ],
+  "id": 9
+ },
+ {
   "a": "0x12d6cccfc7470a3f4bafc53599a4779cbf2cf2a8",
   "n": "classified",
   "avatar": "https://polymarket-upload.s3.us-east-2.amazonaws.com/profile-image-2637613-f573f7f0-53b7-4a8d-b884-fec7b37d1b7d.png",
@@ -14,62 +343,14 @@
   "usd": 261.86,
   "shares": 278.48,
   "ts": 1798406236,
-  "held": 278.49,
-  "heldUsd": 261.36,
-  "peak": 1497.97,
+  "held": 3372.76,
+  "heldUsd": 3172.08,
+  "peak": 3372.76,
   "chip": "With",
   "split": "7/8",
   "arrow": "\u2191",
   "fills": [],
-  "id": 0
- },
- {
-  "a": "0x5a218c7ad04135830a45c41aaed7294df7809318",
-  "n": "balthazar",
-  "avatar": "https://polymarket-upload.s3.us-east-2.amazonaws.com/profile-image-1873784-90701920-ed3d-4d2c-bfee-9129b7f735a0.gif",
-  "t": "Haley Stevens joins Trump administration by June 30, 2027?",
-  "url": "https://polymarket.com/event/haley-stevens-joins-trump-administration-by/haley-stevens-joins-trump-administration-by-june-30-2027",
-  "img": "https://polymarket-upload.s3.us-east-2.amazonaws.com/haley-6fd7132a8a.jpg",
-  "cid": "0x015900142a1fd1709e0922b52e36e084cd000000000000000000000000000000",
-  "slug": "haley-stevens-joins-trump-administration-by-june-30-2027",
-  "side": "BUY",
-  "out": "Yes",
-  "price": 0.3322,
-  "usd": 6.64,
-  "shares": 20.0,
-  "ts": 1798406234,
-  "held": 20.0,
-  "heldUsd": 6.5,
-  "peak": 20.0,
-  "chip": "With",
-  "split": "1/2",
-  "arrow": "\u2193",
-  "fills": [],
-  "id": 1
- },
- {
-  "a": "0x5a218c7ad04135830a45c41aaed7294df7809318",
-  "n": "balthazar",
-  "avatar": "https://polymarket-upload.s3.us-east-2.amazonaws.com/profile-image-1873784-90701920-ed3d-4d2c-bfee-9129b7f735a0.gif",
-  "t": "Haley Stevens joins Trump administration by March 31, 2027?",
-  "url": "https://polymarket.com/event/haley-stevens-joins-trump-administration-by/haley-stevens-joins-trump-administration-by-march-31-2027",
-  "img": "https://polymarket-upload.s3.us-east-2.amazonaws.com/haley-6fd7132a8a.jpg",
-  "cid": "0x01f6218988343fdb913e119f569ce9dbc0000000000000000000000000000000",
-  "slug": "haley-stevens-joins-trump-administration-by-march-31-2027",
-  "side": "BUY",
-  "out": "No",
-  "price": 0.66,
-  "usd": 13.2,
-  "shares": 20.0,
-  "ts": 1798406234,
-  "held": 20.0,
-  "heldUsd": 13.5,
-  "peak": 20.0,
-  "chip": "First",
-  "split": "",
-  "arrow": "\u2191",
-  "fills": [],
-  "id": 2
+  "id": 10
  },
  {
   "a": "0xa8c63f775ddbbe66b56614191747def3021444e8",
@@ -93,7 +374,7 @@
   "split": "4/6",
   "arrow": "\u2193",
   "fills": [],
-  "id": 3
+  "id": 11
  },
  {
   "a": "0x1ee9a5fc09665909c0cce297c581703bfbb9197f",
@@ -110,14 +391,14 @@
   "usd": 11.6,
   "shares": 20.0,
   "ts": 1798406072,
-  "held": 120.0,
-  "heldUsd": 74.4,
-  "peak": 120.0,
+  "held": 140.0,
+  "heldUsd": 97.3,
+  "peak": 140.0,
   "chip": "First",
   "split": "",
   "arrow": "",
   "fills": [],
-  "id": 4
+  "id": 12
  },
  {
   "a": "0x6d9fc316c3b8377060a44b852ba664adbfd59790",
@@ -154,7 +435,7 @@
     "price": 0.71
    }
   ],
-  "id": 5
+  "id": 13
  },
  {
   "a": "0x401ee31e9ebf9ab9f6315cd95faca5f950436fc9",
@@ -178,7 +459,7 @@
   "split": "4/5",
   "arrow": "\u2191",
   "fills": [],
-  "id": 6
+  "id": 14
  },
  {
   "a": "0x6d9fc316c3b8377060a44b852ba664adbfd59790",
@@ -202,7 +483,7 @@
   "split": "2/3",
   "arrow": "",
   "fills": [],
-  "id": 7
+  "id": 15
  },
  {
   "a": "0xeca0c0888e34df59589c67fbe53dc7f298b5e8f8",
@@ -220,7 +501,7 @@
   "shares": 83.8,
   "ts": 1798405777,
   "held": 996.06,
-  "heldUsd": 557.79,
+  "heldUsd": 552.81,
   "peak": 1249.99,
   "chip": "With",
   "split": "2/2",
@@ -245,7 +526,7 @@
     "price": 0.54
    }
   ],
-  "id": 8
+  "id": 16
  },
  {
   "a": "0x401ee31e9ebf9ab9f6315cd95faca5f950436fc9",
@@ -263,13 +544,13 @@
   "shares": 1154.12,
   "ts": 1798405775,
   "held": 1154.12,
-  "heldUsd": 1021.4,
+  "heldUsd": 1027.17,
   "peak": 5865.91,
   "chip": "With",
   "split": "5/6",
   "arrow": "",
   "fills": [],
-  "id": 9
+  "id": 17
  },
  {
   "a": "0xeca0c0888e34df59589c67fbe53dc7f298b5e8f8",
@@ -293,7 +574,7 @@
   "split": "",
   "arrow": "",
   "fills": [],
-  "id": 10
+  "id": 18
  },
  {
   "a": "0xeca0c0888e34df59589c67fbe53dc7f298b5e8f8",
@@ -317,7 +598,7 @@
   "split": "",
   "arrow": "",
   "fills": [],
-  "id": 11
+  "id": 19
  },
  {
   "a": "0x8a4c788f043023b8b28a762216d037e9f148532b",
@@ -341,7 +622,7 @@
   "split": "",
   "arrow": "\u2191",
   "fills": [],
-  "id": 12
+  "id": 20
  },
  {
   "a": "0xeca0c0888e34df59589c67fbe53dc7f298b5e8f8",
@@ -365,7 +646,7 @@
   "split": "3/4",
   "arrow": "\u2191",
   "fills": [],
-  "id": 13
+  "id": 21
  },
  {
   "a": "0xeca0c0888e34df59589c67fbe53dc7f298b5e8f8",
@@ -389,7 +670,7 @@
   "split": "3/4",
   "arrow": "\u2191",
   "fills": [],
-  "id": 14
+  "id": 22
  },
  {
   "a": "0x8a4c788f043023b8b28a762216d037e9f148532b",
@@ -426,7 +707,7 @@
     "price": 0.39
    }
   ],
-  "id": 15
+  "id": 23
  },
  {
   "a": "0xeca0c0888e34df59589c67fbe53dc7f298b5e8f8",
@@ -450,7 +731,7 @@
   "split": "3/4",
   "arrow": "\u2191",
   "fills": [],
-  "id": 16
+  "id": 24
  },
  {
   "a": "0xeca0c0888e34df59589c67fbe53dc7f298b5e8f8",
@@ -474,7 +755,7 @@
   "split": "1/1",
   "arrow": "",
   "fills": [],
-  "id": 17
+  "id": 25
  },
  {
   "a": "0x60a92c8620846d81f5ea17b0564e0d4b7c545a71",
@@ -492,13 +773,13 @@
   "shares": 2031.64,
   "ts": 1798405282,
   "held": 36155.11,
-  "heldUsd": 33967.72,
+  "heldUsd": 34003.88,
   "peak": 36155.11,
   "chip": "With",
   "split": "7/8",
   "arrow": "\u2191",
   "fills": [],
-  "id": 18
+  "id": 26
  },
  {
   "a": "0xeca0c0888e34df59589c67fbe53dc7f298b5e8f8",
@@ -522,7 +803,7 @@
   "split": "1/2",
   "arrow": "\u2193",
   "fills": [],
-  "id": 19
+  "id": 27
  },
  {
   "a": "0xeca0c0888e34df59589c67fbe53dc7f298b5e8f8",
@@ -559,7 +840,7 @@
     "price": 0.957
    }
   ],
-  "id": 20
+  "id": 28
  },
  {
   "a": "0xeca0c0888e34df59589c67fbe53dc7f298b5e8f8",
@@ -577,13 +858,13 @@
   "shares": 19.87,
   "ts": 1798404967,
   "held": 996.06,
-  "heldUsd": 557.79,
+  "heldUsd": 552.81,
   "peak": 1249.99,
   "chip": "With",
   "split": "2/2",
   "arrow": "",
   "fills": [],
-  "id": 21
+  "id": 29
  },
  {
   "a": "0x9ad091ca2e8f1bd69f27662edcb49dceeaa5bf3d",
@@ -607,7 +888,7 @@
   "split": "",
   "arrow": "",
   "fills": [],
-  "id": 22
+  "id": 30
  },
  {
   "a": "0x401ee31e9ebf9ab9f6315cd95faca5f950436fc9",
@@ -625,7 +906,7 @@
   "shares": 1442.91,
   "ts": 1798404941,
   "held": 1057.1,
-  "heldUsd": 938.18,
+  "heldUsd": 937.65,
   "peak": 2500.01,
   "chip": "Against",
   "split": "9/10",
@@ -650,7 +931,7 @@
     "price": 0.894
    }
   ],
-  "id": 23
+  "id": 31
  },
  {
   "a": "0x401ee31e9ebf9ab9f6315cd95faca5f950436fc9",
@@ -668,13 +949,13 @@
   "shares": 2500.0,
   "ts": 1798404914,
   "held": 1057.1,
-  "heldUsd": 938.18,
+  "heldUsd": 937.65,
   "peak": 2500.01,
   "chip": "With",
   "split": "9/10",
   "arrow": "\u2191",
   "fills": [],
-  "id": 24
+  "id": 32
  },
  {
   "a": "0x7c3db723f1d4d8cb9c550095203b686cb11e5c6b",
@@ -692,13 +973,13 @@
   "shares": 400.0,
   "ts": 1798404914,
   "held": 3289.47,
-  "heldUsd": 2919.4,
+  "heldUsd": 2917.76,
   "peak": 4327.96,
   "chip": "With",
   "split": "9/10",
   "arrow": "\u2191",
   "fills": [],
-  "id": 25
+  "id": 33
  },
  {
   "a": "0xed107a85a4585a381e48c7f7ca4144909e7dd2e5",
@@ -722,7 +1003,7 @@
   "split": "3/4",
   "arrow": "",
   "fills": [],
-  "id": 26
+  "id": 34
  },
  {
   "a": "0x401ee31e9ebf9ab9f6315cd95faca5f950436fc9",
@@ -746,7 +1027,7 @@
   "split": "4/5",
   "arrow": "\u2191",
   "fills": [],
-  "id": 27
+  "id": 35
  },
  {
   "a": "0x6d9fc316c3b8377060a44b852ba664adbfd59790",
@@ -770,7 +1051,7 @@
   "split": "4/5",
   "arrow": "\u2191",
   "fills": [],
-  "id": 28
+  "id": 36
  },
  {
   "a": "0xed107a85a4585a381e48c7f7ca4144909e7dd2e5",
@@ -807,7 +1088,7 @@
     "price": 0.996
    }
   ],
-  "id": 29
+  "id": 37
  },
  {
   "a": "0xeca0c0888e34df59589c67fbe53dc7f298b5e8f8",
@@ -825,13 +1106,13 @@
   "shares": 34.0,
   "ts": 1798404428,
   "held": 996.06,
-  "heldUsd": 557.79,
+  "heldUsd": 552.81,
   "peak": 1249.99,
   "chip": "With",
   "split": "2/2",
   "arrow": "",
   "fills": [],
-  "id": 30
+  "id": 38
  },
  {
   "a": "0xed107a85a4585a381e48c7f7ca4144909e7dd2e5",
@@ -855,7 +1136,7 @@
   "split": "1/2",
   "arrow": "",
   "fills": [],
-  "id": 31
+  "id": 39
  },
  {
   "a": "0xed107a85a4585a381e48c7f7ca4144909e7dd2e5",
@@ -879,7 +1160,7 @@
   "split": "6/6",
   "arrow": "",
   "fills": [],
-  "id": 32
+  "id": 40
  },
  {
   "a": "0x1ee9a5fc09665909c0cce297c581703bfbb9197f",
@@ -903,7 +1184,7 @@
   "split": "3/3",
   "arrow": "\u2191",
   "fills": [],
-  "id": 33
+  "id": 41
  },
  {
   "a": "0x7c3db723f1d4d8cb9c550095203b686cb11e5c6b",
@@ -927,7 +1208,7 @@
   "split": "7/12",
   "arrow": "",
   "fills": [],
-  "id": 34
+  "id": 42
  },
  {
   "a": "0x60a92c8620846d81f5ea17b0564e0d4b7c545a71",
@@ -945,13 +1226,13 @@
   "shares": 368.36,
   "ts": 1798403518,
   "held": 36155.11,
-  "heldUsd": 33967.72,
+  "heldUsd": 34003.88,
   "peak": 36155.11,
   "chip": "With",
   "split": "7/8",
   "arrow": "\u2191",
   "fills": [],
-  "id": 35
+  "id": 43
  },
  {
   "a": "0xeca0c0888e34df59589c67fbe53dc7f298b5e8f8",
@@ -969,13 +1250,13 @@
   "shares": 7.21,
   "ts": 1798403513,
   "held": 996.06,
-  "heldUsd": 557.79,
+  "heldUsd": 552.81,
   "peak": 1249.99,
   "chip": "With",
   "split": "2/2",
   "arrow": "",
   "fills": [],
-  "id": 36
+  "id": 44
  },
  {
   "a": "0x401ee31e9ebf9ab9f6315cd95faca5f950436fc9",
@@ -999,7 +1280,7 @@
   "split": "4/6",
   "arrow": "\u2193",
   "fills": [],
-  "id": 37
+  "id": 45
  },
  {
   "a": "0x1ee9a5fc09665909c0cce297c581703bfbb9197f",
@@ -1023,7 +1304,7 @@
   "split": "5/5",
   "arrow": "\u2191",
   "fills": [],
-  "id": 38
+  "id": 46
  },
  {
   "a": "0xed107a85a4585a381e48c7f7ca4144909e7dd2e5",
@@ -1047,7 +1328,7 @@
   "split": "3/4",
   "arrow": "",
   "fills": [],
-  "id": 39
+  "id": 47
  },
  {
   "a": "0x1ee9a5fc09665909c0cce297c581703bfbb9197f",
@@ -1071,7 +1352,7 @@
   "split": "3/4",
   "arrow": "\u2191",
   "fills": [],
-  "id": 40
+  "id": 48
  },
  {
   "a": "0x60a92c8620846d81f5ea17b0564e0d4b7c545a71",
@@ -1089,13 +1370,13 @@
   "shares": 3821.73,
   "ts": 1798402648,
   "held": 36155.11,
-  "heldUsd": 33967.72,
+  "heldUsd": 34003.88,
   "peak": 36155.11,
   "chip": "With",
   "split": "7/8",
   "arrow": "\u2191",
   "fills": [],
-  "id": 41
+  "id": 49
  },
  {
   "a": "0x1ee9a5fc09665909c0cce297c581703bfbb9197f",
@@ -1119,7 +1400,7 @@
   "split": "3/4",
   "arrow": "\u2191",
   "fills": [],
-  "id": 42
+  "id": 50
  },
  {
   "a": "0x60a92c8620846d81f5ea17b0564e0d4b7c545a71",
@@ -1143,7 +1424,7 @@
   "split": "4/4",
   "arrow": "",
   "fills": [],
-  "id": 43
+  "id": 51
  },
  {
   "a": "0xeca0c0888e34df59589c67fbe53dc7f298b5e8f8",
@@ -1161,13 +1442,13 @@
   "shares": 5.0,
   "ts": 1798402576,
   "held": 572.5,
-  "heldUsd": 393.59,
+  "heldUsd": 394.45,
   "peak": 572.5,
   "chip": "With",
   "split": "3/4",
   "arrow": "",
   "fills": [],
-  "id": 44
+  "id": 52
  },
  {
   "a": "0x1ee9a5fc09665909c0cce297c581703bfbb9197f",
@@ -1191,7 +1472,7 @@
   "split": "3/4",
   "arrow": "\u2191",
   "fills": [],
-  "id": 45
+  "id": 53
  },
  {
   "a": "0x9ad091ca2e8f1bd69f27662edcb49dceeaa5bf3d",
@@ -1215,7 +1496,7 @@
   "split": "2/2",
   "arrow": "",
   "fills": [],
-  "id": 46
+  "id": 54
  },
  {
   "a": "0x1ee9a5fc09665909c0cce297c581703bfbb9197f",
@@ -1239,7 +1520,7 @@
   "split": "3/4",
   "arrow": "\u2191",
   "fills": [],
-  "id": 47
+  "id": 55
  },
  {
   "a": "0x1ee9a5fc09665909c0cce297c581703bfbb9197f",
@@ -1263,7 +1544,7 @@
   "split": "",
   "arrow": "\u2191",
   "fills": [],
-  "id": 48
+  "id": 56
  },
  {
   "a": "0x12d6cccfc7470a3f4bafc53599a4779cbf2cf2a8",
@@ -1330,7 +1611,7 @@
     "price": 0.2
    }
   ],
-  "id": 49
+  "id": 57
  },
  {
   "a": "0x60a92c8620846d81f5ea17b0564e0d4b7c545a71",
@@ -1367,7 +1648,7 @@
     "price": 0.1905
    }
   ],
-  "id": 50
+  "id": 58
  },
  {
   "a": "0xed107a85a4585a381e48c7f7ca4144909e7dd2e5",
@@ -1391,7 +1672,7 @@
   "split": "2/3",
   "arrow": "",
   "fills": [],
-  "id": 51
+  "id": 59
  },
  {
   "a": "0x1ee9a5fc09665909c0cce297c581703bfbb9197f",
@@ -1409,13 +1690,13 @@
   "shares": 203.87,
   "ts": 1798402093,
   "held": 203.87,
-  "heldUsd": 5.81,
+  "heldUsd": 6.12,
   "peak": 203.87,
   "chip": "First",
   "split": "",
   "arrow": "\u2191",
   "fills": [],
-  "id": 52
+  "id": 60
  },
  {
   "a": "0x60a92c8620846d81f5ea17b0564e0d4b7c545a71",
@@ -1439,7 +1720,7 @@
   "split": "",
   "arrow": "",
   "fills": [],
-  "id": 53
+  "id": 61
  },
  {
   "a": "0x60a92c8620846d81f5ea17b0564e0d4b7c545a71",
@@ -1457,13 +1738,13 @@
   "shares": 1679.19,
   "ts": 1798402078,
   "held": 1679.19,
-  "heldUsd": 1150.25,
+  "heldUsd": 1158.64,
   "peak": 3358.38,
   "chip": "With",
   "split": "1/2",
   "arrow": "\u2193",
   "fills": [],
-  "id": 54
+  "id": 62
  },
  {
   "a": "0x9ad091ca2e8f1bd69f27662edcb49dceeaa5bf3d",
@@ -1487,7 +1768,7 @@
   "split": "3/5",
   "arrow": "\u2193",
   "fills": [],
-  "id": 55
+  "id": 63
  },
  {
   "a": "0x5a218c7ad04135830a45c41aaed7294df7809318",
@@ -1505,7 +1786,7 @@
   "shares": 476.97,
   "ts": 1798401967,
   "held": 355.0,
-  "heldUsd": 248.5,
+  "heldUsd": 244.95,
   "peak": 831.97,
   "chip": "Exited",
   "split": "",
@@ -1566,7 +1847,7 @@
     "price": 0.78
    }
   ],
-  "id": 56
+  "id": 64
  },
  {
   "a": "0x5a218c7ad04135830a45c41aaed7294df7809318",
@@ -1651,7 +1932,7 @@
     "price": 0.75
    }
   ],
-  "id": 57
+  "id": 65
  },
  {
   "a": "0xa8c63f775ddbbe66b56614191747def3021444e8",
@@ -1669,13 +1950,13 @@
   "shares": 30.28,
   "ts": 1798401925,
   "held": 539.19,
-  "heldUsd": 530.83,
+  "heldUsd": 531.1,
   "peak": 539.19,
   "chip": "Against",
   "split": "3/5",
   "arrow": "",
   "fills": [],
-  "id": 58
+  "id": 66
  },
  {
   "a": "0x6d9fc316c3b8377060a44b852ba664adbfd59790",
@@ -1699,7 +1980,7 @@
   "split": "9/14",
   "arrow": "\u2193",
   "fills": [],
-  "id": 59
+  "id": 67
  },
  {
   "a": "0xed107a85a4585a381e48c7f7ca4144909e7dd2e5",
@@ -1723,7 +2004,7 @@
   "split": "",
   "arrow": "",
   "fills": [],
-  "id": 60
+  "id": 68
  },
  {
   "a": "0x9ad091ca2e8f1bd69f27662edcb49dceeaa5bf3d",
@@ -1747,7 +2028,7 @@
   "split": "2/2",
   "arrow": "",
   "fills": [],
-  "id": 61
+  "id": 69
  },
  {
   "a": "0x60a92c8620846d81f5ea17b0564e0d4b7c545a71",
@@ -1765,13 +2046,13 @@
   "shares": 3012.85,
   "ts": 1798401575,
   "held": 3012.86,
-  "heldUsd": 1155.43,
-  "peak": 6025.71,
+  "heldUsd": 1874.0,
+  "peak": 9038.57,
   "chip": "Against",
-  "split": "4/4",
+  "split": "3/3",
   "arrow": "\u2191",
   "fills": [],
-  "id": 62
+  "id": 70
  },
  {
   "a": "0x12d6cccfc7470a3f4bafc53599a4779cbf2cf2a8",
@@ -1814,7 +2095,7 @@
     "price": 0.95
    }
   ],
-  "id": 63
+  "id": 71
  },
  {
   "a": "0x7c3db723f1d4d8cb9c550095203b686cb11e5c6b",
@@ -1831,14 +2112,14 @@
   "usd": 112.5,
   "shares": 300.0,
   "ts": 1798401464,
-  "held": 844.0,
-  "heldUsd": 323.67,
-  "peak": 1144.0,
+  "held": 9.55,
+  "heldUsd": 5.94,
+  "peak": 1280.4,
   "chip": "Against",
-  "split": "4/4",
+  "split": "3/3",
   "arrow": "\u2191",
   "fills": [],
-  "id": 64
+  "id": 72
  },
  {
   "a": "0x12d6cccfc7470a3f4bafc53599a4779cbf2cf2a8",
@@ -1875,7 +2156,7 @@
     "price": 0.98
    }
   ],
-  "id": 65
+  "id": 73
  },
  {
   "a": "0x60a92c8620846d81f5ea17b0564e0d4b7c545a71",
@@ -1899,7 +2180,7 @@
   "split": "6/7",
   "arrow": "\u2193",
   "fills": [],
-  "id": 66
+  "id": 74
  },
  {
   "a": "0xeca0c0888e34df59589c67fbe53dc7f298b5e8f8",
@@ -1923,7 +2204,7 @@
   "split": "3/4",
   "arrow": "\u2191",
   "fills": [],
-  "id": 67
+  "id": 75
  },
  {
   "a": "0x9ad091ca2e8f1bd69f27662edcb49dceeaa5bf3d",
@@ -1947,7 +2228,7 @@
   "split": "2/3",
   "arrow": "",
   "fills": [],
-  "id": 68
+  "id": 76
  },
  {
   "a": "0x401ee31e9ebf9ab9f6315cd95faca5f950436fc9",
@@ -1984,7 +2265,7 @@
     "price": 0.3
    }
   ],
-  "id": 69
+  "id": 77
  },
  {
   "a": "0x60a92c8620846d81f5ea17b0564e0d4b7c545a71",
@@ -2008,7 +2289,7 @@
   "split": "4/6",
   "arrow": "\u2193",
   "fills": [],
-  "id": 70
+  "id": 78
  },
  {
   "a": "0x12d6cccfc7470a3f4bafc53599a4779cbf2cf2a8",
@@ -2032,7 +2313,7 @@
   "split": "9/14",
   "arrow": "\u2193",
   "fills": [],
-  "id": 71
+  "id": 79
  },
  {
   "a": "0xed107a85a4585a381e48c7f7ca4144909e7dd2e5",
@@ -2069,7 +2350,7 @@
     "price": 0.996
    }
   ],
-  "id": 72
+  "id": 80
  },
  {
   "a": "0x60a92c8620846d81f5ea17b0564e0d4b7c545a71",
@@ -2093,7 +2374,7 @@
   "split": "4/6",
   "arrow": "\u2193",
   "fills": [],
-  "id": 73
+  "id": 81
  },
  {
   "a": "0xeca0c0888e34df59589c67fbe53dc7f298b5e8f8",
@@ -2111,13 +2392,13 @@
   "shares": 99.91,
   "ts": 1798400165,
   "held": 319.72,
-  "heldUsd": 257.37,
+  "heldUsd": 255.78,
   "peak": 319.72,
   "chip": "Against",
   "split": "1/2",
   "arrow": "",
   "fills": [],
-  "id": 74
+  "id": 82
  },
  {
   "a": "0x5a218c7ad04135830a45c41aaed7294df7809318",
@@ -2141,7 +2422,7 @@
   "split": "1/2",
   "arrow": "\u2191",
   "fills": [],
-  "id": 75
+  "id": 83
  },
  {
   "a": "0x12d6cccfc7470a3f4bafc53599a4779cbf2cf2a8",
@@ -2165,7 +2446,7 @@
   "split": "4/6",
   "arrow": "\u2191",
   "fills": [],
-  "id": 76
+  "id": 84
  },
  {
   "a": "0x2e0b70d482e6b389e81dea528be57d825dd48070",
@@ -2189,7 +2470,7 @@
   "split": "",
   "arrow": "\u2193",
   "fills": [],
-  "id": 77
+  "id": 85
  },
  {
   "a": "0xeca0c0888e34df59589c67fbe53dc7f298b5e8f8",
@@ -2207,7 +2488,7 @@
   "shares": 20.0,
   "ts": 1798399819,
   "held": 319.72,
-  "heldUsd": 257.37,
+  "heldUsd": 255.78,
   "peak": 319.72,
   "chip": "Against",
   "split": "1/2",
@@ -2232,7 +2513,7 @@
     "price": 0.78
    }
   ],
-  "id": 78
+  "id": 86
  },
  {
   "a": "0xeca0c0888e34df59589c67fbe53dc7f298b5e8f8",
@@ -2256,7 +2537,7 @@
   "split": "1/2",
   "arrow": "",
   "fills": [],
-  "id": 79
+  "id": 87
  },
  {
   "a": "0x401ee31e9ebf9ab9f6315cd95faca5f950436fc9",
@@ -2274,13 +2555,13 @@
   "shares": 11.11,
   "ts": 1798399577,
   "held": 1154.12,
-  "heldUsd": 1021.4,
+  "heldUsd": 1027.17,
   "peak": 5865.91,
   "chip": "With",
   "split": "5/6",
   "arrow": "",
   "fills": [],
-  "id": 80
+  "id": 88
  },
  {
   "a": "0x60a92c8620846d81f5ea17b0564e0d4b7c545a71",
@@ -2304,7 +2585,7 @@
   "split": "4/6",
   "arrow": "\u2193",
   "fills": [],
-  "id": 81
+  "id": 89
  },
  {
   "a": "0x12d6cccfc7470a3f4bafc53599a4779cbf2cf2a8",
@@ -2341,7 +2622,7 @@
     "price": 0.89
    }
   ],
-  "id": 82
+  "id": 90
  },
  {
   "a": "0x401ee31e9ebf9ab9f6315cd95faca5f950436fc9",
@@ -2365,7 +2646,7 @@
   "split": "4/6",
   "arrow": "\u2193",
   "fills": [],
-  "id": 83
+  "id": 91
  },
  {
   "a": "0x60a92c8620846d81f5ea17b0564e0d4b7c545a71",
@@ -2402,7 +2683,7 @@
     "price": 0.7
    }
   ],
-  "id": 84
+  "id": 92
  },
  {
   "a": "0x9ad091ca2e8f1bd69f27662edcb49dceeaa5bf3d",
@@ -2426,7 +2707,7 @@
   "split": "4/5",
   "arrow": "\u2193",
   "fills": [],
-  "id": 85
+  "id": 93
  },
  {
   "a": "0x1c144e30f405a25f991cbd8baa15d40599090869",
@@ -2450,7 +2731,7 @@
   "split": "1/2",
   "arrow": "",
   "fills": [],
-  "id": 86
+  "id": 94
  },
  {
   "a": "0x401ee31e9ebf9ab9f6315cd95faca5f950436fc9",
@@ -2468,13 +2749,13 @@
   "shares": 31.0,
   "ts": 1798399084,
   "held": 1154.12,
-  "heldUsd": 1021.4,
+  "heldUsd": 1027.17,
   "peak": 5865.91,
   "chip": "With",
   "split": "5/6",
   "arrow": "",
   "fills": [],
-  "id": 87
+  "id": 95
  },
  {
   "a": "0xeca0c0888e34df59589c67fbe53dc7f298b5e8f8",
@@ -2492,7 +2773,7 @@
   "shares": 148.81,
   "ts": 1798399069,
   "held": 996.06,
-  "heldUsd": 557.79,
+  "heldUsd": 552.81,
   "peak": 1249.99,
   "chip": "Against",
   "split": "2/2",
@@ -2511,7 +2792,7 @@
     "price": 0.58
    }
   ],
-  "id": 88
+  "id": 96
  },
  {
   "a": "0x9ad091ca2e8f1bd69f27662edcb49dceeaa5bf3d",
@@ -2535,7 +2816,7 @@
   "split": "",
   "arrow": "",
   "fills": [],
-  "id": 89
+  "id": 97
  },
  {
   "a": "0xeca0c0888e34df59589c67fbe53dc7f298b5e8f8",
@@ -2559,7 +2840,7 @@
   "split": "3/3",
   "arrow": "",
   "fills": [],
-  "id": 90
+  "id": 98
  },
  {
   "a": "0x12d6cccfc7470a3f4bafc53599a4779cbf2cf2a8",
@@ -2614,7 +2895,7 @@
     "price": 0.18
    }
   ],
-  "id": 91
+  "id": 99
  },
  {
   "a": "0x12d6cccfc7470a3f4bafc53599a4779cbf2cf2a8",
@@ -2638,7 +2919,7 @@
   "split": "3/5",
   "arrow": "\u2193",
   "fills": [],
-  "id": 92
+  "id": 100
  },
  {
   "a": "0x12d6cccfc7470a3f4bafc53599a4779cbf2cf2a8",
@@ -2662,7 +2943,7 @@
   "split": "4/5",
   "arrow": "\u2193",
   "fills": [],
-  "id": 93
+  "id": 101
  },
  {
   "a": "0x9ad091ca2e8f1bd69f27662edcb49dceeaa5bf3d",
@@ -2699,7 +2980,7 @@
     "price": 0.1
    }
   ],
-  "id": 94
+  "id": 102
  },
  {
   "a": "0x9ad091ca2e8f1bd69f27662edcb49dceeaa5bf3d",
@@ -2723,7 +3004,7 @@
   "split": "4/5",
   "arrow": "\u2193",
   "fills": [],
-  "id": 95
+  "id": 103
  },
  {
   "a": "0x60a92c8620846d81f5ea17b0564e0d4b7c545a71",
@@ -2747,7 +3028,7 @@
   "split": "",
   "arrow": "\u2193",
   "fills": [],
-  "id": 96
+  "id": 104
  },
  {
   "a": "0x8a4c788f043023b8b28a762216d037e9f148532b",
@@ -2771,7 +3052,7 @@
   "split": "1/1",
   "arrow": "",
   "fills": [],
-  "id": 97
+  "id": 105
  },
  {
   "a": "0x8a4c788f043023b8b28a762216d037e9f148532b",
@@ -2795,7 +3076,7 @@
   "split": "1/1",
   "arrow": "",
   "fills": [],
-  "id": 98
+  "id": 106
  },
  {
   "a": "0x8a4c788f043023b8b28a762216d037e9f148532b",
@@ -2819,7 +3100,7 @@
   "split": "2/2",
   "arrow": "",
   "fills": [],
-  "id": 99
+  "id": 107
  },
  {
   "a": "0x9ad091ca2e8f1bd69f27662edcb49dceeaa5bf3d",
@@ -2837,7 +3118,7 @@
   "shares": 632.56,
   "ts": 1798398217,
   "held": 2659.37,
-  "heldUsd": 2360.19,
+  "heldUsd": 2358.86,
   "peak": 3292.95,
   "chip": "With",
   "split": "9/10",
@@ -2856,7 +3137,7 @@
     "price": 0.9
    }
   ],
-  "id": 100
+  "id": 108
  },
  {
   "a": "0x154794795d978c5890b3f69264311f0bd966d066",
@@ -2880,7 +3161,7 @@
   "split": "2/3",
   "arrow": "\u2191",
   "fills": [],
-  "id": 101
+  "id": 109
  },
  {
   "a": "0x401ee31e9ebf9ab9f6315cd95faca5f950436fc9",
@@ -2898,13 +3179,13 @@
   "shares": 11.11,
   "ts": 1798397684,
   "held": 1154.12,
-  "heldUsd": 1021.4,
+  "heldUsd": 1027.17,
   "peak": 5865.91,
   "chip": "With",
   "split": "5/6",
   "arrow": "",
   "fills": [],
-  "id": 102
+  "id": 110
  },
  {
   "a": "0xeca0c0888e34df59589c67fbe53dc7f298b5e8f8",
@@ -2928,7 +3209,7 @@
   "split": "1/1",
   "arrow": "",
   "fills": [],
-  "id": 103
+  "id": 111
  },
  {
   "a": "0xed107a85a4585a381e48c7f7ca4144909e7dd2e5",
@@ -2952,7 +3233,7 @@
   "split": "",
   "arrow": "",
   "fills": [],
-  "id": 104
+  "id": 112
  },
  {
   "a": "0x9ad091ca2e8f1bd69f27662edcb49dceeaa5bf3d",
@@ -2976,7 +3257,7 @@
   "split": "3/3",
   "arrow": "",
   "fills": [],
-  "id": 105
+  "id": 113
  },
  {
   "a": "0xeca0c0888e34df59589c67fbe53dc7f298b5e8f8",
@@ -3013,7 +3294,7 @@
     "price": 0.51
    }
   ],
-  "id": 106
+  "id": 114
  },
  {
   "a": "0x7c3db723f1d4d8cb9c550095203b686cb11e5c6b",
@@ -3037,7 +3318,7 @@
   "split": "",
   "arrow": "\u2193",
   "fills": [],
-  "id": 107
+  "id": 115
  },
  {
   "a": "0x7c3db723f1d4d8cb9c550095203b686cb11e5c6b",
@@ -3055,13 +3336,13 @@
   "shares": 797.55,
   "ts": 1798397377,
   "held": 985.99,
-  "heldUsd": 66.55,
-  "peak": 1783.54,
+  "heldUsd": 46.83,
+  "peak": 985.99,
   "chip": "Against",
   "split": "2/3",
   "arrow": "\u2193",
   "fills": [],
-  "id": 108
+  "id": 116
  },
  {
   "a": "0x2e0b70d482e6b389e81dea528be57d825dd48070",
@@ -3085,7 +3366,7 @@
   "split": "",
   "arrow": "\u2193",
   "fills": [],
-  "id": 109
+  "id": 117
  },
  {
   "a": "0x7c3db723f1d4d8cb9c550095203b686cb11e5c6b",
@@ -3102,14 +3383,14 @@
   "usd": 309.44,
   "shares": 1144.0,
   "ts": 1798397365,
-  "held": 844.0,
-  "heldUsd": 323.67,
-  "peak": 1144.0,
+  "held": 9.55,
+  "heldUsd": 5.94,
+  "peak": 1280.4,
   "chip": "With",
-  "split": "4/4",
+  "split": "3/3",
   "arrow": "\u2191",
   "fills": [],
-  "id": 110
+  "id": 118
  },
  {
   "a": "0xeca0c0888e34df59589c67fbe53dc7f298b5e8f8",
@@ -3132,198 +3413,6 @@
   "chip": "With",
   "split": "3/3",
   "arrow": "",
-  "fills": [],
-  "id": 111
- },
- {
-  "a": "0xeca0c0888e34df59589c67fbe53dc7f298b5e8f8",
-  "n": "StarMaster",
-  "avatar": "https://polymarket-upload.s3.us-east-2.amazonaws.com/profile-image-3048498-bfb4f55b-462d-45d7-894f-ac0c462f2d85.webp",
-  "t": "US x Iran effective ceasefire continues through January 31, 2027?",
-  "url": "https://polymarket.com/event/us-iran-effective-ceasefire-continues-throughptptpt-20261130/us-x-iran-effective-ceasefire-continues-through-january-31-2027-20261130",
-  "img": "https://polymarket-upload.s3.us-east-2.amazonaws.com/us-x-iran-ceasefire-continues-throughptptpt-fKOnupyGfr2q.jpg",
-  "cid": "0xa61a94b6744681fc76126a1da4b3027efebc60f3bcc18e5d4757b059e7b19ac3",
-  "slug": "us-x-iran-effective-ceasefire-continues-through-january-31-2027-20261130",
-  "side": "SELL",
-  "out": "No",
-  "price": 0.53,
-  "usd": 132.5,
-  "shares": 250.0,
-  "ts": 1798396970,
-  "held": 996.06,
-  "heldUsd": 557.79,
-  "peak": 1249.99,
-  "chip": "Against",
-  "split": "2/2",
-  "arrow": "",
-  "fills": [],
-  "id": 112
- },
- {
-  "a": "0x43440ab002eaac9fede6f9d21bea96d84228f90d",
-  "n": "M888",
-  "avatar": "",
-  "t": "Will Trump veto the chip export bill?",
-  "url": "https://polymarket.com/event/will-trump-veto-the-chip-export-bill",
-  "img": "https://polymarket-upload.s3.us-east-2.amazonaws.com/will-trump-veto-a-bill-by-february-1-2027-nCvlBkAkUQgJ.jpg",
-  "cid": "0x01774c65bcaf9050e7a6f97bbfa1a4925f000000000000000000000000000000",
-  "slug": "will-trump-veto-the-chip-export-bill",
-  "side": "BUY",
-  "out": "Yes",
-  "price": 0.1313,
-  "usd": 45.18,
-  "shares": 344.12,
-  "ts": 1798396969,
-  "held": 344.12,
-  "heldUsd": 131.97,
-  "peak": 344.12,
-  "chip": "With",
-  "split": "4/4",
-  "arrow": "\u2191",
-  "fills": [],
-  "id": 113
- },
- {
-  "a": "0x9ad091ca2e8f1bd69f27662edcb49dceeaa5bf3d",
-  "n": "PaddyAlpha",
-  "avatar": "https://polymarket-upload.s3.us-east-2.amazonaws.com/profile-image-1240150-021c4d43-6f52-420d-a457-6c631c9d922d.gif",
-  "t": "Will MetaMask launch a token by June 30, 2027?",
-  "url": "https://polymarket.com/event/will-metamask-launch-a-token-in-2025/will-metamask-launch-a-token-by-june-30-2027",
-  "img": "https://polymarket-upload.s3.us-east-2.amazonaws.com/metamask-2c974b8baa.png",
-  "cid": "0x38dd6416b678fea021030c6fdb1493799fefa6b0ca7ede9bacfda964c6351183",
-  "slug": "will-metamask-launch-a-token-by-june-30-2027",
-  "side": "BUY",
-  "out": "Yes",
-  "price": 0.08,
-  "usd": 3.03,
-  "shares": 37.84,
-  "ts": 1798396880,
-  "held": 1227.0,
-  "heldUsd": 122.7,
-  "peak": 1227.0,
-  "chip": "Exited",
-  "split": "",
-  "arrow": "",
-  "fills": [],
-  "id": 114
- },
- {
-  "a": "0x2e0b70d482e6b389e81dea528be57d825dd48070",
-  "n": "Trump2028",
-  "avatar": "",
-  "t": "Will Bitcoin reach $62,500 in December?",
-  "url": "https://polymarket.com/event/what-price-will-bitcoin-hit-in-december-2026/will-bitcoin-reach-62pt5k-in-december-2026",
-  "img": "https://polymarket-upload.s3.us-east-2.amazonaws.com/BTC+fullsize.png",
-  "cid": "0x0191f8a2de587201e57babef95f79868fd000000000000000000000000000000",
-  "slug": "will-bitcoin-reach-62pt5k-in-december-2026",
-  "side": "BUY",
-  "out": "No",
-  "price": 0.988,
-  "usd": 411.67,
-  "shares": 416.67,
-  "ts": 1798396778,
-  "held": 8674.58,
-  "heldUsd": 8600.85,
-  "peak": 8674.58,
-  "chip": "Against",
-  "split": "1/2",
-  "arrow": "",
-  "fills": [],
-  "id": 115
- },
- {
-  "a": "0x1ee9a5fc09665909c0cce297c581703bfbb9197f",
-  "n": "vinii",
-  "avatar": "https://polymarket-upload.s3.us-east-2.amazonaws.com/profile-image-3182982-59be8f6e-ef32-4fc6-a6e2-c99d5a7e0aa2.webp",
-  "t": "Will BSW be in the next Berlin state government?",
-  "url": "https://polymarket.com/event/which-parties-will-be-in-next-berlin-state-government/will-bsw-be-in-the-next-berlin-state-government",
-  "img": "https://polymarket-upload.s3.us-east-2.amazonaws.com/de-bsw-56ef366131.png",
-  "cid": "0x5226b4a0c87afb29c6e42505c0bb94787360a4fac323b69171f9ba7d2d66c8b0",
-  "slug": "will-bsw-be-in-the-next-berlin-state-government",
-  "side": "BUY",
-  "out": "No",
-  "price": 0.999,
-  "usd": 114.89,
-  "shares": 115.0,
-  "ts": 1798396675,
-  "held": 115.0,
-  "heldUsd": 113.33,
-  "peak": 115.0,
-  "chip": "First",
-  "split": "",
-  "arrow": "\u2191",
-  "fills": [],
-  "id": 116
- },
- {
-  "a": "0x1ee9a5fc09665909c0cce297c581703bfbb9197f",
-  "n": "vinii",
-  "avatar": "https://polymarket-upload.s3.us-east-2.amazonaws.com/profile-image-3182982-59be8f6e-ef32-4fc6-a6e2-c99d5a7e0aa2.webp",
-  "t": "Will AfD be in the next Berlin state government?",
-  "url": "https://polymarket.com/event/which-parties-will-be-in-next-berlin-state-government/will-afd-be-in-the-next-berlin-state-government",
-  "img": "https://polymarket-upload.s3.us-east-2.amazonaws.com/de-afd-8e824114cb.png",
-  "cid": "0xbfc78a5ca9c73161870559df624d62bd877d318a16798afafb3043b8eeadb8a2",
-  "slug": "will-afd-be-in-the-next-berlin-state-government",
-  "side": "BUY",
-  "out": "No",
-  "price": 0.999,
-  "usd": 109.89,
-  "shares": 110.0,
-  "ts": 1798396664,
-  "held": 110.0,
-  "heldUsd": 108.95,
-  "peak": 110.0,
-  "chip": "First",
-  "split": "",
-  "arrow": "\u2191",
-  "fills": [],
-  "id": 117
- },
- {
-  "a": "0x9ad091ca2e8f1bd69f27662edcb49dceeaa5bf3d",
-  "n": "PaddyAlpha",
-  "avatar": "https://polymarket-upload.s3.us-east-2.amazonaws.com/profile-image-1240150-021c4d43-6f52-420d-a457-6c631c9d922d.gif",
-  "t": "Will CMI declare a Millennium Prize Problem solved by December 31, 2028?",
-  "url": "https://polymarket.com/event/will-cmi-declare-a-millennium-prize-problem-solved-by-20260723160122979/will-cmi-declare-a-millennium-prize-problem-solved-by-december-31-2028-20260723160122982",
-  "img": "https://polymarket-upload.s3.us-east-2.amazonaws.com/will-a-millennium-prize-problem-be-solved-before-the-end-of-2025-o952nXYzhLWZ.jpg",
-  "cid": "0x1559fd02f1e6dc9ac3b3ed7fb41aa53e10df2a32d3ebbcab516efcaec6117d9e",
-  "slug": "will-cmi-declare-a-millennium-prize-problem-solved-by-december-31-2028-20260723160122982",
-  "side": "SELL",
-  "out": "No",
-  "price": 0.45,
-  "usd": 22.5,
-  "shares": 50.0,
-  "ts": 1798396613,
-  "held": 266.69,
-  "heldUsd": 122.68,
-  "peak": 316.69,
-  "chip": "With",
-  "split": "1/1",
-  "arrow": "",
-  "fills": [],
-  "id": 118
- },
- {
-  "a": "0x401ee31e9ebf9ab9f6315cd95faca5f950436fc9",
-  "n": "Lolakis",
-  "avatar": "https://polymarket-upload.s3.us-east-2.amazonaws.com/profile-image-4635510-44082125-4d0d-4bb6-8326-d196b618fd32.png",
-  "t": "US x Iran effective ceasefire continues through January 8, 2027?",
-  "url": "https://polymarket.com/event/us-iran-effective-ceasefire-continues-throughptptpt-20261130/us-x-iran-effective-ceasefire-continues-through-january-8-2027-20261130",
-  "img": "https://polymarket-upload.s3.us-east-2.amazonaws.com/us-x-iran-ceasefire-continues-throughptptpt-fKOnupyGfr2q.jpg",
-  "cid": "0xd5edc2c3ad21aaa12479c3899205133aaf8f76e4edf75b56a18958a0d79c06b9",
-  "slug": "us-x-iran-effective-ceasefire-continues-through-january-8-2027-20261130",
-  "side": "SELL",
-  "out": "No",
-  "price": 0.3,
-  "usd": 251.51,
-  "shares": 838.37,
-  "ts": 1798396544,
-  "held": 1828.87,
-  "heldUsd": 448.07,
-  "peak": 4000.0,
-  "chip": "With",
-  "split": "4/6",
-  "arrow": "\u2193",
   "fills": [],
   "id": 119
  }
