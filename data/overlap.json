@@ -286,8 +286,8 @@
     "fe": 1797440922
    }
   ],
-  "bid": 0.002,
-  "ask": 0.003
+  "bid": 0.001,
+  "ask": 0.002
  },
  {
   "conditionId": "0xd9fb1184af0064e5e34b129f5b79afa5a17b7e32f2953ab05efed82315fee6d4",
@@ -1391,6 +1391,66 @@
   "ask": 0.06
  },
  {
+  "conditionId": "0xe4f4b614a6c2b4ecd8eb700d19c0e6533d3fbd1bc28193b2255394ef74006e6f",
+  "title": "Will Avengers: Doomsday be the top grossing movie of 2026?",
+  "slug": "will-avengers-doomsday-be-the-top-grossing-movie-of-2026",
+  "eventSlug": "highest-grossing-movie-in-2026",
+  "tags": [
+   "Rewards 20, 4.5, 50",
+   "The Odyssey",
+   "Culture",
+   "Movies",
+   "Spider-Man"
+  ],
+  "endDate": "2027-01-08",
+  "icon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/highest-grossing-movie-in-2025-23YRHKqq6Ete.jpg",
+  "total": 155959.9917,
+  "holders": [
+   {
+    "trader": "ImJustKen",
+    "outcome": "No",
+    "size": 67455.0946,
+    "avgPrice": 0.8985,
+    "curPrice": 0.9985,
+    "currentValue": 67353.912,
+    "asset": "95857328899006698426560952919509163544152315663112942013127648104914930931076",
+    "fe": 1772044154
+   },
+   {
+    "trader": "aenews2",
+    "outcome": "No",
+    "size": 86643.7375,
+    "avgPrice": 0.9917,
+    "curPrice": 0.9985,
+    "currentValue": 86513.7718,
+    "asset": "95857328899006698426560952919509163544152315663112942013127648104914930931076",
+    "fe": 1798105617
+   },
+   {
+    "trader": "balthazar",
+    "outcome": "No",
+    "size": 999.3411,
+    "avgPrice": 0.8495,
+    "curPrice": 0.9985,
+    "currentValue": 997.8421,
+    "asset": "95857328899006698426560952919509163544152315663112942013127648104914930931076",
+    "fe": 1775193427
+   },
+   {
+    "trader": "Parz1vaI",
+    "outcome": "No",
+    "size": 1096.11,
+    "avgPrice": 0.8983,
+    "curPrice": 0.9985,
+    "currentValue": 1094.4658,
+    "asset": "95857328899006698426560952919509163544152315663112942013127648104914930931076",
+    "fe": 1797360885
+   }
+  ],
+  "bid": 0.001,
+  "ask": 0.002
+ },
+ {
   "conditionId": "0x80ebf0a88a44bf737d4047b3accd7108285c69b84257e5c684bdc4c715c81139",
   "title": "Will the U.S. invade Cuba in 2026?",
   "slug": "will-the-us-invade-cuba-in-2026",
@@ -1496,68 +1556,8 @@
     "fe": 1767560713
    }
   ],
-  "bid": 0.037,
-  "ask": 0.038
- },
- {
-  "conditionId": "0xe4f4b614a6c2b4ecd8eb700d19c0e6533d3fbd1bc28193b2255394ef74006e6f",
-  "title": "Will Avengers: Doomsday be the top grossing movie of 2026?",
-  "slug": "will-avengers-doomsday-be-the-top-grossing-movie-of-2026",
-  "eventSlug": "highest-grossing-movie-in-2026",
-  "tags": [
-   "Rewards 20, 4.5, 50",
-   "The Odyssey",
-   "Culture",
-   "Movies",
-   "Spider-Man"
-  ],
-  "endDate": "2027-01-08",
-  "icon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/highest-grossing-movie-in-2025-23YRHKqq6Ete.jpg",
-  "total": 149251.4446,
-  "holders": [
-   {
-    "trader": "ImJustKen",
-    "outcome": "No",
-    "size": 67455.0946,
-    "avgPrice": 0.8985,
-    "curPrice": 0.998,
-    "currentValue": 67320.1845,
-    "asset": "95857328899006698426560952919509163544152315663112942013127648104914930931076",
-    "fe": 1772044154
-   },
-   {
-    "trader": "aenews2",
-    "outcome": "No",
-    "size": 80000.0,
-    "avgPrice": 0.9915,
-    "curPrice": 0.998,
-    "currentValue": 79840.0,
-    "asset": "95857328899006698426560952919509163544152315663112942013127648104914930931076",
-    "fe": 1798105617
-   },
-   {
-    "trader": "balthazar",
-    "outcome": "No",
-    "size": 999.3411,
-    "avgPrice": 0.8495,
-    "curPrice": 0.998,
-    "currentValue": 997.3424,
-    "asset": "95857328899006698426560952919509163544152315663112942013127648104914930931076",
-    "fe": 1775193427
-   },
-   {
-    "trader": "Parz1vaI",
-    "outcome": "No",
-    "size": 1096.11,
-    "avgPrice": 0.8983,
-    "curPrice": 0.998,
-    "currentValue": 1093.9177,
-    "asset": "95857328899006698426560952919509163544152315663112942013127648104914930931076",
-    "fe": 1797360885
-   }
-  ],
-  "bid": 0.001,
-  "ask": 0.003
+  "bid": 0.038,
+  "ask": 0.039
  },
  {
   "conditionId": "0x0fcfcfc35d71424c0693c717d2e3bc9b8992910835d124d80cd2f01498f1d3dc",
@@ -3443,45 +3443,6 @@
   "ask": 0.002
  },
  {
-  "conditionId": "0x9ed2a24391123c685db5c48ea043ee9bd714a144be4a9a0c48d146d521cf9f93",
-  "title": "Kim Jong Un out as Supreme Leader of North Korea by December 31, 2026?",
-  "slug": "kim-jong-un-out-as-supreme-leader-of-north-korea-before-2027",
-  "eventSlug": "kim-jong-un-out-as-supreme-leader-of-north-korea-before-2027",
-  "tags": [
-   "World",
-   "Geopolitics",
-   "Politics",
-   "North Korea"
-  ],
-  "endDate": "2027-01-01",
-  "icon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/kim-jong-un-out-as-supreme-leader-of-north-korea-in-2025-gbIdeLT4emYq.jpg",
-  "total": 41109.9185,
-  "holders": [
-   {
-    "trader": "Dropper",
-    "outcome": "No",
-    "size": 9999.9994,
-    "avgPrice": 0.9,
-    "curPrice": 0.9985,
-    "currentValue": 9984.9994,
-    "asset": "39095530355581234000446052282283179144863901539714839879704884508728449739154",
-    "fe": 1792436033
-   },
-   {
-    "trader": "elmcap2",
-    "outcome": "No",
-    "size": 31171.6766,
-    "avgPrice": 0.9839,
-    "curPrice": 0.9985,
-    "currentValue": 31124.9191,
-    "asset": "39095530355581234000446052282283179144863901539714839879704884508728449739154",
-    "fe": 1792474640
-   }
-  ],
-  "bid": 0.001,
-  "ask": 0.002
- },
- {
   "conditionId": "0xdce84960dce38aa4a5800a5eba7c9ac34d2ce49ba9d44c42572c472d468af264",
   "title": "Will Raphael Warnock win the 2028 Democratic presidential nomination?",
   "slug": "will-raphael-warnock-win-the-2028-democratic-presidential-nomination-914",
@@ -5192,15 +5153,15 @@
   ],
   "endDate": "2027-01-01",
   "icon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/iran-charges-hormuz-fees-byptptpt-20260625175035466-kmVwlYuGwWTM.jpg",
-  "total": 15332.830100000001,
+  "total": 15301.6182,
   "holders": [
    {
     "trader": "mr.ozi",
     "outcome": "No",
     "size": 3110.56,
     "avgPrice": 0.9743,
-    "curPrice": 0.9825,
-    "currentValue": 3056.1252,
+    "curPrice": 0.9805,
+    "currentValue": 3049.904,
     "asset": "23656858922081838696675685140201764168524829599975900398098789158260788656915",
     "fe": 1797028695
    },
@@ -5209,14 +5170,14 @@
     "outcome": "No",
     "size": 12495.374,
     "avgPrice": 0.5144,
-    "curPrice": 0.9825,
-    "currentValue": 12276.7049,
+    "curPrice": 0.9805,
+    "currentValue": 12251.7142,
     "asset": "23656858922081838696675685140201764168524829599975900398098789158260788656915",
     "fe": 1785872577
    }
   ],
   "bid": 0.013,
-  "ask": 0.022
+  "ask": 0.02
  },
  {
   "conditionId": "0x7b5a17a8d04da63f2c11a09ea3533f91a4262f4d42ebb475c0217bfd30beed3a",
@@ -6038,6 +5999,68 @@
   "ask": 0.002
  },
  {
+  "conditionId": "0xf2bf04609e7458df56c9bb4b1e051286dea11da1c944bbc1dafbcc6b76904e52",
+  "title": "NATO x Russia military clash by December 31, 2026?",
+  "slug": "nato-x-russia-military-clash-by-december-31-2026-244-538-582",
+  "eventSlug": "nato-x-russia-military-clash-in-2025",
+  "tags": [
+   "NATO",
+   "Trump Presidency",
+   "Trump",
+   "Russia",
+   "Geopolitics",
+   "World",
+   "Ukraine"
+  ],
+  "endDate": "2027-01-01",
+  "icon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/nato-x-russia-military-clash-in-2025-DteCDkmbVLj_.jpg",
+  "total": 11795.1578,
+  "holders": [
+   {
+    "trader": "Dropper",
+    "outcome": "No",
+    "size": 1534.3768,
+    "avgPrice": 0.93,
+    "curPrice": 0.9835,
+    "currentValue": 1509.0596,
+    "asset": "76326875711147697076353707331532227929486722415800396469798548611383212234361",
+    "fe": 1798267657
+   },
+   {
+    "trader": "aenews2",
+    "outcome": "Yes",
+    "size": 100089.2821,
+    "avgPrice": 0.2053,
+    "curPrice": 0.0165,
+    "currentValue": 1651.4731,
+    "asset": "105031123790227090351610621121319179238510007553875150023320472711583933704999",
+    "fe": 1779183937
+   },
+   {
+    "trader": "Parz1vaI",
+    "outcome": "No",
+    "size": 6087.9599,
+    "avgPrice": 0.9735,
+    "curPrice": 0.9835,
+    "currentValue": 5987.5086,
+    "asset": "76326875711147697076353707331532227929486722415800396469798548611383212234361",
+    "fe": 1787248632
+   },
+   {
+    "trader": "betwick",
+    "outcome": "Yes",
+    "size": 160431.3063,
+    "avgPrice": 0.201,
+    "curPrice": 0.0165,
+    "currentValue": 2647.1165,
+    "asset": "105031123790227090351610621121319179238510007553875150023320472711583933704999",
+    "fe": 1789746760
+   }
+  ],
+  "bid": 0.015,
+  "ask": 0.018
+ },
+ {
   "conditionId": "0x3bef8c378a29985994caf5c2a06a6ef48df4a5100c1265d5734f50b56aaeb6f0",
   "title": "Will the RSA-2048 challenge number be factored by December 31, 2026?",
   "slug": "will-rsa-2048-be-factored-by-december-31-2026",
@@ -6134,68 +6157,6 @@
   ],
   "bid": 0.89,
   "ask": 0.9
- },
- {
-  "conditionId": "0xf2bf04609e7458df56c9bb4b1e051286dea11da1c944bbc1dafbcc6b76904e52",
-  "title": "NATO x Russia military clash by December 31, 2026?",
-  "slug": "nato-x-russia-military-clash-by-december-31-2026-244-538-582",
-  "eventSlug": "nato-x-russia-military-clash-in-2025",
-  "tags": [
-   "NATO",
-   "Trump Presidency",
-   "Trump",
-   "Russia",
-   "Geopolitics",
-   "World",
-   "Ukraine"
-  ],
-  "endDate": "2027-01-01",
-  "icon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/nato-x-russia-military-clash-in-2025-DteCDkmbVLj_.jpg",
-  "total": 11542.259399999999,
-  "holders": [
-   {
-    "trader": "Dropper",
-    "outcome": "No",
-    "size": 1534.3768,
-    "avgPrice": 0.93,
-    "curPrice": 0.9845,
-    "currentValue": 1510.5939,
-    "asset": "76326875711147697076353707331532227929486722415800396469798548611383212234361",
-    "fe": 1798267657
-   },
-   {
-    "trader": "aenews2",
-    "outcome": "Yes",
-    "size": 100089.2821,
-    "avgPrice": 0.2053,
-    "curPrice": 0.0155,
-    "currentValue": 1551.3838,
-    "asset": "105031123790227090351610621121319179238510007553875150023320472711583933704999",
-    "fe": 1779183937
-   },
-   {
-    "trader": "Parz1vaI",
-    "outcome": "No",
-    "size": 6087.9599,
-    "avgPrice": 0.9735,
-    "curPrice": 0.9845,
-    "currentValue": 5993.5965,
-    "asset": "76326875711147697076353707331532227929486722415800396469798548611383212234361",
-    "fe": 1787248632
-   },
-   {
-    "trader": "betwick",
-    "outcome": "Yes",
-    "size": 160431.3063,
-    "avgPrice": 0.201,
-    "curPrice": 0.0155,
-    "currentValue": 2486.6852,
-    "asset": "105031123790227090351610621121319179238510007553875150023320472711583933704999",
-    "fe": 1789746760
-   }
-  ],
-  "bid": 0.014,
-  "ask": 0.017
  },
  {
   "conditionId": "0xc1c7b5a6803c6df65d9443a780997845be9709bedb35b6ca829a57f9f55d34fc",
@@ -6343,55 +6304,6 @@
   "ask": 0.62
  },
  {
-  "conditionId": "0xf36edb44b661bacc57be95ed6a7062809e91a0aec6802f16aac62398dbbce69e",
-  "title": "Will Satoshi move any Bitcoin by June 30, 2027?",
-  "slug": "will-satoshi-move-any-bitcoin-by-june-30-2027",
-  "eventSlug": "will-satoshi-move-any-bitcoin-in-2026",
-  "tags": [
-   "Crypto Culture",
-   "Crypto",
-   "Bitcoin",
-   "Satoshi"
-  ],
-  "endDate": "2027-07-01",
-  "icon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/will-satoshi-move-any-bitcoin-in-2025--yj25LtDXYuO.jpg",
-  "total": 10003.6931,
-  "holders": [
-   {
-    "trader": "occasionalAwareness",
-    "outcome": "No",
-    "size": 5000.0011,
-    "avgPrice": 0.81,
-    "curPrice": 0.845,
-    "currentValue": 4225.0009,
-    "asset": "66219623570443193433246426673267723910069801722004906491843075755923125996273",
-    "fe": 1796415923
-   },
-   {
-    "trader": "Trump2028",
-    "outcome": "No",
-    "size": 6138.689,
-    "avgPrice": 0.889,
-    "curPrice": 0.845,
-    "currentValue": 5187.1922,
-    "asset": "66219623570443193433246426673267723910069801722004906491843075755923125996273",
-    "fe": 1796704709
-   },
-   {
-    "trader": "Tenebrus7",
-    "outcome": "No",
-    "size": 700.0,
-    "avgPrice": 0.8528,
-    "curPrice": 0.845,
-    "currentValue": 591.5,
-    "asset": "66219623570443193433246426673267723910069801722004906491843075755923125996273",
-    "fe": 1796387329
-   }
-  ],
-  "bid": 0.15,
-  "ask": 0.16
- },
- {
   "conditionId": "0x95783b62c693ea42d8613482a625828fc14a288e8e8440b974c54d42f4ffd04b",
   "title": "Israel and Saudi Arabia normalize relations before 2027?",
   "slug": "israel-and-saudi-arabia-normalize-relations-before-2027",
@@ -6442,6 +6354,55 @@
   ],
   "bid": 0.003,
   "ask": 0.01
+ },
+ {
+  "conditionId": "0xf36edb44b661bacc57be95ed6a7062809e91a0aec6802f16aac62398dbbce69e",
+  "title": "Will Satoshi move any Bitcoin by June 30, 2027?",
+  "slug": "will-satoshi-move-any-bitcoin-by-june-30-2027",
+  "eventSlug": "will-satoshi-move-any-bitcoin-in-2026",
+  "tags": [
+   "Crypto Culture",
+   "Crypto",
+   "Bitcoin",
+   "Satoshi"
+  ],
+  "endDate": "2027-07-01",
+  "icon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/will-satoshi-move-any-bitcoin-in-2025--yj25LtDXYuO.jpg",
+  "total": 9885.306199999999,
+  "holders": [
+   {
+    "trader": "occasionalAwareness",
+    "outcome": "No",
+    "size": 5000.0011,
+    "avgPrice": 0.81,
+    "curPrice": 0.835,
+    "currentValue": 4175.0009,
+    "asset": "66219623570443193433246426673267723910069801722004906491843075755923125996273",
+    "fe": 1796415923
+   },
+   {
+    "trader": "Trump2028",
+    "outcome": "No",
+    "size": 6138.689,
+    "avgPrice": 0.889,
+    "curPrice": 0.835,
+    "currentValue": 5125.8053,
+    "asset": "66219623570443193433246426673267723910069801722004906491843075755923125996273",
+    "fe": 1796704709
+   },
+   {
+    "trader": "Tenebrus7",
+    "outcome": "No",
+    "size": 700.0,
+    "avgPrice": 0.8528,
+    "curPrice": 0.835,
+    "currentValue": 584.5,
+    "asset": "66219623570443193433246426673267723910069801722004906491843075755923125996273",
+    "fe": 1796387329
+   }
+  ],
+  "bid": 0.16,
+  "ask": 0.17
  },
  {
   "conditionId": "0x909659c9436228e2be56d5582ba6188166f2f8bf3c596335512c8f2e380d01ec",
@@ -7686,48 +7647,6 @@
   "ask": 0.71
  },
  {
-  "conditionId": "0xa8b732aed245b5f309189d4b7f2b0bb79ca956cd8c8442d023b3ecad7c3d893e",
-  "title": "Another NVIDIA board member announced resignation or removal by December 31, 2026?",
-  "slug": "another-nvidia-board-member-announced-resignation-or-removal-by-december-31-2026",
-  "eventSlug": "another-nvidia-board-member-announced-resignation-or-removal-byptptpt",
-  "tags": [
-   "Tech",
-   "NVIDIA",
-   "resign",
-   "Finance",
-   "Big Tech",
-   "Business",
-   "Jensen Huang"
-  ],
-  "endDate": "2027-01-01",
-  "icon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/nvda-market-cap-over-3-trillion-on-friday-h1VKMl_DnKd_.png",
-  "total": 6428.8169,
-  "holders": [
-   {
-    "trader": "tunatyler",
-    "outcome": "No",
-    "size": 5353.23,
-    "avgPrice": 0.7432,
-    "curPrice": 0.9865,
-    "currentValue": 5280.9613,
-    "asset": "41025693412418842336976318986270380498301832208410456418768273081483297542680",
-    "fe": 1795993839
-   },
-   {
-    "trader": "Tenebrus7",
-    "outcome": "No",
-    "size": 1163.5637,
-    "avgPrice": 0.8365,
-    "curPrice": 0.9865,
-    "currentValue": 1147.8556,
-    "asset": "41025693412418842336976318986270380498301832208410456418768273081483297542680",
-    "fe": 1795733868
-   }
-  ],
-  "bid": 0.01,
-  "ask": 0.013
- },
- {
   "conditionId": "0xf19307d3b033f5d9df233a70283fbdfdbff5f0b01ee3d9ad9b6e4f100b030f91",
   "title": "Will OpenAI's valuation hit (LOW) $600B by December 31?",
   "slug": "will-openais-valuation-hit-low-600b-by-december-31-187-246",
@@ -8048,6 +7967,48 @@
   "ask": 0.949
  },
  {
+  "conditionId": "0xa8b732aed245b5f309189d4b7f2b0bb79ca956cd8c8442d023b3ecad7c3d893e",
+  "title": "Another NVIDIA board member announced resignation or removal by December 31, 2026?",
+  "slug": "another-nvidia-board-member-announced-resignation-or-removal-by-december-31-2026",
+  "eventSlug": "another-nvidia-board-member-announced-resignation-or-removal-byptptpt",
+  "tags": [
+   "Tech",
+   "NVIDIA",
+   "resign",
+   "Finance",
+   "Big Tech",
+   "Business",
+   "Jensen Huang"
+  ],
+  "endDate": "2027-01-01",
+  "icon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/nvda-market-cap-over-3-trillion-on-friday-h1VKMl_DnKd_.png",
+  "total": 5374.3541000000005,
+  "holders": [
+   {
+    "trader": "tunatyler",
+    "outcome": "No",
+    "size": 4267.82,
+    "avgPrice": 0.7432,
+    "curPrice": 0.9895,
+    "currentValue": 4223.0078,
+    "asset": "41025693412418842336976318986270380498301832208410456418768273081483297542680",
+    "fe": 1795993839
+   },
+   {
+    "trader": "Tenebrus7",
+    "outcome": "No",
+    "size": 1163.5637,
+    "avgPrice": 0.8365,
+    "curPrice": 0.9895,
+    "currentValue": 1151.3463,
+    "asset": "41025693412418842336976318986270380498301832208410456418768273081483297542680",
+    "fe": 1795733868
+   }
+  ],
+  "bid": 0.009,
+  "ask": 0.012
+ },
+ {
   "conditionId": "0xbef3c5d2db53c02b66ad25c4b460746c502af74ad9105858a1e107da545cc828",
   "title": "Will Anthropic's valuation hit (LOW) $700B by December 31?",
   "slug": "will-anthropics-valuation-hit-low-700b-by-december-31-928",
@@ -8203,15 +8164,15 @@
   ],
   "endDate": "2027-01-05",
   "icon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/anthropic-ipo-closing-market-cap-jdfele1g0krx.png",
-  "total": 4979.6007,
+  "total": 4995.4160999999995,
   "holders": [
    {
     "trader": "occasionalAwareness",
     "outcome": "Yes",
     "size": 16915.4021,
     "avgPrice": 0.2128,
-    "curPrice": 0.146,
-    "currentValue": 2469.6487,
+    "curPrice": 0.147,
+    "currentValue": 2486.5641,
     "asset": "99283068681105012624163998162421672564792534834993749474266818416217941374070",
     "fe": 1797533296
    },
@@ -8220,8 +8181,8 @@
     "outcome": "No",
     "size": 1100.0,
     "avgPrice": 0.7911,
-    "curPrice": 0.854,
-    "currentValue": 939.4,
+    "curPrice": 0.853,
+    "currentValue": 938.3,
     "asset": "16693576880267933712050388318561397344007811001763329960902802186048073148639",
     "fe": 1796578099
    },
@@ -8236,8 +8197,8 @@
     "fe": 1794926437
    }
   ],
-  "bid": 0.135,
-  "ask": 0.157
+  "bid": 0.136,
+  "ask": 0.159
  },
  {
   "conditionId": "0xc476305664a8b06e1df5151daef77e35f90d632bd2ecc1ea29f1c945e4e1c98a",
@@ -8253,15 +8214,15 @@
   ],
   "endDate": "2027-01-01",
   "icon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/ex-cuba-leader-raul-castro-in-us-custody-by-june-30-xrWSgh7yTG4n.jpg",
-  "total": 4841.2595,
+  "total": 4846.1696,
   "holders": [
    {
     "trader": "paddaa",
     "outcome": "No",
     "size": 549.1496,
     "avgPrice": 0.9169,
-    "curPrice": 0.986,
-    "currentValue": 541.4615,
+    "curPrice": 0.987,
+    "currentValue": 542.0107,
     "asset": "114203032381872724446565929660514318812106346193116864457486120314379341267612",
     "fe": 1782338098
    },
@@ -8270,8 +8231,8 @@
     "outcome": "No",
     "size": 2521.42,
     "avgPrice": 0.9315,
-    "curPrice": 0.986,
-    "currentValue": 2486.1201,
+    "curPrice": 0.987,
+    "currentValue": 2488.6415,
     "asset": "114203032381872724446565929660514318812106346193116864457486120314379341267612",
     "fe": 1798457221
    },
@@ -8280,14 +8241,14 @@
     "outcome": "No",
     "size": 1839.43,
     "avgPrice": 0.9879,
-    "curPrice": 0.986,
-    "currentValue": 1813.6779,
+    "curPrice": 0.987,
+    "currentValue": 1815.5174,
     "asset": "114203032381872724446565929660514318812106346193116864457486120314379341267612",
     "fe": 1796436418
    }
   ],
-  "bid": 0.012,
-  "ask": 0.016
+  "bid": 0.011,
+  "ask": 0.014
  },
  {
   "conditionId": "0x648d2923c599233086a8b4aebf7755212c2c97a715e7994d88afc91c1d47fd7a",
@@ -8306,15 +8267,15 @@
   ],
   "endDate": "2028-01-01",
   "icon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/will-jensen-huang-be-richest-person-on-december-31-iU8eWlv0KU_b.jpg",
-  "total": 4705.5872,
+  "total": 4716.6815,
   "holders": [
    {
     "trader": "vinii",
     "outcome": "Yes",
     "size": 2003.6594,
     "avgPrice": 0.3963,
-    "curPrice": 0.315,
-    "currentValue": 631.1527,
+    "curPrice": 0.31,
+    "currentValue": 621.1344,
     "asset": "99540391207512166084640280447849029309674994062908530285437628297647942788086",
     "fe": 1796350524
    },
@@ -8323,8 +8284,8 @@
     "outcome": "No",
     "size": 2000.0,
     "avgPrice": 0.5429,
-    "curPrice": 0.685,
-    "currentValue": 1370.0,
+    "curPrice": 0.69,
+    "currentValue": 1380.0,
     "asset": "24474116182552887807297686737794036864822327017229782493793715254013676613181",
     "fe": 1796416295
    },
@@ -8333,8 +8294,8 @@
     "outcome": "No",
     "size": 2222.5207,
     "avgPrice": 0.6556,
-    "curPrice": 0.685,
-    "currentValue": 1522.4267,
+    "curPrice": 0.69,
+    "currentValue": 1533.5393,
     "asset": "24474116182552887807297686737794036864822327017229782493793715254013676613181",
     "fe": 1795524278
    },
@@ -8349,7 +8310,7 @@
     "fe": 1795708413
    }
   ],
-  "bid": 0.31,
+  "bid": 0.3,
   "ask": 0.32
  },
  {
@@ -8873,7 +8834,7 @@
     "fe": 1790021500
    }
   ],
-  "bid": 0.85,
+  "bid": 0.86,
   "ask": 0.87
  },
  {
@@ -10412,6 +10373,44 @@
   "ask": 0.036
  },
  {
+  "conditionId": "0x2952817b1f49f7658ab3c1730fcc38a8a2fa67ca002651821870a60ee2084c1b",
+  "title": "Miguel D\u00edaz-Canel out as President of Cuba by December 31?",
+  "slug": "miguel-daz-canel-out-as-president-of-cuba-by-december-31",
+  "eventSlug": "miguel-daz-canel-out-as-president-of-cuba-by-june-30",
+  "tags": [
+   "Politics",
+   "Geopolitics",
+   "Cuba"
+  ],
+  "endDate": "2027-01-01",
+  "icon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/miguel-daz-canel-out-as-president-of-cuba-before-2027-viD_DGeGGtIp.jpg",
+  "total": 1914.3731,
+  "holders": [
+   {
+    "trader": "paddaa",
+    "outcome": "Yes",
+    "size": 36168.1982,
+    "avgPrice": 0.053,
+    "curPrice": 0.026,
+    "currentValue": 940.3731,
+    "asset": "84013251575036609625714153358046472810975905524622446351980249299481842671853",
+    "fe": 1797026220
+   },
+   {
+    "trader": "StarMaster",
+    "outcome": "No",
+    "size": 1000.0,
+    "avgPrice": 0.9541,
+    "curPrice": 0.974,
+    "currentValue": 974.0,
+    "asset": "2065817718576403925271454638302071141203403073897797562538909635352124388376",
+    "fe": 1797362510
+   }
+  ],
+  "bid": 0.023,
+  "ask": 0.029
+ },
+ {
   "conditionId": "0x7fa44d6d2f5c3189e1e019d39f23f0ff1dd2b0f2046d0a47c545fbca5299ea8d",
   "title": "Will none of these people be impeached by December 31, 2027?",
   "slug": "will-none-of-these-people-be-impeached-by-december-31-2027",
@@ -10453,44 +10452,6 @@
   ],
   "bid": 0.2,
   "ask": 0.21
- },
- {
-  "conditionId": "0x2952817b1f49f7658ab3c1730fcc38a8a2fa67ca002651821870a60ee2084c1b",
-  "title": "Miguel D\u00edaz-Canel out as President of Cuba by December 31?",
-  "slug": "miguel-daz-canel-out-as-president-of-cuba-by-december-31",
-  "eventSlug": "miguel-daz-canel-out-as-president-of-cuba-by-june-30",
-  "tags": [
-   "Politics",
-   "Geopolitics",
-   "Cuba"
-  ],
-  "endDate": "2027-01-01",
-  "icon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/miguel-daz-canel-out-as-president-of-cuba-before-2027-viD_DGeGGtIp.jpg",
-  "total": 1844.0367,
-  "holders": [
-   {
-    "trader": "paddaa",
-    "outcome": "Yes",
-    "size": 36168.1982,
-    "avgPrice": 0.053,
-    "curPrice": 0.024,
-    "currentValue": 868.0367,
-    "asset": "84013251575036609625714153358046472810975905524622446351980249299481842671853",
-    "fe": 1797026220
-   },
-   {
-    "trader": "StarMaster",
-    "outcome": "No",
-    "size": 1000.0,
-    "avgPrice": 0.9541,
-    "curPrice": 0.976,
-    "currentValue": 976.0,
-    "asset": "2065817718576403925271454638302071141203403073897797562538909635352124388376",
-    "fe": 1797362510
-   }
-  ],
-  "bid": 0.018,
-  "ask": 0.029
  },
  {
   "conditionId": "0xf16f4a779c7d5e26590347c81cee173d389e621a2ef853fe1352c026a719fdb6",
